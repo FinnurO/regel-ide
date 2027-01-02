@@ -1,0 +1,103 @@
+{
+  "svar": {
+    "5257351652fd8eff": {
+      "id": "5257351652fd8eff",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-3050 er et rapporteringsskjema om medregning av delårsresultat.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "52bf9241cf749f14": {
+      "id": "52bf9241cf749f14",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Tvangsoppløsning sameie er søknad til myndigheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "53ca429052de73ca": {
+      "id": "53ca429052de73ca",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Kodebruker er sannsynligvis en registrering av en brukerkode i et system.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "55242b53802bd761": {
+      "id": "55242b53802bd761",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Veileder for oppstart, ikke en søknadshandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5c7bd2659ebc6e1c": {
+      "id": "5c7bd2659ebc6e1c",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk statistikkrapportering til SSB om produsentpriser.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5cc74ba0ea7e2eca": {
+      "id": "5cc74ba0ea7e2eca",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Innlevering av sakkyndig erklæring er å sende dokumentasjon til Den rettsmedisinske kommisjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5cdf85cf8bd1fd67": {
+      "id": "5cdf85cf8bd1fd67",
+      "handling": true,
+      "handlingstype": "endre",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Oppdatering av egne personopplysninger til Sivilforsvaret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5d35a2b5ce5601b2": {
+      "id": "5d35a2b5ce5601b2",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-1092 er et rapporteringsskjema om minstekrav til risikovekt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5d561d774e04f117": {
+      "id": "5d561d774e04f117",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Generelt vedleggsskjema er et rapporteringsskjema til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5fb42cc6c718514b": {
+      "id": "5fb42cc6c718514b",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-1134 er et rapporteringsskjema knyttet til garantiordningen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5ffeabeab014a4ef": {
+      "id": "5ffeabeab014a4ef",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Oppbudsbegjæring er en rettslig handling fra skyldner.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

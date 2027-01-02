@@ -1,0 +1,139 @@
+{
+  "svar": {
+    "438691444067990d": {
+      "id": "438691444067990d",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om import av fôrvarer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "44566233e7de35d5": {
+      "id": "44566233e7de35d5",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning av vannforsyningssystem.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "44abc9ffec1fe1b8": {
+      "id": "44abc9ffec1fe1b8",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Kartlegging av etterlevelse er en rapportering til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "44ed3d2d29fb07ab": {
+      "id": "44ed3d2d29fb07ab",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Benchmark-rapportering til Finanstilsynet er periodisk innrapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "46bf56d77e30bce9": {
+      "id": "46bf56d77e30bce9",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Revisors erklæring om manglende underskrift på likningsskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "476efd6c15e71c7f": {
+      "id": "476efd6c15e71c7f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Brukerbeskrivelse i PPRS er sannsynligvis søknad om brukertilgang til Sokkeldirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "478298c3b61b5447": {
+      "id": "478298c3b61b5447",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Prisutjevningsordningen for melk er rapportering til Landbruksdirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "48ae8cc7ade82863": {
+      "id": "48ae8cc7ade82863",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som kontrollør ved periodisk kjøretøykontroll.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "48f205335c6aeadf": {
+      "id": "48f205335c6aeadf",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema knyttet til godkjenning/autorisasjon av optikere hos Helsedirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4900ceb9ff079124": {
+      "id": "4900ceb9ff079124",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Navnet er et fond; sannsynlig søknad om midler fra Norsk kulturfond.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4ac433b87b76a79b": {
+      "id": "4ac433b87b76a79b",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Benchmark-rapportering om godtgjørelse er periodisk innrapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4bd88c49ad32e504": {
+      "id": "4bd88c49ad32e504",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av naturfareutredninger til NVE.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4d457e4302c7b28c": {
+      "id": "4d457e4302c7b28c",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk rapportering til Statistisk sentralbyrå (Innfin).",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4d57625fe5235dea": {
+      "id": "4d57625fe5235dea",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Beregning/rapportering av solvensmarginkrav til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4f22c370b45abe36": {
+      "id": "4f22c370b45abe36",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering av inntekter på hjemmemarkedet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

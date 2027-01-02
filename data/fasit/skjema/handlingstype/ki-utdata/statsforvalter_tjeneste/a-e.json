@@ -1,0 +1,58 @@
+{
+  "svar": {
+    "e361c5ba24778e52": {
+      "id": "e361c5ba24778e52",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om separasjon og skilsmisse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e752f98cee054086": {
+      "id": "e752f98cee054086",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om separasjon og skilsmisse (nynorsk versjon).",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e8530daecaaa2306": {
+      "id": "e8530daecaaa2306",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Samleside med skjema og maler, ikke én handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea0e4fe868466e2e": {
+      "id": "ea0e4fe868466e2e",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Kommunar skal rapportere på kvalifiseringsprogram og aktivitetsplikt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eb37cd7b49f6c075": {
+      "id": "eb37cd7b49f6c075",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Emne utan handling i navnet, sannsynlig søknad om planting av fremmende treslag.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eba3bab1ab90e958": {
+      "id": "eba3bab1ab90e958",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om separasjon og skilsmisse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

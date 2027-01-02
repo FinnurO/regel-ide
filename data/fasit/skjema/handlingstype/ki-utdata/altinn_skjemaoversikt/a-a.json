@@ -1,0 +1,139 @@
+{
+  "svar": {
+    "a11b533b3fd58fff": {
+      "id": "a11b533b3fd58fff",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som periodisk sikkerhetskontrollør.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a2e41aad749c3aa4": {
+      "id": "a2e41aad749c3aa4",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av kassasystemdata (SAF-T).",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a30a6eca4091f549": {
+      "id": "a30a6eca4091f549",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som helsefagarbeider.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a31d06445a0aa332": {
+      "id": "a31d06445a0aa332",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering i Fiskerregisteret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a3e80c8286f8fb27": {
+      "id": "a3e80c8286f8fb27",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Systeminnsending av skattekort til arbeidsgiver.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a6e70580fc0b815d": {
+      "id": "a6e70580fc0b815d",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Data.norge.no er en informasjons-/dataportal, ikke et skjema for en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a7b64ebc50cf3238": {
+      "id": "a7b64ebc50cf3238",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Emneord for yrkesgruppe, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a81fce945bf24919": {
+      "id": "a81fce945bf24919",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innberetning om konkursbo til Registerenheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a83986278f9121bd": {
+      "id": "a83986278f9121bd",
+      "handling": true,
+      "handlingstype": "klage",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Klageskjema for å klage til Sjøfartsdirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "aa6d06993ad088df": {
+      "id": "aa6d06993ad088df",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Årlig bergverksberetning/mineralstatistikk.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "aadeb2974c9c0e14": {
+      "id": "aadeb2974c9c0e14",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering i verkstedregisteret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "abd5f04b0e65d494": {
+      "id": "abd5f04b0e65d494",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om godkjenning/sertifisering som heismontør.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ac5cf7078d69e123": {
+      "id": "ac5cf7078d69e123",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om godkjenning som teknisk leder ved kontrollorgan.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ad71165b2adc5c1e": {
+      "id": "ad71165b2adc5c1e",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om kompetansebevis for fører av utrykningskjøretøy.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "aefe9bf7b044f4e5": {
+      "id": "aefe9bf7b044f4e5",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av store eksponeringer er pålagt innrapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

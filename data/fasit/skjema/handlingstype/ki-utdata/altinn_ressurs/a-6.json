@@ -1,0 +1,112 @@
+{
+  "svar": {
+    "60956d38557ec667": {
+      "id": "60956d38557ec667",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Egenerklæring om MRSA er en helseerklæring som innbyggeren gir til kommunen, typisk rapportering av egen helsestatus.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "62e15cbfd27f32e7": {
+      "id": "62e15cbfd27f32e7",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Samsvarserklæring er en erklæring om at byggverk oppfyller krav, typisk rapportering/erklæring i byggesak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "63bf49927868a786": {
+      "id": "63bf49927868a786",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk statistikkrapportering til SSB for hotell.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "645b35412e792700": {
+      "id": "645b35412e792700",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for støttetildeling er søknad om tilskudd.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "64b8b3fd9dd67d28": {
+      "id": "64b8b3fd9dd67d28",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av virksomhet som produserer algeprodukter hos Mattilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "67c26bb09079efac": {
+      "id": "67c26bb09079efac",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Svar på innkalling er en melding tilbake om forholdet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "6810e130deaee5cb": {
+      "id": "6810e130deaee5cb",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om opprinnelsessertifikat fra Tolletaten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "6b296190429ff94c": {
+      "id": "6b296190429ff94c",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Registrering av bemanningsforetak hos Arbeidstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "6cee068d3f108e9c": {
+      "id": "6cee068d3f108e9c",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om PhD-stipendiat hos Norges Bank.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "6d4bc389893075dd": {
+      "id": "6d4bc389893075dd",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Faktisk ledelse og eiere er opplysninger som skal registreres i Foretaksregisteret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "6fcd23d6d4cc9921": {
+      "id": "6fcd23d6d4cc9921",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk vedleggsskjema er en pålagt rapport til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "6fe5803eb0d8fc56": {
+      "id": "6fe5803eb0d8fc56",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Årsregnskap for ideelle organisasjoner er regnskapsrapportering til registeret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

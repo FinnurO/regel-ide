@@ -1,0 +1,31 @@
+{
+  "svar": {
+    "75916199a12e401a": {
+      "id": "75916199a12e401a",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om støtte til førebyggande tiltak mot rovviltskadar.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7c4e949de7291a78": {
+      "id": "7c4e949de7291a78",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om særskilt tillatelse etter forurensningsloven § 11.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7fbb975979c17120": {
+      "id": "7fbb975979c17120",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Forliksrådsmedlem gir skriftlig dommerforsikring digitalt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

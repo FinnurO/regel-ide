@@ -1,0 +1,125 @@
+{
+  "svar": {
+    "802f8b7e659c1448": {
+      "id": "802f8b7e659c1448",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Museumsstatistikk er periodisk rapportering til Kulturdirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "8157e01c68addb0a": {
+      "id": "8157e01c68addb0a",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skifteerklæring er en erklæring i skiftesak, nærmest søknad om skifte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "8336b470bedc0524": {
+      "id": "8336b470bedc0524",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for å gi beskjed om manglende fremmøte i Sivilforsvaret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "84d1809b549a561b": {
+      "id": "84d1809b549a561b",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om godkjenning av utenlandsk yrkeskvalifikasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "85be6e238d237c6f": {
+      "id": "85be6e238d237c6f",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Uhell med eksplosiver er melding/varsel.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "85e612b9794533bc": {
+      "id": "85e612b9794533bc",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Uklart navn, men fremstår som internt NHN-skjema uten beskrivelse av tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "860f18414f6e4735": {
+      "id": "860f18414f6e4735",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "RA-skjema fra SSB er periodisk statistikkrapportering fra virksomheter.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "87e64317c8917ae1": {
+      "id": "87e64317c8917ae1",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Driftsplan er en plan som må godkjennes av myndighetene, så skjemaet brukes til å søke om godkjenning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "8a933345a964832e": {
+      "id": "8a933345a964832e",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Kontaktinformasjon for ansatte LIS-leger er internt personal.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "8c0013b4d4da871c": {
+      "id": "8c0013b4d4da871c",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Fullstendighetserklæring for avsluttende vergeregnskap er en erklæring som rapporterer at regnskapet er fullstendig.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "8cdf3fdbf1297aef": {
+      "id": "8cdf3fdbf1297aef",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Driftsplan for akvakulturanlegg sendes til Mattilsynet for godkjenning, altså en søknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "8e31cd44a2a3191d": {
+      "id": "8e31cd44a2a3191d",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Helfos skjema for virksomheter er en samleside/henvendelsesskjema, ikke en spesifikk tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "8e4ac62db29fe41e": {
+      "id": "8e4ac62db29fe41e",
+      "handling": false,
+      "begrunnelse": "Internt skjema hos FHI, ikke en innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "8f3847f4c7527944": {
+      "id": "8f3847f4c7527944",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Oppstartsveileder er informasjon/veiledning, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

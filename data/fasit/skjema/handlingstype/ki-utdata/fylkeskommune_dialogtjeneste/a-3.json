@@ -1,0 +1,83 @@
+{
+  "svar": {
+    "304895a2dc45b249": {
+      "id": "304895a2dc45b249",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av behov er en melding til fylkeskommunen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3081390e51116959": {
+      "id": "3081390e51116959",
+      "handling": true,
+      "handlingstype": "avslutte",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Heving av lære-/opplæringskontrakt avslutter et forhold.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "30cedf072a0b831a": {
+      "id": "30cedf072a0b831a",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Avtale om oppfølging i skolesak, en handling som ikke passer klart i typene.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "34ae945cb1619d90": {
+      "id": "34ae945cb1619d90",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Avtale om opplæringstilbud for voksne.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "368a279ab56115a6": {
+      "id": "368a279ab56115a6",
+      "handling": false,
+      "konfidens": "hoy",
+      "begrunnelse": "Instruks/informasjon for ansatte, ikke et skjema for tjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3b31c27bcdeef73c": {
+      "id": "3b31c27bcdeef73c",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Anmodning om hjelp til krypsivfjerning, sannsynlig søknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3b55b270f222e582": {
+      "id": "3b55b270f222e582",
+      "handling": true,
+      "handlingstype": "si_opp",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Takker nei til tilbud, tilsvarer å si opp/avslå plass.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3c99436b8d9fdc62": {
+      "id": "3c99436b8d9fdc62",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Elevkontrakt for Bardufoss vgs.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3d20cbfd68b41be6": {
+      "id": "3d20cbfd68b41be6",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Skriftlige spørsmål mellom fylkesting er intern politisk prosess.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "svar": {
+    "00d7c96760005526": {
+      "id": "00d7c96760005526",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Veileder for oppstart, ikke en søknadshandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "01d8e7dc772c753c": {
+      "id": "01d8e7dc772c753c",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Hytteformidling er en statistikkrapport til SSB.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "02b3ffc738046650": {
+      "id": "02b3ffc738046650",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "'starteogdrive' er en veileder/informasjonsside om å starte virksomhet, ikke et skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "03254e86384da61b": {
+      "id": "03254e86384da61b",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Samleside/status for pågående sak, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "03779139be52b277": {
+      "id": "03779139be52b277",
+      "handling": false,
+      "konfidens": "middels",
+      "begrunnelse": "Invitasjonsverktøy for vurdering av kvalitet i læremidler er et internt verktøy for vurdering, ikke en innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0864c7d76655e436": {
+      "id": "0864c7d76655e436",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Periodisk rapportering av utlån til Norges Bank.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0b20a19fd3a06203": {
+      "id": "0b20a19fd3a06203",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Begjæring om gjenåpning er en søknad til kommisjonen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0cc2dd45da4d136b": {
+      "id": "0cc2dd45da4d136b",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Svar på innkalling er melding om forholdet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0e82840db37a9c80": {
+      "id": "0e82840db37a9c80",
+      "handling": false,
+      "begrunnelse": "Arrangement/hendelser, ikke en innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0f0e7bb3b8562066": {
+      "id": "0f0e7bb3b8562066",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om sikkerhetsklarering via Klareringsportalen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0f5502160ef37efd": {
+      "id": "0f5502160ef37efd",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk statistikkrapportering til SSB for overnattingsvirksomhet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

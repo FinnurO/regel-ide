@@ -1,0 +1,20 @@
+{
+  "svar": {
+    "c7ea6b323301438d": {
+      "id": "c7ea6b323301438d",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Interesseskjema registrerer sensorer i en interesseliste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c9a243e8a2e88d51": {
+      "id": "c9a243e8a2e88d51",
+      "handling": false,
+      "konfidens": "middels",
+      "begrunnelse": "Innspill/idé til innovasjon, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

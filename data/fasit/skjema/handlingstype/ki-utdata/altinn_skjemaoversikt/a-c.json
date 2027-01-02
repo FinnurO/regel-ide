@@ -1,0 +1,220 @@
+{
+  "svar": {
+    "c0e7407202d7fa27": {
+      "id": "c0e7407202d7fa27",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om godkjenning som teknisk leder ved kjøretøyverksted.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c1220dfe3f347c83": {
+      "id": "c1220dfe3f347c83",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om tillatelse til etablering av finansieringsforetak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c1ce372ae30e51ad": {
+      "id": "c1ce372ae30e51ad",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering i Fartøyregisteret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c20f34de16e5fed9": {
+      "id": "c20f34de16e5fed9",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema knyttet til godkjenning/autorisasjon av perfusjonister.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c248643218351a88": {
+      "id": "c248643218351a88",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning for ordensvakt i egenvakthold.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c2dfed1cbb6ccc9d": {
+      "id": "c2dfed1cbb6ccc9d",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Kjøp/bestilling av jegeravgiftskort.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c346de6314ee299e": {
+      "id": "c346de6314ee299e",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av skjøte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c3f4211cbb0face7": {
+      "id": "c3f4211cbb0face7",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av husdyr i Husdyrregisteret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c413fc48903dd12a": {
+      "id": "c413fc48903dd12a",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Overføringstariffer er rapportering av tariffer til NVE.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c538a8fd4213f88d": {
+      "id": "c538a8fd4213f88d",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av data til nasjonalbudsjettet er periodisk rapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c8e5a86ec32fb52e": {
+      "id": "c8e5a86ec32fb52e",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av styrer eller pedagogisk leder i barnehage.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c9ba14626b703b22": {
+      "id": "c9ba14626b703b22",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema knyttet til godkjenning/autorisasjon av osteopater.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ca828273bc5eea7b": {
+      "id": "ca828273bc5eea7b",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Periodisk kjøretøykontroll er melding/innrapportering fra kontrollør.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cad6ed4d24b19079": {
+      "id": "cad6ed4d24b19079",
+      "handling": true,
+      "handlingstype": "kontrolleres",
+      "utfort_av": "forvaltning",
+      "konfidens": "middels",
+      "begrunnelse": "Kontrollskjema brukt av Statens vegvesen ved tilsyn med arbeidsvarsling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cbfa8f5a835e833c": {
+      "id": "cbfa8f5a835e833c",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av råolieforsyningsomkostninger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cc6a1e2eecc59349": {
+      "id": "cc6a1e2eecc59349",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Anmodning om overføring av kvoter er en søknad til Miljødirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cd455183251460f0": {
+      "id": "cd455183251460f0",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Selvbetjeningsside/oversikt for MVA-konto, ikke et enkelt skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cd6aac2f78dbd93b": {
+      "id": "cd6aac2f78dbd93b",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om erstatning ved tap i pålagt oppholdsperiode.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cda0e887a741ac1a": {
+      "id": "cda0e887a741ac1a",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Forespørsel om navnevalg er en søknad om godkjenning av navn.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cda711253e2149b6": {
+      "id": "cda711253e2149b6",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Deklarering (RO1) er pålagt rapportering til Luftfartstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cdb55de67a0607bd": {
+      "id": "cdb55de67a0607bd",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om bidrag og tilbakebetaling ved livsopphold og motregning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cdd026ddd34fed75": {
+      "id": "cdd026ddd34fed75",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som veterinær.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ce747a32de74225c": {
+      "id": "ce747a32de74225c",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av faktisk ledelse og eiere i konkursbo i register.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cea52ac66edad407": {
+      "id": "cea52ac66edad407",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som reparatør av elektromedisinsk utstyr.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

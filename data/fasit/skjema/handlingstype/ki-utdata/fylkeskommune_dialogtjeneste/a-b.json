@@ -1,0 +1,40 @@
+{
+  "svar": {
+    "b135300fb7f61aaa": {
+      "id": "b135300fb7f61aaa",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Innsøkning til moduler er en søknad om opptak til utdanning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b4d67451c4f25a6d": {
+      "id": "b4d67451c4f25a6d",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Innlevering av bekreftelse på rett til gratis eksamen er dokumentasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b99f952ece177f24": {
+      "id": "b99f952ece177f24",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Helseerklæring er dokumentasjon fra lege til en sak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "be8193d028a46688": {
+      "id": "be8193d028a46688",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilgang til Vigo for søkere med utenlandsk vitnemål.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

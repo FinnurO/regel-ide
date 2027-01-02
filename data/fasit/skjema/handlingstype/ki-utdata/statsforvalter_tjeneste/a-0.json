@@ -1,0 +1,40 @@
+{
+  "svar": {
+    "04802c576f670cea": {
+      "id": "04802c576f670cea",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknadsskjema for mudring, dumping og utfylling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "05e4e54b73417119": {
+      "id": "05e4e54b73417119",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søk om midler eller rapport om bruk av tildelte midler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0b1c5e31755bba5e": {
+      "id": "0b1c5e31755bba5e",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Sikkerhetserklæring er intern beredskap, ikke tjenestehandling for innbygger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0d732fc716075487": {
+      "id": "0d732fc716075487",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om oskespreiing, også på vegner av avdød.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

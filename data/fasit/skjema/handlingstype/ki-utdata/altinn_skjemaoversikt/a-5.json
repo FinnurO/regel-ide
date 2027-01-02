@@ -1,0 +1,108 @@
+{
+  "svar": {
+    "51e0d652a47533c2": {
+      "id": "51e0d652a47533c2",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Tjenester knyttet til rapportering av suppleringsskatt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "523e8cbaad8968f3": {
+      "id": "523e8cbaad8968f3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for godkjenning som togelektriker, en søknad om tillatelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "53565bd67e622d12": {
+      "id": "53565bd67e622d12",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Beregning/rapportering av solvensmarginkrav til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "55707c9a294934e9": {
+      "id": "55707c9a294934e9",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om erstatning ved frivillig nedslakting.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "55723c85d345f874": {
+      "id": "55723c85d345f874",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Melding om forflytning av småfe mellom dyrehold.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "57286d37db492bb9": {
+      "id": "57286d37db492bb9",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Krav/søknad om garantistillelse for reisearrangørvirksomhet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "57c554f8e5d3e96c": {
+      "id": "57c554f8e5d3e96c",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Emne uten handling; sannsynlig informasjon om godkjenning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5943538cadb6d4f5": {
+      "id": "5943538cadb6d4f5",
+      "handling": true,
+      "handlingstype": "endre",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Endring av kontonummer for skattebetalinger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "59dd2128cba5ec2b": {
+      "id": "59dd2128cba5ec2b",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om mesterbrev.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5bd519aab963665a": {
+      "id": "5bd519aab963665a",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk rapportering av resultat til SSB.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5d7889d45e844db2": {
+      "id": "5d7889d45e844db2",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Emne uten handling; sannsynlig melding om fagansvarlig, men uklart.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5f0c0bbf76cfaf13": {
+      "id": "5f0c0bbf76cfaf13",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Vedlegg til periodisk rapportering til SSB.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

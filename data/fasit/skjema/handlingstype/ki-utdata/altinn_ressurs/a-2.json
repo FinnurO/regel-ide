@@ -1,0 +1,168 @@
+{
+  "svar": {
+    "204fdf4890f858f5": {
+      "id": "204fdf4890f858f5",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-3030 er et rapporteringsskjema for OMF-utstedelser.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2055a008b7102bd0": {
+      "id": "2055a008b7102bd0",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-1157 er et rapporteringsskjema om roller og egnethetsvurderinger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "21956bbf8a73155f": {
+      "id": "21956bbf8a73155f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om innkvartering/godkjenning hos Arbeidstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "21b6b167b553e687": {
+      "id": "21b6b167b553e687",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Digitalt dødsbo er oppgjør/melding etter dødsfall.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "21d0ce30aa191301": {
+      "id": "21d0ce30aa191301",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Melding om akutt utslipp av avløpsvann er en varslingsplikt til myndigheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "22e11cb315b2f0f5": {
+      "id": "22e11cb315b2f0f5",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Navnet er et regelverk/emne uten handling, sannsynligvis informasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2445281e3ca0d542": {
+      "id": "2445281e3ca0d542",
+      "handling": false,
+      "konfidens": "middels",
+      "begrunnelse": "Kartlegging av behov er en undersøkelse, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "256bf5882719e93b": {
+      "id": "256bf5882719e93b",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Ansatt begjærer konkurs mot arbeidsgiver, en rettslig handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "25c43a89337e917e": {
+      "id": "25c43a89337e917e",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av virksomhet som produserer baker- og konditorvarer hos Mattilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "263ed89f07df5ecf": {
+      "id": "263ed89f07df5ecf",
+      "handling": false,
+      "begrunnelse": "Intern vurdering av sak, ikke en innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "278f1e5220d4c062": {
+      "id": "278f1e5220d4c062",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Periodisk rapportering av utlån til Norges Bank.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "27e4cd8d2e601a4d": {
+      "id": "27e4cd8d2e601a4d",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Svar på innkalling til øvelse er en melding om deltakelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "286d1fa2cf10a6dc": {
+      "id": "286d1fa2cf10a6dc",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Melding om gravsignering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "28b91d3286d1d7ad": {
+      "id": "28b91d3286d1d7ad",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Skjema for å sende tilleggsinformasjon til Registerenheten i Brønnøysund.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2919abeec65470cb": {
+      "id": "2919abeec65470cb",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Melding om planlagt utslipp av avløpsvann er en meldeplikt til myndigheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2936c42073cc2640": {
+      "id": "2936c42073cc2640",
+      "handling": false,
+      "konfidens": "middels",
+      "begrunnelse": "Kartleggingsskjema - habilitet er en intern kartlegging, ikke en innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "29de7072fb499532": {
+      "id": "29de7072fb499532",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Egenerklæring om vaksine for Sivilforsvaret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2ebfcf9491638410": {
+      "id": "2ebfcf9491638410",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Aktør søker om tildeling av prosjektområde i konkurranse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2f03d642d911b1f7": {
+      "id": "2f03d642d911b1f7",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Uhell i virksomheter er melding/varsel om uhell.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

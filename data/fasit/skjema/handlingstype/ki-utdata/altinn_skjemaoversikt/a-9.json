@@ -1,0 +1,146 @@
+{
+  "svar": {
+    "94561022b045b495": {
+      "id": "94561022b045b495",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilleggskompetanse for trafikklærer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "94713a99db9f7a65": {
+      "id": "94713a99db9f7a65",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som tannhelsesekretær.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "952bce91e1630066": {
+      "id": "952bce91e1630066",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Emneord for yrkesgruppe, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "95b21973e33d7ec0": {
+      "id": "95b21973e33d7ec0",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Emne/rolle (brannkonstabel) uten beskrevet handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "965cef8f42cebedb": {
+      "id": "965cef8f42cebedb",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Brønnskjema brukes til å registrere/rapportere brønnopplysninger til NGU.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "967008eeff61570c": {
+      "id": "967008eeff61570c",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om erstatning etter pålagt destruksjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9673e72bc9b10773": {
+      "id": "9673e72bc9b10773",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om sertifisering av skip.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "96eba149e2276b91": {
+      "id": "96eba149e2276b91",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Oversiktsside over krav og betalinger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "97a0ee52cc1f9fb7": {
+      "id": "97a0ee52cc1f9fb7",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Vedlegg til rapportering av tredjepartsopplysninger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "98245f624d8b6b0b": {
+      "id": "98245f624d8b6b0b",
+      "handling": true,
+      "handlingstype": "endre",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Oppdatere kundeinformasjon hos NKOM.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "98998f4cd41f111e": {
+      "id": "98998f4cd41f111e",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som faglig ansvarlig for tilsyn.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9a6f677530d090c8": {
+      "id": "9a6f677530d090c8",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som utrykningsleder.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9b4c42860f862e81": {
+      "id": "9b4c42860f862e81",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av betydelige cybertrusler er en meldeplikt til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9cb6a5faad3b24f5": {
+      "id": "9cb6a5faad3b24f5",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning for arbeid med genmodifiserte organismer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9d4174a93b405cdd": {
+      "id": "9d4174a93b405cdd",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Emne uten handling; sannsynlig informasjon om yrket.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9d99b1f559339612": {
+      "id": "9d99b1f559339612",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som lege.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

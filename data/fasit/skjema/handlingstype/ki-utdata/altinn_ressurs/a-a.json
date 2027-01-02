@@ -1,0 +1,106 @@
+{
+  "svar": {
+    "a035211d36552a27": {
+      "id": "a035211d36552a27",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om planlagt slakting etter meldeplikt til Mattilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a06ffd402eeff227": {
+      "id": "a06ffd402eeff227",
+      "handling": false,
+      "begrunnelse": "Plan for undersøkelse, ikke en handling i en innbyggertjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a0a9614a7fc81058": {
+      "id": "a0a9614a7fc81058",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Be om å bli tjenesteeier er en søknad om godkjenning/status.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a152e63ef1c801ca": {
+      "id": "a152e63ef1c801ca",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Begjæring om fravikelse er en anmodning til namsmyndigheten om tvangsfullbyrdelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a31d58df3d3ad6b8": {
+      "id": "a31d58df3d3ad6b8",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Studietilbud er registrering/søknad om godkjenning av tilbud.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a4e1c46d92ef7a4d": {
+      "id": "a4e1c46d92ef7a4d",
+      "handling": false,
+      "begrunnelse": "Vedtaksskjema, ikke en søknadshandling for innbygger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a7f1683adcce89c4": {
+      "id": "a7f1683adcce89c4",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Melding i forbindelse med gravferd.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a947cf5608894ca3": {
+      "id": "a947cf5608894ca3",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Svar på henvendelse er en melding tilbake.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a947d80da4917ca8": {
+      "id": "a947d80da4917ca8",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Begjæring om tvangssalg er en anmodning til namsmyndigheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ab25a3d4cbc06342": {
+      "id": "ab25a3d4cbc06342",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-1228 er melding om brudd på gjenopprettingsindikatorer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ae9927b84072218f": {
+      "id": "ae9927b84072218f",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Avtale om direkteoppgjør inngås ved å bestille/tegne avtale med Helfo.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "afac9c1111e3c471": {
+      "id": "afac9c1111e3c471",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Statistikk er rapportering/innsamling, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

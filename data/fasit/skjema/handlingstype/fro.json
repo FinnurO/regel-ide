@@ -1,0 +1,4 @@
+{
+ "fro": "20270102:handlingstype",
+ "regel": "Per målegruppe (importen) og spor (mønster, «utelat» samlet, eller «ki»): enheten er det unike innholdet (navn, beskrivelse og tema). Er det 60 eller færre, måles alle; ellers 60 enkelt tilfeldig med random.Random(f\"{fro}:{gruppe}:{spor}\").sample(sortert etter nøkkel, 60). Kortene blandes med random.Random(f\"{fro}:bland\") og får nøytrale id-er. Skrevet i repoet før trekningen (data/fasit/PRESISJON.md)."
+}

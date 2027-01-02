@@ -1,0 +1,211 @@
+{
+  "svar": {
+    "7131a9b2299c3d92": {
+      "id": "7131a9b2299c3d92",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innrapportering av opplysninger til krisetiltaksplaner, utgått skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "71ad911a2e62aef9": {
+      "id": "71ad911a2e62aef9",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Generelt kontaktskjema til Skatteetaten, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "723493b6fbd65bc7": {
+      "id": "723493b6fbd65bc7",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som fysioterapeut.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "72818937f63cdfbd": {
+      "id": "72818937f63cdfbd",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utvinningsrett.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7369b4bffbd05272": {
+      "id": "7369b4bffbd05272",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering om hvitvasking til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "736adf789d77d11e": {
+      "id": "736adf789d77d11e",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Bestille elektronisk kontoutskrift for tollkreditt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "73bf7cf148a37344": {
+      "id": "73bf7cf148a37344",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som faglig ansvarlig.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "73c4cd57ac14dd09": {
+      "id": "73c4cd57ac14dd09",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av leder av forebyggende avdeling hos DSB.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "76b9eede01bbd7ef": {
+      "id": "76b9eede01bbd7ef",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om skade/hendelse på konstruksjoner er en varslingsplikt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "77de85025aab659b": {
+      "id": "77de85025aab659b",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om deltakelse i ordningen Utvalgte kulturlandskap.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7853c94e48218bec": {
+      "id": "7853c94e48218bec",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om tillatelse til etablering av verdipapirforetak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "78ff719cc89af6fe": {
+      "id": "78ff719cc89af6fe",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av tilleggsinformasjon til konkursbo er en melding til registeret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "79d0679e11466ffa": {
+      "id": "79d0679e11466ffa",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Emne/rolle (bioingeniør) uten beskrevet handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7a14b1f5bcce303b": {
+      "id": "7a14b1f5bcce303b",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Spesifikasjon av innbetaling til pensjonskassen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7b07a4fd30330c92": {
+      "id": "7b07a4fd30330c92",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som kommunal biblioteksjef.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7b0d0e595be9ce43": {
+      "id": "7b0d0e595be9ce43",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som provisorfarmasøyt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7b316cdbcd6e63d9": {
+      "id": "7b316cdbcd6e63d9",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som tannlege.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7c4ab7737597b266": {
+      "id": "7c4ab7737597b266",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk rapportering av tredjepartsopplysninger til skattemyndighetene.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7ce308da5bbbc763": {
+      "id": "7ce308da5bbbc763",
+      "handling": true,
+      "handlingstype": "be_om_innsyn",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innsyn i eget skatteoppgjør.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7df718c900e4a32a": {
+      "id": "7df718c900e4a32a",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Navnet indikerer en person eller stilling, ikke et skjema for en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7e5b7707238e8a44": {
+      "id": "7e5b7707238e8a44",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som feiersvenn.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7f15831e6fd98978": {
+      "id": "7f15831e6fd98978",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innrapportering av opplysninger til krisetiltaksplaner, utgått skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7fba49abb25e5207": {
+      "id": "7fba49abb25e5207",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Registrering av reservasjon mot telefonsalg og reklame.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

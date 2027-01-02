@@ -1,0 +1,31 @@
+{
+  "svar": {
+    "f0af034fa26ea690": {
+      "id": "f0af034fa26ea690",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Registrerte partier kan søke om tilskudd.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f71814e11dbb766f": {
+      "id": "f71814e11dbb766f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for opplæring til barn som søker opphold, sannsynlig søknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ff0bfb61a1d4b47e": {
+      "id": "ff0bfb61a1d4b47e",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Elveeierlag rapporterer fangst i elv.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

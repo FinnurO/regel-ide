@@ -1,0 +1,31 @@
+{
+  "svar": {
+    "f9412065d32106dc": {
+      "id": "f9412065d32106dc",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Minoritetsspråklig som søker videregående opplæring er en søknad om skoleplass.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fe43f5c3c0ea87a0": {
+      "id": "fe43f5c3c0ea87a0",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Innmelding av produksjon, sannsynlig rapportering av produksjonsdata.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ff84d316b50ff795": {
+      "id": "ff84d316b50ff795",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av sak til regionalt planforum er en melding fra en planmyndighet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

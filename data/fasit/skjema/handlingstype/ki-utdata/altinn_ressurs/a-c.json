@@ -1,0 +1,83 @@
+{
+  "svar": {
+    "c225fe7babcf6def": {
+      "id": "c225fe7babcf6def",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Konkursbehandling er en intern/forvaltningsmessig prosess, ikke et innbygger-skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c5fd3fcb4d40fc7f": {
+      "id": "c5fd3fcb4d40fc7f",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av virksomhet som produserer sjokolade og sukkervarer hos Mattilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c827dae287a34cb7": {
+      "id": "c827dae287a34cb7",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-3010 er et meldepliktig skjema om avtale om låneformidling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c9dab49edb6929b9": {
+      "id": "c9dab49edb6929b9",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Avtalevilkår er informasjon om vilkår, ikke et handlingsskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ca9183c1019f1201": {
+      "id": "ca9183c1019f1201",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Fortsatt forvaltning er en søknad om å fortsette forvaltningen av en sak, typisk arv.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cafc3804114831a4": {
+      "id": "cafc3804114831a4",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Krav om salær til rettshjelp fremmes av advokat/fullmektig.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cc5d55487ed445b7": {
+      "id": "cc5d55487ed445b7",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Deklarasjon for å tilby praktisk trening er en godkjenningssøknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cd50bd3c5cdb05a1": {
+      "id": "cd50bd3c5cdb05a1",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Arbeidsreglement er internt personaldokument for kommunen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cdddd946677ef92c": {
+      "id": "cdddd946677ef92c",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Events-ressurs for arrangementer/teknisk, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

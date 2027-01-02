@@ -1,0 +1,137 @@
+{
+  "svar": {
+    "2077c3234fea64b6": {
+      "id": "2077c3234fea64b6",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til grøfting og gjødsling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "221d975a66bde21b": {
+      "id": "221d975a66bde21b",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Emne uten handling; sannsynlig informasjon om autorisasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2223febf30971e10": {
+      "id": "2223febf30971e10",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innrapportering av opplysninger til SSB.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "22354bdbd133306b": {
+      "id": "22354bdbd133306b",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om forskningsmidler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "255387c2dd0238f3": {
+      "id": "255387c2dd0238f3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tillatelse til utlevering/bruk av legemidler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "265488690f3247cf": {
+      "id": "265488690f3247cf",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Fullmaktsskjema gir myndighet, passer ikke i andre typer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "26decb12e003ce2a": {
+      "id": "26decb12e003ce2a",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av tapsavsetninger til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "27217eca9dececca": {
+      "id": "27217eca9dececca",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "FRTB-rapportering er pålagt innrapportering til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "28f7b634d5331398": {
+      "id": "28f7b634d5331398",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Opplysningsskjema om flerboligbygning til skattemyndighetene.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2a9421999896f415": {
+      "id": "2a9421999896f415",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av tiltaksdeltakere til NAV.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2b7ab6adf138716e": {
+      "id": "2b7ab6adf138716e",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som radiograf.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2bc8ecf04468577b": {
+      "id": "2bc8ecf04468577b",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "FRTB-rapportering er pålagt innrapportering til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2c5635c162ed7d1c": {
+      "id": "2c5635c162ed7d1c",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av uvektet kjernekapitalandel er pålagt innrapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2fd4c89db8889f35": {
+      "id": "2fd4c89db8889f35",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om strømstøtte for jordbruksforetak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2ff42345d804e589": {
+      "id": "2ff42345d804e589",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Registrering av ny produksjon/omsetning av planter og trelast.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

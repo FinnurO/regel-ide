@@ -1,0 +1,85 @@
+{
+  "svar": {
+    "514a67132965f9bf": {
+      "id": "514a67132965f9bf",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Fagråd er et råd/utvalg, ikke en innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5255c403f774ff0e": {
+      "id": "5255c403f774ff0e",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Kontrakt for elev-PC.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "548b8ccc77d74b74": {
+      "id": "548b8ccc77d74b74",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Utlånsavtale for PC er en bestilling/avtale om utlån av utstyr.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "57108ec2396c85e1": {
+      "id": "57108ec2396c85e1",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Avtale om utlån av utstyr til deltakere og elever.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5721f5519655364f": {
+      "id": "5721f5519655364f",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "forvaltning",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema brukt ved innplasseringssamtale, typisk internt i forvaltningen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "599974a9e873a1c7": {
+      "id": "599974a9e873a1c7",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Inngåelse av intensjonsavtale om praksis er en avtalehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5a900b2b61838cd5": {
+      "id": "5a900b2b61838cd5",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Fagskolen emne, mulig søknad/registrering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5dbcafbfbe2b841e": {
+      "id": "5dbcafbfbe2b841e",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Intern delegering av anvisningsmyndighet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5e652abf3d9e7fb0": {
+      "id": "5e652abf3d9e7fb0",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema til livskvalitetsfond er søknad om tilskudd.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

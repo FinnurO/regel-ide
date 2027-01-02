@@ -1,0 +1,49 @@
+{
+  "svar": {
+    "22d6147361fa56b5": {
+      "id": "22d6147361fa56b5",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Overgangsskjema gir melding om elevens overgang mellom skoler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2994d8ea756c2774": {
+      "id": "2994d8ea756c2774",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Navnet antyder søknad om tilgang, men innholdet er uklart.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "29dea6cd65b36d46": {
+      "id": "29dea6cd65b36d46",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Individuell behandling, uklar handlingstype fra tittel.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2de8ffa74d6f7efa": {
+      "id": "2de8ffa74d6f7efa",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Melder behov for tilrettelegging ved skoleovergang.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2e6d1a81136c7d55": {
+      "id": "2e6d1a81136c7d55",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "forvaltning",
+      "konfidens": "middels",
+      "begrunnelse": "Tilleggsprotokoll fra prøve er dokumentasjon fylkeskommunen fører i prøvesaken.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

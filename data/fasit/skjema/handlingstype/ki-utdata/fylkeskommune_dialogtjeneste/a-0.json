@@ -1,0 +1,85 @@
+{
+  "svar": {
+    "01f75bc90ec313b2": {
+      "id": "01f75bc90ec313b2",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Intensjonsavtale om rådgivernettverk er en avtaleinngåelse, ikke en innbyggerhandling i tjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "02a8899f052d2cfc": {
+      "id": "02a8899f052d2cfc",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Innlevering av dokumentasjon for gyldig fravær er dokumentasjon til sak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0402be6b0ef40963": {
+      "id": "0402be6b0ef40963",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for jakt på kystsel er søknad om jakttillatelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "05ed8ec42bc3189f": {
+      "id": "05ed8ec42bc3189f",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Avklaringsskjema for bedrift, uklart om søknad eller melding.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0ab8c1daef24051e": {
+      "id": "0ab8c1daef24051e",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Studiekontrakt inngås som del av opptak, nærmest avtale.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0b55fe32eceaf606": {
+      "id": "0b55fe32eceaf606",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Ansatt ber om portering av mobilabonnement, nærmest bestilling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0dcf68436fd0903f": {
+      "id": "0dcf68436fd0903f",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Kontakt mobbeombud er en generell henvendelse via kontaktskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0fb2aac911d94a67": {
+      "id": "0fb2aac911d94a67",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Melder inn kompetansebehov, eksempelvis fra virksomhet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "0feb002091fad1cd": {
+      "id": "0feb002091fad1cd",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av rekrutteringsbehov er en melding til bemanningsrådet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "svar": {
+    "f0b1d0a1b85ec33b": {
+      "id": "f0b1d0a1b85ec33b",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av faglig leder for trafikkskole er en søknad om godkjenning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f243f0b36dbc1b98": {
+      "id": "f243f0b36dbc1b98",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Emne uten handling; sannsynlig informasjon om godkjenning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f2a552f97c23a216": {
+      "id": "f2a552f97c23a216",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av uvektet kjernekapitalandel er pålagt innrapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f3709ccec7eec7e0": {
+      "id": "f3709ccec7eec7e0",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om erstatning ved flytterestriksjoner på bier.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f3fefebfa8d9aeeb": {
+      "id": "f3fefebfa8d9aeeb",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om tillatelse til etablering av forvaltningsselskap.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f75656a8093fc93a": {
+      "id": "f75656a8093fc93a",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Meldingstjeneste hos Patentstyret er en generell innsending/henvendelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f813ffa3fea4ac3a": {
+      "id": "f813ffa3fea4ac3a",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av kvikkleiresoner til NVE.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f8a35e727baf4744": {
+      "id": "f8a35e727baf4744",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tillatelse til persontransport i rute.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f8b8cd6664d3204d": {
+      "id": "f8b8cd6664d3204d",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om nasjonale tilretteleggingsmidler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fa21858543d7adfd": {
+      "id": "fa21858543d7adfd",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk rapportering av tilleggsspesifikasjoner til SSB.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fac5885eec016a4b": {
+      "id": "fac5885eec016a4b",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som manuellterapeut.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fb24fb4760d1ae03": {
+      "id": "fb24fb4760d1ae03",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som tanntekniker.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fc9bbd7976aabf42": {
+      "id": "fc9bbd7976aabf42",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Opplysninger om salg av bolig til skattemyndighetene.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fd8d42b0cde344ec": {
+      "id": "fd8d42b0cde344ec",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Emneord for helsepersonellgruppe, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fe2affb945aab977": {
+      "id": "fe2affb945aab977",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som profesjonell pyrotekniker hos DSB.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "feb2bf483c64861f": {
+      "id": "feb2bf483c64861f",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Melding om leveranse av våpen til annen våpenforhandler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ff5f874bedb80ded": {
+      "id": "ff5f874bedb80ded",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som scenepyrotekniker.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ffbcad1fd12f48a2": {
+      "id": "ffbcad1fd12f48a2",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av lønnsomhet for oppdrettsnæringen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

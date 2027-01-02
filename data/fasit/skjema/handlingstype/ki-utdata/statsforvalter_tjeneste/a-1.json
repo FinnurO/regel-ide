@@ -1,0 +1,49 @@
+{
+  "svar": {
+    "11f2cdccff958bac": {
+      "id": "11f2cdccff958bac",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Forhåndssøknad om askespredning etter dødsfall.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "15dae0b436ab2146": {
+      "id": "15dae0b436ab2146",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tillatelse til utfylling i sjø.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "178dcc4a9f28163f": {
+      "id": "178dcc4a9f28163f",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Representant eller verge søker kvartalsvis godtgjøring for oppdrag.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "18504177258286e1": {
+      "id": "18504177258286e1",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Maler for kommunens søknader, vedtak og meldinger, ikke innbyggerrettet skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1fd04c4dd4c07593": {
+      "id": "1fd04c4dd4c07593",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "tredjepart",
+      "konfidens": "hoy",
+      "begrunnelse": "Helsepersonell orienterer Statsforvalteren om vedtak om helsehjelp.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

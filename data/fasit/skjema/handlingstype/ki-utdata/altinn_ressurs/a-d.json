@@ -1,0 +1,73 @@
+{
+  "svar": {
+    "d67bb0eadbf116c4": {
+      "id": "d67bb0eadbf116c4",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om logopedi ved skole, foresatte på vegne av elev.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d6c88dd1f64dd95e": {
+      "id": "d6c88dd1f64dd95e",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-1801 er en notifikasjon (melding) til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d7734bf0a12d0b9d": {
+      "id": "d7734bf0a12d0b9d",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Etiske retningslinjer er informasjon, ikke en handling i en tjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d7cdf3a24d5477f6": {
+      "id": "d7cdf3a24d5477f6",
+      "handling": false,
+      "begrunnelse": "Administrasjonsskjema for virksomheten, ikke en innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d820a97a5b8245fa": {
+      "id": "d820a97a5b8245fa",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Direkte opprettet ansvarsrett er registrering av ansvarsrett i byggesak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d962ff9fb3efd093": {
+      "id": "d962ff9fb3efd093",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Arbeidsgiver bekrefter tapt arbeidsinntekt under sivilforsvarstjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "da03967ddd0870bb": {
+      "id": "da03967ddd0870bb",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Digital pliktavlevering er pålagt levering av plikteksemplar til Nasjonalbiblioteket.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "da199deb687019f9": {
+      "id": "da199deb687019f9",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Krav om salær for tolk er et krav som fremmes i en sak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "svar": {
+    "d091cf1e0d82395c": {
+      "id": "d091cf1e0d82395c",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Min side/oversikt for jeger, ikke en handlingsskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d0a043dc5a3f4657": {
+      "id": "d0a043dc5a3f4657",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering om skogfond og tømmeravvirkning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d0f6b3cb5dedfbf3": {
+      "id": "d0f6b3cb5dedfbf3",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Statistikkrapportering om omsetning, kostnader og investeringer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d16915d57ad3d646": {
+      "id": "d16915d57ad3d646",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Inngå betalingsavtale med innkrevingsmyndigheten er en søknad om en ordning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d640d140029b8d80": {
+      "id": "d640d140029b8d80",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som kvalifisert tolk.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d71bc49761a79b80": {
+      "id": "d71bc49761a79b80",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapporteringsskjema for IRRBB, konsolidert (utgått).",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d74b6e15c965a164": {
+      "id": "d74b6e15c965a164",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Indikatorrapportering for G-SII er pålagt innrapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d7d2f0b830277598": {
+      "id": "d7d2f0b830277598",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som klinisk ernæringsfysiolog.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d814f30af47512a0": {
+      "id": "d814f30af47512a0",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som tårnkranfører.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d836a3620ff5c1f3": {
+      "id": "d836a3620ff5c1f3",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Digitoll Portal er en innsendingsportal, ikke en enkelt handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d93b40b18439c5ca": {
+      "id": "d93b40b18439c5ca",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av konsernstruktur i Enhetsregisteret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d98257e6828e6bc9": {
+      "id": "d98257e6828e6bc9",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av trekkhendelser til kreditor og namsmann.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "da7ca1883bb96a88": {
+      "id": "da7ca1883bb96a88",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Navnet er et emne; mest sannsynlig godkjenning av overordnet vakt hos DSB.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "db35e34de3811494": {
+      "id": "db35e34de3811494",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som faglig ansvarlig.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "deaa8107bdfec1bf": {
+      "id": "deaa8107bdfec1bf",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om personlig bilskilt hos Statens vegvesen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "df06042a5a0e66d1": {
+      "id": "df06042a5a0e66d1",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som vernepleier.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "df82211f95757bc9": {
+      "id": "df82211f95757bc9",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Emne uten handling; sannsynlig informasjon om godkjenning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

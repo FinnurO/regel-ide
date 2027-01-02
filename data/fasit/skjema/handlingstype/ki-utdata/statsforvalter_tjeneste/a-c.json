@@ -1,0 +1,40 @@
+{
+  "svar": {
+    "c22d8d0dca27d0ad": {
+      "id": "c22d8d0dca27d0ad",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Ekstern mottaker leverer reiseregning eller honorarkrav.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "c75432316b31f2f0": {
+      "id": "c75432316b31f2f0",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Dyreeigar kan søkje om erstatning for tap av husdyr.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ca7fb35ba4a3ebc3": {
+      "id": "ca7fb35ba4a3ebc3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om anerkjennelse av ekteskap inngått i utlandet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "cd69efac26ed443a": {
+      "id": "cd69efac26ed443a",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Fiskere registrerer fiske med faststående redskap.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

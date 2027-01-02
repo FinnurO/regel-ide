@@ -1,0 +1,189 @@
+{
+  "svar": {
+    "b0cf8c83d26b0bbe": {
+      "id": "b0cf8c83d26b0bbe",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om radioamatørlisens.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b17642e3e094cdd8": {
+      "id": "b17642e3e094cdd8",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av filer til kontroll hos Skatteetaten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b270c84315052faa": {
+      "id": "b270c84315052faa",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som fotterapeut.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b2fc9587bead24a9": {
+      "id": "b2fc9587bead24a9",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Beregning/rapportering av solvensmarginkrav til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b2fe2bb15d6c97eb": {
+      "id": "b2fe2bb15d6c97eb",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om godkjenning som statsautorisert revisor.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b32605d2a544a118": {
+      "id": "b32605d2a544a118",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som psykolog.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b3b098877fca3179": {
+      "id": "b3b098877fca3179",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Opplysninger til Pensjonstrygdens skips- og rederiregister er registrering i et register.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b46f829a0f54740e": {
+      "id": "b46f829a0f54740e",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Selvbetjeningsside for virksomhet hos SPK, ikke et skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b502b31d956994e3": {
+      "id": "b502b31d956994e3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om godkjenning av dykkerbevis.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b7112cd89f8f51c5": {
+      "id": "b7112cd89f8f51c5",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Registrering av næringsmiddelvirksomhet hos Mattilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b90bdf907c79e466": {
+      "id": "b90bdf907c79e466",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema knyttet til godkjenning/autorisasjon av paramedisinere.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b95d140f4efd1302": {
+      "id": "b95d140f4efd1302",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Oversikt/informasjon om førerkort, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b9cab9390994dc5c": {
+      "id": "b9cab9390994dc5c",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Emne uten handling; sannsynlig informasjon om godkjenning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ba8b2eee3fbfaed0": {
+      "id": "ba8b2eee3fbfaed0",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema knyttet til godkjenning/autorisasjon av ortoptister.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bb49a2ebbfd33a36": {
+      "id": "bb49a2ebbfd33a36",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for å registrere opplysninger om kontorepresentanter med fullmakt til Miljødirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bbbe9b9941a9d9b8": {
+      "id": "bbbe9b9941a9d9b8",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Samsvarserklæring for typegodkjente kjøretøy.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bbfcbbc929781b57": {
+      "id": "bbfcbbc929781b57",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Emneord uten handling; sannsynlig informasjonsside om advokattilsyn, ikke et tjenesteskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bcff9723770dece5": {
+      "id": "bcff9723770dece5",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som reseptarfarmasøyt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bd092a5bcb5100c3": {
+      "id": "bd092a5bcb5100c3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilleggskompetanse for tunge klasser som trafikklærer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bdc3abc8d3ec216a": {
+      "id": "bdc3abc8d3ec216a",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapporteringsskjema for import av råolje.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bf2ab97e7f780a55": {
+      "id": "bf2ab97e7f780a55",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding/registrering av private helsetjenester til NPE.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "svar": {
+    "13faef612906d19e": {
+      "id": "13faef612906d19e",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Test-/kvalitetssikringsskjema (Qa) for anonym innsending, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1a120ff320adb458": {
+      "id": "1a120ff320adb458",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Tilsyn er forvaltningens kontroll, ikke innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1a25785461bcc975": {
+      "id": "1a25785461bcc975",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-1240 er et rapporteringsskjema i forbindelse med tematilsyn.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1a5e700f489af47b": {
+      "id": "1a5e700f489af47b",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Uhell med fyrverkeri er melding/varsel.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1b8eebf91596d4ac": {
+      "id": "1b8eebf91596d4ac",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Bekreftelse på mottatt pålegg er en melding om mottak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1d10be15c504c15c": {
+      "id": "1d10be15c504c15c",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Digital innsending til domstolene er innsending av dokumenter i en sak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1e097e6944eec273": {
+      "id": "1e097e6944eec273",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Sluttskjema for strategi er internt/evalueringsskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1e0a54ab4d44f0ff": {
+      "id": "1e0a54ab4d44f0ff",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Registrering av personopplysninger for adgangsklarering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1e304a86a83d300b": {
+      "id": "1e304a86a83d300b",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-1226 er et rapporteringsskjema for gjenopprettingsplaner.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1f63735de142e31b": {
+      "id": "1f63735de142e31b",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Navnet 'min-side' er en samleside/informasjon, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1f9058199d43987f": {
+      "id": "1f9058199d43987f",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Innrapportering av årsavgift for utvinningsretter er pålagt periodisk rapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1fbb6cadb5257ccd": {
+      "id": "1fbb6cadb5257ccd",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "KOSTRA-rapportering for byggesak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

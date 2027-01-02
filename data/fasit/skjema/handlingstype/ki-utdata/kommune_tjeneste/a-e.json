@@ -1,0 +1,1209 @@
+{
+  "svar": {
+    "e02f08303dcae785": {
+      "id": "e02f08303dcae785",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utsatt eller fremskutt skolestart.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e0749f3cb2205cc0": {
+      "id": "e0749f3cb2205cc0",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Bestille månedlig faktura for kommunale avgifter.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e076459c8c8fef23": {
+      "id": "e076459c8c8fef23",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Fritidskassa er en tilskuddsordning; trolig søknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e0bc25b05170c6e3": {
+      "id": "e0bc25b05170c6e3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tillatelse til motorferdsel med ATV, helikopter, båt m.m.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e0bed76567e67024": {
+      "id": "e0bed76567e67024",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for å søke om kommunal bustad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e0c111665550238e": {
+      "id": "e0c111665550238e",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Påmelding til leksehjelp, registrering av deltaker.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e110d3489f3bddb7": {
+      "id": "e110d3489f3bddb7",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for søknad om landbruksvei.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e128af48a7a3a7a6": {
+      "id": "e128af48a7a3a7a6",
+      "handling": false,
+      "konfidens": "hoy",
+      "begrunnelse": "Avtale om utlån av iPad til politikere er internt for folkevalgte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e1a91aa488743b27": {
+      "id": "e1a91aa488743b27",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utslippstillatelse for avløpsvann.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e1c221f25339bbf0": {
+      "id": "e1c221f25339bbf0",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innbygger melder seg som meddommer eller skjønnsmedlem.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e23f2338ea35ac5f": {
+      "id": "e23f2338ea35ac5f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om sommerjobb for ungdom.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e24adafb63f25bae": {
+      "id": "e24adafb63f25bae",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Sannsynlig søknad om midler fra kommunalt næringsfond.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e285915f9151a1af": {
+      "id": "e285915f9151a1af",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Vannmålerskjema, sannsynligvis for registrering av måleropplysninger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e2dab2d442cffe98": {
+      "id": "e2dab2d442cffe98",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Egenpresentasjon i barnevernssak, ikke en selvstendig handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e2fadf192f925962": {
+      "id": "e2fadf192f925962",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av leverandør i leverandørregister.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e2fbbc29f137051e": {
+      "id": "e2fbbc29f137051e",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Interessebank registrerer interessent for massar.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e3313b850a3d01ef": {
+      "id": "e3313b850a3d01ef",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Sannsynlig søknad om kommunalt bustadlån.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e338284c18765132": {
+      "id": "e338284c18765132",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Mobbeknappen er en varslingskanal der elever eller andre melder om mobbing.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e359068ed775a948": {
+      "id": "e359068ed775a948",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Forespørsel om kommunalteknisk investering/utbedring.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e35f6f4e44105418": {
+      "id": "e35f6f4e44105418",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om lokale transportmidler for ungdom.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e37dcab3e67e5bbe": {
+      "id": "e37dcab3e67e5bbe",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Krav om dekning av tapt arbeidsfortjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e39a6655ece6d702": {
+      "id": "e39a6655ece6d702",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om handel og oppbevaring av fyrverkeri.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e3a9067ddc5074ce": {
+      "id": "e3a9067ddc5074ce",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Grunnskuleopplæring for vaksne er en søknad om skoleplass.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e3b45e93cea3ba1a": {
+      "id": "e3b45e93cea3ba1a",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om oppmåling og deling av eiendom.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e3dcc80481c4c71d": {
+      "id": "e3dcc80481c4c71d",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innvendinger mot meddommerforslag er en formell uttalelse til valg.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e3e7bc905100d72b": {
+      "id": "e3e7bc905100d72b",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding i leverandørregister er registrering av virksomhet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e3fae82c7cb665f5": {
+      "id": "e3fae82c7cb665f5",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Internt skjema for opplysninger om folkevalgte, ikke en innbyggertjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e420e35cee9dc389": {
+      "id": "e420e35cee9dc389",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Merket som testskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e42a5cf5ac9a4ade": {
+      "id": "e42a5cf5ac9a4ade",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om fri i forbindelse med svangerskap.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e44d3282f64e48cf": {
+      "id": "e44d3282f64e48cf",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om pleie- og omsorgstjenester.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e475d8b2331d99af": {
+      "id": "e475d8b2331d99af",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for å søke om kulturmidler (KF-109).",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e485a2f61b0d6c53": {
+      "id": "e485a2f61b0d6c53",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om avkjørsel kommunal vei.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e4a42b9a98592fd6": {
+      "id": "e4a42b9a98592fd6",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Personnavn og velkomsttema tyder på informasjonsside, ikke et skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e4a773687943ca20": {
+      "id": "e4a773687943ca20",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Fritidskassa er en tilskuddsordning; trolig søknad, tema mangler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e4b301be1d507df0": {
+      "id": "e4b301be1d507df0",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av barn til skule er registrering i skolens elevregister.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e4d54ea723269610": {
+      "id": "e4d54ea723269610",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Påmelding til kveldsundervisning i engelsk.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e4d93ca2bdca2bf9": {
+      "id": "e4d93ca2bdca2bf9",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad/tillatelse knyttet til miljøsanering ved bygging og riving.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e51664ec9a4be6e1": {
+      "id": "e51664ec9a4be6e1",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Føringer for folkehelsearbeidet er et innspill/planpolitisk dokument, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e5175d81ef861544": {
+      "id": "e5175d81ef861544",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om prekvalifisering til kunstprosjekt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e51b60d43ec85094": {
+      "id": "e51b60d43ec85094",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om utslippstillatelse for sanitæranlegg/avløp i spredt bebyggelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e5325e98b31e6e2f": {
+      "id": "e5325e98b31e6e2f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Fritidskassen er en tilskuddsordning; trolig søknad, tema mangler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e544a61634d24b05": {
+      "id": "e544a61634d24b05",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Kartlegging/registrering av private avløp.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e577d3402ab5e7db": {
+      "id": "e577d3402ab5e7db",
+      "handling": false,
+      "konfidens": "høy",
+      "begrunnelse": "Tilgang til KS Fiks Folkeregister er et internt system for ansatte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e5793c3c29511289": {
+      "id": "e5793c3c29511289",
+      "handling": false,
+      "konfidens": "middels",
+      "begrunnelse": "Tilbakemelding på kvalitet er en brukerundersøkelse/evaluering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e5aa1a15e731dbdd": {
+      "id": "e5aa1a15e731dbdd",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Erklæring om rett i fast eiendom til delesak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e5ab13b207af9bec": {
+      "id": "e5ab13b207af9bec",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av månedlig fakturering av kommunale avgifter.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e5c9b2ce0bd5b6af": {
+      "id": "e5c9b2ce0bd5b6af",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tillatelse til å felle trær eller rydde kratt på kommunal grunn.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e5f7b83492e41e8c": {
+      "id": "e5f7b83492e41e8c",
+      "handling": false,
+      "begrunnelse": "Skjema for tilfeldig vikar er internt personal/skole.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e601a6e8b4197f45": {
+      "id": "e601a6e8b4197f45",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om logopedisk lavterskeltilbud til barn.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e643e15f1bb7d35c": {
+      "id": "e643e15f1bb7d35c",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Bare emnet 'Vannmåler' uten handlingsbeskrivelse, sannsynlig informasjon/samleside.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e6569f31225411ac": {
+      "id": "e6569f31225411ac",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Skjema for kulturfond er søknad om tilskudd.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e65f347ee261a100": {
+      "id": "e65f347ee261a100",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Tilbakemelding på utført arbeid er rapportering om arbeid utført på ledningsnett.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e68c0d824a3b4c05": {
+      "id": "e68c0d824a3b4c05",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Kontrollerklæring fra installatør om utført installasjon av ildsted.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e6933946889c208d": {
+      "id": "e6933946889c208d",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjøte registreres ved eiendomsoverdragelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e6a54f650f14494a": {
+      "id": "e6a54f650f14494a",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Registrering av meldepliktig virksomhet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e6e0b1ebf9b9e193": {
+      "id": "e6e0b1ebf9b9e193",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Naboerklæring som vedlegg i byggesak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e6f38a581af81b7f": {
+      "id": "e6f38a581af81b7f",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Navnet antyder status/tilbakemelding om landbrukstiltak, trolig en melding etter forskrift, men uklart.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e754bd6c3650b7ef": {
+      "id": "e754bd6c3650b7ef",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av interesse for styreverv.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e75e983b01befd89": {
+      "id": "e75e983b01befd89",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Forhåndskonferanse byggesaker er bestilling av møte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e76211f2f7b43fc3": {
+      "id": "e76211f2f7b43fc3",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av representanter til BU er en melding om valgte representanter.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e79eda07431963f1": {
+      "id": "e79eda07431963f1",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Dokumenterer fravær og ber om føring på vitnemål, altså innsending av dokumentasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e7ab42f407138da6": {
+      "id": "e7ab42f407138da6",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for drenering er søknad om tillatelse etter plan- og bygningsloven.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e7b5b8f53c6c7e25": {
+      "id": "e7b5b8f53c6c7e25",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Interesseskjema for fosterhjem, mer en påmelding/interesse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e7f4c8e2c87d0832": {
+      "id": "e7f4c8e2c87d0832",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om avlastning for barn og unge.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e8251c3f18e47d2a": {
+      "id": "e8251c3f18e47d2a",
+      "handling": false,
+      "begrunnelse": "Kartlegging av tolker er en registrering av ressurser, men fremstår som undersøkelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e82fdb95e6d7eac9": {
+      "id": "e82fdb95e6d7eac9",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av utlevering av personopplysninger fra matrikkelen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e84027d2bb3e25ee": {
+      "id": "e84027d2bb3e25ee",
+      "handling": false,
+      "konfidens": "høy",
+      "begrunnelse": "Tilgjengelighetserklæring er informasjon, ikke et skjema for en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e85fdfc2224f219b": {
+      "id": "e85fdfc2224f219b",
+      "handling": false,
+      "konfidens": "hoy",
+      "begrunnelse": "Avtale om trekk i lønn for mobilbruk er internt for ansatte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e863c1974d054482": {
+      "id": "e863c1974d054482",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Medlemsinformasjon for juniorklubben, registrering av medlem.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e889db4bb8ca36c3": {
+      "id": "e889db4bb8ca36c3",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "forvaltning",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av tjenestemottakere er registrering utført av forvaltningen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e89074e4af1d94c5": {
+      "id": "e89074e4af1d94c5",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Fjerning av kjøretøy på privat område er en melding til kommunen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e8a44fcd8e324a4c": {
+      "id": "e8a44fcd8e324a4c",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Søknad knyttet til underskuddsgaranti.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e8c328713c5d4a21": {
+      "id": "e8c328713c5d4a21",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om avkjørsel fra offentlig vei.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e8d1ac342ff2acc4": {
+      "id": "e8d1ac342ff2acc4",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Testskjema (check form) for havnevesenet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e8d1e6bda3d4cd78": {
+      "id": "e8d1e6bda3d4cd78",
+      "handling": false,
+      "konfidens": "hoy",
+      "begrunnelse": "Dette er en kommunedelplan, ikke et skjema for en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e8df8bad7fad3571": {
+      "id": "e8df8bad7fad3571",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for å kreve tapt arbeidsinntekt som folkevalgt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e90d6529651a56f1": {
+      "id": "e90d6529651a56f1",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om spillemidler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e913a32c602ed643": {
+      "id": "e913a32c602ed643",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av utlevert vannmåler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e92aab88f1b4eb57": {
+      "id": "e92aab88f1b4eb57",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om TT-ordning for funksjonshemmede.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e92eed14509829d3": {
+      "id": "e92eed14509829d3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om å få salgsstand 17. mai.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e93a46017d0a937a": {
+      "id": "e93a46017d0a937a",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Avtale om heimekompostering er en søknad om å få kompostere hjemme.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e97472ee4188e3c8": {
+      "id": "e97472ee4188e3c8",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Oversiktsside over søknadsskjemaer, ikke et enkelt skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e9b94beb9cf43aad": {
+      "id": "e9b94beb9cf43aad",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Skjenkekontroll er tilsyn, ikke innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e9cc42e073b65ae3": {
+      "id": "e9cc42e073b65ae3",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Melding om bolig til utleie for flyktninger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e9d64913d342d513": {
+      "id": "e9d64913d342d513",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilbakeføring til nærskole.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e9d7565b463bfbc0": {
+      "id": "e9d7565b463bfbc0",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Avlesing av vannmåler er periodisk rapportering av målerstand.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea10c08af5cd4c89": {
+      "id": "ea10c08af5cd4c89",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Registrering av kjøletårn og luftskrubbere etter miljørettet helsevern.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea38c9665c10f2d2": {
+      "id": "ea38c9665c10f2d2",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Krav om utbetaling av skogfond er søknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea48fd92e90195f7": {
+      "id": "ea48fd92e90195f7",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middel",
+      "begrunnelse": "Kontrollerklæring fra installatør om utført branninstallasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea4e484d8c0b0c07": {
+      "id": "ea4e484d8c0b0c07",
+      "handling": true,
+      "handlingstype": "klage",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Krav om sletting av gyldig fravær er en klage på registrering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea8682632a775a9d": {
+      "id": "ea8682632a775a9d",
+      "handling": true,
+      "handlingstype": "klage",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Krav om retting av matrikkel er en innsigelse mot registrert opplysning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eab3f2abca3cb1cf": {
+      "id": "eab3f2abca3cb1cf",
+      "handling": true,
+      "handlingstype": "kontrolleres",
+      "utfort_av": "forvaltning",
+      "konfidens": "hoy",
+      "begrunnelse": "Skjema for kommunens tilsyn med miljørettet helsevern i barnehager.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eab4162f86462c1c": {
+      "id": "eab4162f86462c1c",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om norskundervisning i voksenopplæring.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ead93cf1c3dd61e4": {
+      "id": "ead93cf1c3dd61e4",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Renovasjonsskjema for bestilling av renovasjonstjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eadf11070fbe64ef": {
+      "id": "eadf11070fbe64ef",
+      "handling": false,
+      "konfidens": "middels",
+      "begrunnelse": "Navnet antyder informasjon om tilgjengelig bolig, ikke et skjema for en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eae09d2c88bbcef2": {
+      "id": "eae09d2c88bbcef2",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Grunneier begjærer oppdeling i eierseksjoner.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eafa20771260d4ac": {
+      "id": "eafa20771260d4ac",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Fritidsfondet er en tilskuddsordning man søker om.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eb075fd5e541dda8": {
+      "id": "eb075fd5e541dda8",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Tilmelding for minoritetsspråklige elever.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eb1120c8197f67ae": {
+      "id": "eb1120c8197f67ae",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Plan for å hindre skulefråvær, ikke et skjema for handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eb231179dc2b0551": {
+      "id": "eb231179dc2b0551",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Påmelding/deltakelse ved læringssenter, tolkes som søknad om plass.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eb4bb65654da2061": {
+      "id": "eb4bb65654da2061",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Utvidet skjenketid er en søknad om endret bevilling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eb6d36acec661b2c": {
+      "id": "eb6d36acec661b2c",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Innskriving grunnskule er registrering i grunnskulen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eb74dd7ced5a4ffe": {
+      "id": "eb74dd7ced5a4ffe",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Innsatsplan er et emne uten tydelig handling i navnet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eb8f750052f383b4": {
+      "id": "eb8f750052f383b4",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Erklæring om taushetsplikt for folkevalgte er internt for virksomheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ebf61bf020ca8404": {
+      "id": "ebf61bf020ca8404",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om dispensasjon for motorferdsel i utmark og vassdrag.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ec0de33f45ecf3a3": {
+      "id": "ec0de33f45ecf3a3",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Helseskjema i barnehagen er opplysninger foresatte/helsepersonell gir om barnet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ec9989242c4553cc": {
+      "id": "ec9989242c4553cc",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Spørreskjema, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ecc62a26a95199df": {
+      "id": "ecc62a26a95199df",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for søknad om seksjonering/reseksjonering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ecdec950fb348af7": {
+      "id": "ecdec950fb348af7",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Bilag til lønn for folkevalgte, innsending av opplysninger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ecf7c310aea2ace0": {
+      "id": "ecf7c310aea2ace0",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Erklæring vedrørende tapt arbeidsfortjeneste for folkevalgte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ed00d944e4cb4f4d": {
+      "id": "ed00d944e4cb4f4d",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Informasjonsside om organisering, ikke et skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ed16f39090989a94": {
+      "id": "ed16f39090989a94",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Nominasjon til pris er ikke en tjenestehandling for innbygger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ed37dc6c4ace68c6": {
+      "id": "ed37dc6c4ace68c6",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om å bli støttekontakt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ed547870544b77dd": {
+      "id": "ed547870544b77dd",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Utlevering av vannmåler er en bestilling av utstyr/tjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ed5519e3236a6079": {
+      "id": "ed5519e3236a6079",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Overnatting i kommunale bygg er en bestilling av overnatting.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ed6b71495d8b9c7f": {
+      "id": "ed6b71495d8b9c7f",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av borgerlig vigsel.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "edb55ec902f4387a": {
+      "id": "edb55ec902f4387a",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Referat fra drøftingsmøte er internt dokument.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ede4a71438a0d809": {
+      "id": "ede4a71438a0d809",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Internt IT-skjema for avleveringskoder i Elements.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ee2363cd1601d5b8": {
+      "id": "ee2363cd1601d5b8",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Forfall til politiske møter er melding om fravær.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ee34ec7d683824c8": {
+      "id": "ee34ec7d683824c8",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Testskjema for signering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ee6e6a9cee4e6b2f": {
+      "id": "ee6e6a9cee4e6b2f",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "FAU Trivselsfond fremstår som informasjon/søknad til fond, uklart.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ee707d1092271ae3": {
+      "id": "ee707d1092271ae3",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Kartlegging før oppstart er helseopplysninger/evaluering, ikke en søknad om tjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ee8f010864c43048": {
+      "id": "ee8f010864c43048",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Bestille forhåndskonferanse i byggesak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eeabb3dfc80b6a00": {
+      "id": "eeabb3dfc80b6a00",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om læreplass.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eeaf73b540533aef": {
+      "id": "eeaf73b540533aef",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om særskilt tilrettelegging av eksamen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eedebd4f6253901f": {
+      "id": "eedebd4f6253901f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om sammenslåing av matrikkelenheter.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eef1aac84d5c0bb0": {
+      "id": "eef1aac84d5c0bb0",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Bestilling av bokkasser til skole.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eef8f01d442f7c9e": {
+      "id": "eef8f01d442f7c9e",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Navnet er et hybelhus/utleieobjekt uten handling; sannsynlig informasjonsside.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ef05ade39579634e": {
+      "id": "ef05ade39579634e",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Registrering/skjema for miljørettet helsevern trinn 2 for barnehage og skole.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ef28cdfcc0159620": {
+      "id": "ef28cdfcc0159620",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Plan for legetjenesten, internt dokument.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ef575f44839b3ff2": {
+      "id": "ef575f44839b3ff2",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av skoleelever er registrering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ef68da23d5d4b5a8": {
+      "id": "ef68da23d5d4b5a8",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Internt utgiftsskjema for ansatte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ef71d2c64801b119": {
+      "id": "ef71d2c64801b119",
+      "handling": false,
+      "konfidens": "høy",
+      "begrunnelse": "Tilgang til Gemini Portal er et internt IT-skjema for ansatte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ef869dcd465708d8": {
+      "id": "ef869dcd465708d8",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Barnepass i forbindelse med utvalgsmøter er bestilling av barnepass.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "efbf90c149901718": {
+      "id": "efbf90c149901718",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Kartlegging/undersøkelse om psykisk helsehjelp, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "efe61ac44ec6012e": {
+      "id": "efe61ac44ec6012e",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Gjennomføringsplan i byggesak er dokumentasjon som tiltakshaver sender inn.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eff6fc2157829256": {
+      "id": "eff6fc2157829256",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Bestille lokalt bibliotekkort.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

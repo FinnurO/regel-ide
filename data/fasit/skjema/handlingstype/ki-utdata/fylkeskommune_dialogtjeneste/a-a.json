@@ -1,0 +1,47 @@
+{
+  "svar": {
+    "a1531cfbdaf0b752": {
+      "id": "a1531cfbdaf0b752",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Avtale om utlån av undervisningsmateriell.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "a1a07251c5f74741": {
+      "id": "a1a07251c5f74741",
+      "handling": false,
+      "konfidens": "hoy",
+      "begrunnelse": "Tilbakemelding om tekniske feil, generell henvendelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ab2f699286026feb": {
+      "id": "ab2f699286026feb",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av enkeltpersonforetak i yrkesskadeforsikring er registrering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ae7a2e16cf290f31": {
+      "id": "ae7a2e16cf290f31",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Melding om avbrudd i videregående skole.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "afeb02c657fd2d0f": {
+      "id": "afeb02c657fd2d0f",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Leieavtale for elev.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

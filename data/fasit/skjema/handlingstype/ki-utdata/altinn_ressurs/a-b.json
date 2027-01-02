@@ -1,0 +1,121 @@
+{
+  "svar": {
+    "b1824cf2784c1dc5": {
+      "id": "b1824cf2784c1dc5",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av reguleringsplanforslag er en søknad om godkjenning av planforslag.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b1e6124732ba994a": {
+      "id": "b1e6124732ba994a",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Fjernvarme sektoravgift er en avgiftsrapportering til NVE.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b3becaf8173c443b": {
+      "id": "b3becaf8173c443b",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Generell korrespondanse til Patentstyret i en sak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b702509f6d06bee7": {
+      "id": "b702509f6d06bee7",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Maskinelt vedleggsskjema for statistikk, teknisk komponent.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b818197a383f3837": {
+      "id": "b818197a383f3837",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Direkte opprettet kontrollerklæring er registrering av erklæring i byggesak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b962d182e29f555a": {
+      "id": "b962d182e29f555a",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om forlengelse av bergrettighet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b975b81264585c4e": {
+      "id": "b975b81264585c4e",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "LPID er en registrering i et register; navnet er kort og uklart.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b9f3a284f66b508e": {
+      "id": "b9f3a284f66b508e",
+      "handling": true,
+      "handlingstype": "endre",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Bytte bank for kapitalkonto er endring av opplysninger i saken.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bb18a4dee9480ad0": {
+      "id": "bb18a4dee9480ad0",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innberetning er en periodisk rapportering til Brønnøysundregistrene.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bc54685c3a635df9": {
+      "id": "bc54685c3a635df9",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Kompetansebevis for dyretransportsjåfør er en søknad om godkjenning eller kompetansebevis.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "beda8113225a9f4c": {
+      "id": "beda8113225a9f4c",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmeldingsliste for Mattilsynet er en rapport/innmelding av virksomhet til Mattilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bfaf1548743bbebc": {
+      "id": "bfaf1548743bbebc",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Sjåføravtale for ansatte er et internt personaldokument.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bff6c56f5518d13a": {
+      "id": "bff6c56f5518d13a",
+      "handling": true,
+      "handlingstype": "endre",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Oppdatering av jegerprøveinstruktør er en endring av registrerte opplysninger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

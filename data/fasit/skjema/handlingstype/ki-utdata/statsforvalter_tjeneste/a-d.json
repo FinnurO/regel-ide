@@ -1,0 +1,58 @@
+{
+  "svar": {
+    "d319086875b2223f": {
+      "id": "d319086875b2223f",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "tredjepart",
+      "konfidens": "lav",
+      "begrunnelse": "Godtgjøringsskjema for representanter og verger, antatt rapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d443a254e1385572": {
+      "id": "d443a254e1385572",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Mal for fullmakt som vedlegg, ikke egen tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d9e9cf1c82671a75": {
+      "id": "d9e9cf1c82671a75",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Varsel om planlagt utslipp av avløpsvann og oppfølgingsmeldinger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "da319e826306e810": {
+      "id": "da319e826306e810",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Samleside for digitale vergemålsskjema, ikke én handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "dab89dd947e20bab": {
+      "id": "dab89dd947e20bab",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Engelsk versjon av søknad om fri rettshjelp, antatt søknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "dce080ecb986b5b8": {
+      "id": "dce080ecb986b5b8",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Verje søker refusjon eller honorar via DFØ-portalen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

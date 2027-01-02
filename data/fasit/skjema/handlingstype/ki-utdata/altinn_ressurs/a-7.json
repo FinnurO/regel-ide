@@ -1,0 +1,65 @@
+{
+  "svar": {
+    "74a0b78172c9a6cf": {
+      "id": "74a0b78172c9a6cf",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "KRT-1093 er et rapporteringsskjema om minstekrav til risikovekt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "75183fea7d5da5ab": {
+      "id": "75183fea7d5da5ab",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Tilretteleggingsmidler er søknad om tilskudd.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "75acd2bd44e1dcdd": {
+      "id": "75acd2bd44e1dcdd",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Internoppgjør er en rapport til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "76fcaae24c8d1b7f": {
+      "id": "76fcaae24c8d1b7f",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Teknisk integrasjonsadapter for mottak, ikke et innbyggerrettet skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7ccc87e22c43a3f3": {
+      "id": "7ccc87e22c43a3f3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Sertifisering er en søknad om godkjenning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7d8dac37e1121066": {
+      "id": "7d8dac37e1121066",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om refusjon fra Tolletaten for privatpersoner.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "7dac201e16bcaa40": {
+      "id": "7dac201e16bcaa40",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Svar på innkalling til rekrutteringsmøte i Sivilforsvaret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

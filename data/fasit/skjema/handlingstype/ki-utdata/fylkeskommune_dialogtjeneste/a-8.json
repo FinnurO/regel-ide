@@ -1,0 +1,49 @@
+{
+  "svar": {
+    "80826acbd988744c": {
+      "id": "80826acbd988744c",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om midler fra regionalt kulturfond.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "83b355c779d0b635": {
+      "id": "83b355c779d0b635",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Inngåelse av intensjonsavtale om hospitering er en avtalehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "85de6b68b064fca5": {
+      "id": "85de6b68b064fca5",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Kort emnetittel uten handlingsverb, sannsynlig registrering/innmelding av felt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "88ba50d68a46cf40": {
+      "id": "88ba50d68a46cf40",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om stimuleringsmidler, en tilskuddsordning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "89161d62470c73ce": {
+      "id": "89161d62470c73ce",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Midtveisvurdering er en intern evaluering av deltaker.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "svar": {
+    "404dcd18c492a8d5": {
+      "id": "404dcd18c492a8d5",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Kontakt oppvekstombud er en generell henvendelse via kontaktskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4080b25f261e17cd": {
+      "id": "4080b25f261e17cd",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Vedleggsskjema til toppidrett er dokumentasjon til søknad om skoleplass.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "42ee2ac2f1ed4bda": {
+      "id": "42ee2ac2f1ed4bda",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Medarbeidersamtale-referat er internt personaldokument.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "43a5f810934646db": {
+      "id": "43a5f810934646db",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Vedleggsskjema bedriftsmodellen er dokumentasjon til søknad om opplæring.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "44e7ccb45631529a": {
+      "id": "44e7ccb45631529a",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Bedrift fyller ut oppfølgingsskjema som del av oppfølging.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4612432e1b1c599c": {
+      "id": "4612432e1b1c599c",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Forslag/innspill til fredning, ikke egen søknadshandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4663a302534fc401": {
+      "id": "4663a302534fc401",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Møte/arrangement mellom næring og forvaltning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "47a24d40e84b5ac5": {
+      "id": "47a24d40e84b5ac5",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av pasient med rettigheter gjøres typisk av tannhelsetjenesten for å registrere pasienten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4acbd9ee8762ce74": {
+      "id": "4acbd9ee8762ce74",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Valg av annet fremmedspråk er søknad om fritak/tilpasset opplæring.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4ad5b21d9a458dee": {
+      "id": "4ad5b21d9a458dee",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Folkevalgt søker om dekning av tapt arbeidsfortjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4b1bd39b87831e07": {
+      "id": "4b1bd39b87831e07",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Avtale om videreutdanning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4f302e5578b0048c": {
+      "id": "4f302e5578b0048c",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Kulturnæringsfondet er tilskuddsordning, skjemaet er søknad om tilskudd.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

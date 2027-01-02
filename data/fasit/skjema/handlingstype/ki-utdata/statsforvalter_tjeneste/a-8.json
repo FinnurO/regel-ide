@@ -1,0 +1,13 @@
+{
+  "svar": {
+    "8d7bc3e7c1ac59bc": {
+      "id": "8d7bc3e7c1ac59bc",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Samleside med sjekklister og veiledere, ikke et handlingsskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

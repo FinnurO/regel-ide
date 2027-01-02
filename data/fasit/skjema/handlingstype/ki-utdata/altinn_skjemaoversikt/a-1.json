@@ -1,0 +1,182 @@
+{
+  "svar": {
+    "101ad90400a44814": {
+      "id": "101ad90400a44814",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Aksjeoppgaven er periodisk rapportering til Skatteetaten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "10a391cf8d5157f4": {
+      "id": "10a391cf8d5157f4",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk rapportering av balanse til SSB.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "110b3fd9080ec525": {
+      "id": "110b3fd9080ec525",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Deklarering av betalingsmidler er en pålagt melding ved inn-/utreise.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "11cf42ef39636a3c": {
+      "id": "11cf42ef39636a3c",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som vassdragsteknisk ansvarlig.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "14c9b945d42f8b94": {
+      "id": "14c9b945d42f8b94",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av ansvarlig leder for godkjent verksted.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "14ca540f7577f818": {
+      "id": "14ca540f7577f818",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Samleside for informasjon om kjøretøy, ikke et handlingsskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "14f7773b35107dde": {
+      "id": "14f7773b35107dde",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Taksering av naturskade utført av sakkyndig på vegne av Landbruksdirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "150c7410269e96ed": {
+      "id": "150c7410269e96ed",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema knyttet til godkjenning/autorisasjon av ortopediingeniører.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "154c40f9c0834d11": {
+      "id": "154c40f9c0834d11",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Digitalt dødsbo er en tjeneste for å håndtere/erklære et dødsbo.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1591b733968305d4": {
+      "id": "1591b733968305d4",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som parkeringskontrollør hos Statens vegvesen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "159d5dcfbdd182d3": {
+      "id": "159d5dcfbdd182d3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som faglig ansvarlig.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "17ec6ca45b8911a7": {
+      "id": "17ec6ca45b8911a7",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "KRT-rapportering til Finanstilsynet, utgått skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "180d198ad02422fb": {
+      "id": "180d198ad02422fb",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad/konsesjonssøknad om erverv av vannfall.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "184218f9f32b85af": {
+      "id": "184218f9f32b85af",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Uklart navn uten beskrivelse, sannsynligvis intern forsendelse i straffesak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "187864ca2d4b8b0b": {
+      "id": "187864ca2d4b8b0b",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om førerkort/sertifikat for utrykningskjøretøy.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1953d4076b76231f": {
+      "id": "1953d4076b76231f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som inseminør.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1b5df08f85a5aa4a": {
+      "id": "1b5df08f85a5aa4a",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "PlanNett er en samleside/informasjonsløsning, ikke et tjenesteskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1d3b2a437268a881": {
+      "id": "1d3b2a437268a881",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Emneord for helsepersonellgruppe, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1d892527918df679": {
+      "id": "1d892527918df679",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Emneord for yrkesgruppe, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1e6a1e2c3f897f39": {
+      "id": "1e6a1e2c3f897f39",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for godkjenning av faglig ansvarlig, en søknad om godkjenning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

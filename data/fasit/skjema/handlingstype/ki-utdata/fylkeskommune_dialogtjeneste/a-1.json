@@ -1,0 +1,31 @@
+{
+  "svar": {
+    "174ae2c9fc9f1868": {
+      "id": "174ae2c9fc9f1868",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilrettelegging for avgangselever med nedsatt funksjonsevne.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1753d9f7872fd709": {
+      "id": "1753d9f7872fd709",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for å sende dokumentasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "1d4d0d6a53fc978b": {
+      "id": "1d4d0d6a53fc978b",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Forhåndsavtale om læreplass er en avtaleinngåelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

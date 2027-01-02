@@ -1,0 +1,67 @@
+{
+  "svar": {
+    "e31aab48b41229c2": {
+      "id": "e31aab48b41229c2",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Karriereveiledning for flyktninger er bestilling av en veiledningstjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e366b02e5696181d": {
+      "id": "e366b02e5696181d",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Tilleggsopplysninger til søknad om fordypning er dokumentasjon i en søknadssak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea45cbc5a10c18cf": {
+      "id": "ea45cbc5a10c18cf",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Låneavtale for elev.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eb25b833fd44b716": {
+      "id": "eb25b833fd44b716",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Fagskolen emne, mulig søknad/registrering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ed01277963b88580": {
+      "id": "ed01277963b88580",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Vedleggsskjema for søkere til toppidrett er dokumentasjon til søknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ee1757f354d8c9ad": {
+      "id": "ee1757f354d8c9ad",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Utviklingssamtale for ledere er internt personalarbeid.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ee8f2e1e3ba4077a": {
+      "id": "ee8f2e1e3ba4077a",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Uklar tittel uten handlingsverb, sannsynlig informasjon/kurs.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

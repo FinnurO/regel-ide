@@ -1,0 +1,126 @@
+{
+  "svar": {
+    "90341f45cfbbf84f": {
+      "id": "90341f45cfbbf84f",
+      "handling": false,
+      "konfidens": "hoy",
+      "begrunnelse": "Informasjonsside om nettundervisning, ikke en handling i en tjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "91220f81f20de1e9": {
+      "id": "91220f81f20de1e9",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om å gjennomføre arrangement langs fylkesvei.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9474e63382f82e72": {
+      "id": "9474e63382f82e72",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Fullføringsplan er sannsynlig elevdokument, uklar handlingstype.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "947cf77d32a6f155": {
+      "id": "947cf77d32a6f155",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Kurs-/opplæringstilbud, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9542bd817783e4c6": {
+      "id": "9542bd817783e4c6",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Møteservering er intern bestilling av servering, ikke innbyggertjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "98d3367725c06121": {
+      "id": "98d3367725c06121",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av byggeplan er dokumentasjon til en sak om trafikksikkerhetstiltak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "99d5eadded874d8f": {
+      "id": "99d5eadded874d8f",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Svarer på tilbud om opplæring, verken søknad eller oppsigelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9b588276d65f2803": {
+      "id": "9b588276d65f2803",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Innsøking til moduler er en søknad om opptak til utdanning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9ba051cc357e38b2": {
+      "id": "9ba051cc357e38b2",
+      "handling": false,
+      "konfidens": "hoy",
+      "begrunnelse": "Kalkulator, ikke en skjemahandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9d54b01ecc080c0b": {
+      "id": "9d54b01ecc080c0b",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Sender dokumentasjon for fravær på eksamensdagen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9d5cef536e98854d": {
+      "id": "9d5cef536e98854d",
+      "handling": true,
+      "handlingstype": "gi_samtykke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Ansvarsbekreftelse for sikret sone og fotografering, samtykke.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9df034432a4f0f8e": {
+      "id": "9df034432a4f0f8e",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tilrettelagt skoleskyss er en søknad om en ytelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9e09decb2d71edad": {
+      "id": "9e09decb2d71edad",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmelding av elev til opplæring er en melding.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9e916ae214c3dd9d": {
+      "id": "9e916ae214c3dd9d",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Studiekontrakt inngås som del av opptak, nærmest avtale.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

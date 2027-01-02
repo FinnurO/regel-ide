@@ -1,0 +1,85 @@
+{
+  "svar": {
+    "f1cd429a58ef5698": {
+      "id": "f1cd429a58ef5698",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Rapportering om betydelige cybertrusler til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f2aee50856fba99b": {
+      "id": "f2aee50856fba99b",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Svarskjema til Norsk Helsenett er en generell tilbakemelding uten klar handlingstype.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f6337c778c0436bc": {
+      "id": "f6337c778c0436bc",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av merdkanttransaksjoner til Fiskeridirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f66f1d2ed178f124": {
+      "id": "f66f1d2ed178f124",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Rapportering av statistikk.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f698a15b06ed4b58": {
+      "id": "f698a15b06ed4b58",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Rapportering til Finanstilsynet om hvitvasking.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "f6ba1e945507166f": {
+      "id": "f6ba1e945507166f",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innmeldingsliste til Helsedirektoratet er sannsynligvis en rapportering av data fra helseforetak eller kommuner.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fa62e6d7d6b0e76d": {
+      "id": "fa62e6d7d6b0e76d",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Egenerklæring om tuberkulose er en helseerklæring som innbyggeren gir, typisk rapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fa68df2dbfd21bfd": {
+      "id": "fa68df2dbfd21bfd",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidensens": "middel",
+      "begrunnelse": "Dangerous Goods er deklarasjon/rapportering av farlig gods til Luftfartstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "fb84508af4d44191": {
+      "id": "fb84508af4d44191",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innsending fra privatperson til Helfo gjelder dokumentasjon i en sak, som refusjonskrav eller vedlegg.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

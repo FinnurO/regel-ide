@@ -1,0 +1,112 @@
+{
+  "svar": {
+    "307c6cc2080e729b": {
+      "id": "307c6cc2080e729b",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Signering av gravferdsansvar registrerer ansvarsforhold.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "31d8bce4b8d08ef7": {
+      "id": "31d8bce4b8d08ef7",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Drosjesentral er en tillatelse/bevilling, og skjemaet brukes til å søke om slik tillatelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "324245d026767478": {
+      "id": "324245d026767478",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Periodisk statistikkrapportering til SSB for campingplass.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "355f631869de31eb": {
+      "id": "355f631869de31eb",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Anonymt skjema fra Utdanningsdirektoratet er en undersøkelse eller tilbakemelding, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "35c957d8c91a9587": {
+      "id": "35c957d8c91a9587",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Kontaktinformasjon for folkevalgte er internt for virksomheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "386a26464b06bb16": {
+      "id": "386a26464b06bb16",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Oppstartsskjema for digitaliseringsstrategien er internt/veiledning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3acfffcb269cbc47": {
+      "id": "3acfffcb269cbc47",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Elvirksomhetsregisteret brukes til å registrere virksomhet som driver med elektriske anlegg.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3d09675145886bf0": {
+      "id": "3d09675145886bf0",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Fullstendighetserklæring for årlig vergeregnskap er en erklæring som rapporterer at regnskapet er fullstendig.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3d77955ed6c78101": {
+      "id": "3d77955ed6c78101",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for støtteordning er søknad om tilskudd.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3dafde001b163dd1": {
+      "id": "3dafde001b163dd1",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Uklar forkortelse uten beskrivelse; sannsynligvis internt eller informasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3e943aab4e4a8d90": {
+      "id": "3e943aab4e4a8d90",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Egenpresentasjon for fosterhjem er del av en søknad om å bli fosterhjem.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3ec04022373cc605": {
+      "id": "3ec04022373cc605",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om kompetansebevis godkjent av Mattilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

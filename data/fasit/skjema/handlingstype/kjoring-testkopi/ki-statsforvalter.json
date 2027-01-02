@@ -1,0 +1,59 @@
+{
+ "statsforvalter_tjeneste": {
+  "kilde": "statsforvalter_tjeneste",
+  "malegruppe": "statsforvalter_tjeneste",
+  "skriv": false,
+  "kiKall": true,
+  "versjon": "2027-01-02a",
+  "promptversjon": "handlingstype-v1",
+  "skjema": 231,
+  "handlinger": 460,
+  "unikeTilKi": 76,
+  "utenKiSvar": 0,
+  "perType": {
+   "soke": 90,
+   "melde": 75,
+   "rapportere": 29,
+   "(ikke handling)": 15,
+   "klage": 14,
+   "registrere": 4,
+   "gi_samtykke": 2,
+   "annet": 1,
+   "endre": 1
+  },
+  "sikrePerType": {},
+  "perSpor": {
+   "ki": 76,
+   "melde": 63,
+   "soke": 36,
+   "rapportere": 21,
+   "tillatelse": 15,
+   "klage": 14,
+   "utelat": 4,
+   "registrere": 1,
+   "samtykke": 1
+  },
+  "perUtfortAv": {
+   "soker": 206,
+   "(ingen)": 15,
+   "tredjepart": 6,
+   "forvaltning": 4
+  },
+  "kallGjort": 4,
+  "tokensInn": 10778,
+  "tokensUt": 4534,
+  "kostnadEur": 0.014,
+  "kostnadGrunnlag": "4 kall med kostnaden fra leverandøren (usage.cost).",
+  "skriving": {
+   "nye": 0,
+   "oppdatert": 0,
+   "uendret": 0,
+   "foreldet": 0,
+   "handlingerOppdatert": 0,
+   "handlingerUendret": 0,
+   "handlingerBeskyttet": 0
+  },
+  "hull": [],
+  "skjema_med_handlinger": 460
+ }
+}

@@ -1,0 +1,202 @@
+{
+  "svar": {
+    "e02f5b1bae149789": {
+      "id": "e02f5b1bae149789",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Innsending av tiltaksplan er pålagt rapportering for CO2-kompensasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e060f6068fe30b53": {
+      "id": "e060f6068fe30b53",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Systemleverandør erklærer produkterklæring for kassasystemer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e100f5cff08dcc1e": {
+      "id": "e100f5cff08dcc1e",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om erstatning for tiltak etter radioaktivitet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e2124152b4046451": {
+      "id": "e2124152b4046451",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som fiskehelsebiolog.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e2c2e4cb1f855446": {
+      "id": "e2c2e4cb1f855446",
+      "handling": true,
+      "handlingstype": "bestille",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Navn tyder på bestilling/oppsett av SvarUt for privatpersoner, usikkert.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e3b95345d4ad85ab": {
+      "id": "e3b95345d4ad85ab",
+      "handling": true,
+      "handlingstype": "endre",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Ajourhold av arealbrukskart er oppdatering/endring av registrerte opplysninger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e52964cfd43c0ec6": {
+      "id": "e52964cfd43c0ec6",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon/godkjenning som jordmor via Helsedirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e547c13fea9fe5ac": {
+      "id": "e547c13fea9fe5ac",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om godkjenning som teknisk sprengningskyndig.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e56dbe6a4ae1e39d": {
+      "id": "e56dbe6a4ae1e39d",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Parkeringsregisteret er registrering av opplysninger i et register.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e5e0425596090f5f": {
+      "id": "e5e0425596090f5f",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Rapporteringsskjema for konsolidert ESG (utgått).",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e63c32d817617195": {
+      "id": "e63c32d817617195",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "KRT-rapportering til Finanstilsynet, utgått skjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e6d8f29fbeea4cf3": {
+      "id": "e6d8f29fbeea4cf3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om godkjenning som taksidermist.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e9f4820f6964ab25": {
+      "id": "e9f4820f6964ab25",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Melding om landing og mottak av fisk til Fiskeridirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea0652dad820f036": {
+      "id": "ea0652dad820f036",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av lønnsomhet for fiskeflåten til Fiskeridirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea394a1fb239f6e2": {
+      "id": "ea394a1fb239f6e2",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om erstatning etter pålagt nedslakting.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ebfc73812634d52c": {
+      "id": "ebfc73812634d52c",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som vekter.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ebffd4c13fca5df3": {
+      "id": "ebffd4c13fca5df3",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som kiropraktor.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ec1d61fc9e91c105": {
+      "id": "ec1d61fc9e91c105",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av fakturerings- og statistikkdata er periodisk rapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ec70be67b7c84d69": {
+      "id": "ec70be67b7c84d69",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Rapporteringsskjema for ESG til Finanstilsynet (utgått).",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ec98e3be68b4e7ea": {
+      "id": "ec98e3be68b4e7ea",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Navnet angir en persongruppe; sannsynlig registrering i kompetanseregister.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "edc21ff6f8a3a018": {
+      "id": "edc21ff6f8a3a018",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Emneord for yrkesgruppe, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "edd1d49dbb237ac4": {
+      "id": "edd1d49dbb237ac4",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som tannpleier.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

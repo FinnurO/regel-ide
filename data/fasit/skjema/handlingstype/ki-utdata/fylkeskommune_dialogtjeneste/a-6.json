@@ -1,0 +1,58 @@
+{
+  "svar": {
+    "604aebfad7f466d2": {
+      "id": "604aebfad7f466d2",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Emnetittel uten handlingsverb, uklart om det er innmelding eller info.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "63e4397cfc304640": {
+      "id": "63e4397cfc304640",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Påmeldingsskjema til kurs er ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "696b16a40c872826": {
+      "id": "696b16a40c872826",
+      "handling": true,
+      "handlingstype": "klage",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Klageskjema for eksamen er klage på et vedtak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "69a7c2ee9293c8ac": {
+      "id": "69a7c2ee9293c8ac",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Kontakt Bypakke er et generelt kontaktskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "6ab60dd795137e69": {
+      "id": "6ab60dd795137e69",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Intern delegasjon i fylkestinget.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "6b4365bff5c61c15": {
+      "id": "6b4365bff5c61c15",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Innsending av spørsmål til fylkestinget er en politisk/administrativ prosess, ikke en innbyggertjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

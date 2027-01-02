@@ -1,0 +1,118 @@
+{
+  "svar": {
+    "e05cdda932a97ef6": {
+      "id": "e05cdda932a97ef6",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Statusskjema for strategi er internt oppfølgingsskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e23c5f1a7c427c34": {
+      "id": "e23c5f1a7c427c34",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Melding om bivirkninger ved kosmetikk, typisk fra forbruker/helsepersonell.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e2b01d7a37a1b17d": {
+      "id": "e2b01d7a37a1b17d",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Privat rekvirent begjærer konkurs, en rettslig handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e31d66392978f099": {
+      "id": "e31d66392978f099",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Registrering av utlodning i registerenheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e479e94551678d26": {
+      "id": "e479e94551678d26",
+      "handling": true,
+      "handlingstype": "klage",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Støyklageskjema er klage på støy.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e4a5213f340c6699": {
+      "id": "e4a5213f340c6699",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Avtalevilkår for register er informasjon om vilkår, ikke et handlingsskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e505e08ff7e0c023": {
+      "id": "e505e08ff7e0c023",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet brukes til å sende inn PDF-dokumentasjon til Helse Møre og Romsdal.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "e80a44e493fa6835": {
+      "id": "e80a44e493fa6835",
+      "handling": true,
+      "handlingstype": "endre",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Oppdatering av personopplysninger til Sivilforsvaret er en endring av registrerte opplysninger.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ea4fbbcf4743c1f2": {
+      "id": "ea4fbbcf4743c1f2",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av virksomhet som mottar og produserer vegetabiler.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "eac712838194bae1": {
+      "id": "eac712838194bae1",
+      "handling": false,
+      "begrunnelse": "Intern databehandleravtale, ikke en innbyggertjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ec28548dbfa2475a": {
+      "id": "ec28548dbfa2475a",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Dommerforsikring for forliksrådsmedlemmer er en erklæring som avgis av den som skal verve som dommer, en form for registrering av habilitet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ecdfbd40f3f106bd": {
+      "id": "ecdfbd40f3f106bd",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning av ny fagskoleutdanning på fullmakt.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "efe4f2070309446b": {
+      "id": "efe4f2070309446b",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "soker",
+      "konfidens": "lav",
+      "begrunnelse": "Algeskjema er et innrapporteringsskjema for algeobservasjoner, mest sannsynlig en melding/rapport til Havforskningsinstituttet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

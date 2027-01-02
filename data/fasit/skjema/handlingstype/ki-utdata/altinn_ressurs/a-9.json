@@ -1,0 +1,85 @@
+{
+  "svar": {
+    "92c31950975a8e6a": {
+      "id": "92c31950975a8e6a",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Deklarasjon av standardscenario er en erklæring/melding til Luftfartstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9505c9cb5e0c1716": {
+      "id": "9505c9cb5e0c1716",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Innrapportering av årsavgift for undersøkelsesretter er pålagt periodisk rapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "99dc343ee08df813": {
+      "id": "99dc343ee08df813",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av virksomhet som produserer drikkevarer hos Mattilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9a5db3a12792680e": {
+      "id": "9a5db3a12792680e",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Oppfølging av brønnbane er rapportering til Sokkeldirektoratet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9ad5ac88a172d027": {
+      "id": "9ad5ac88a172d027",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Opprettelse av kapitalkonto er en registrering hos Sivilrettsforvaltningen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9c07ad62e7c3462a": {
+      "id": "9c07ad62e7c3462a",
+      "handling": true,
+      "handlingstype": "endre",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Endring/oppgi kontonummer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9d3e4002e57a23a0": {
+      "id": "9d3e4002e57a23a0",
+      "handling": true,
+      "handlingstype": "ettersende_dokumentasjon",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Innhenting av dokumentasjon til rettssak er en anmodning om å sende dokumentasjon, typisk fra sakkyndig.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9f5053a31ccc93c4": {
+      "id": "9f5053a31ccc93c4",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Erklæring om barnets helse gis typisk av helsepersonell eller foresatte som dokumentasjon til kommunen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9f5c99c10efcb744": {
+      "id": "9f5c99c10efcb744",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av virksomhet for matkontaktmaterialer hos Mattilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

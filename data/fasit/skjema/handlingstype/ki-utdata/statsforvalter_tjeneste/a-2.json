@@ -1,0 +1,76 @@
+{
+  "svar": {
+    "20224516b1f5f5fc": {
+      "id": "20224516b1f5f5fc",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Kalkulator, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "245d656b9d8600a6": {
+      "id": "245d656b9d8600a6",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om mobbing eller dårlig skolemiljø for barn uten eID.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "24aa8226bd844f7a": {
+      "id": "24aa8226bd844f7a",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om mobbing eller dårleg skulemiljø til Statsforvaltaren.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "273014c1069f7656": {
+      "id": "273014c1069f7656",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tillatelse til fysiske tiltak i vassdrag.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "28a49d354270df15": {
+      "id": "28a49d354270df15",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om vurdering av særskilt løyve etter forureiningslova § 11.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2a90cb7922866b68": {
+      "id": "2a90cb7922866b68",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tilskot til vassmiljøtiltak og kalking.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2b6ca9b5fb5e8855": {
+      "id": "2b6ca9b5fb5e8855",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om godkjenning som petroleumslege eller dykkerlege.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "2b98f971885e37c7": {
+      "id": "2b98f971885e37c7",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "tredjepart",
+      "konfidens": "middels",
+      "begrunnelse": "Verje rapporterer økonomisk status for personen de er verje for, en pliktig rapportering på vegne av en annen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

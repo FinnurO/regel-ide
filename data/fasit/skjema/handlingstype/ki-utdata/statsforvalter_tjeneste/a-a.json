@@ -1,0 +1,22 @@
+{
+  "svar": {
+    "aabcddc9b1f03b42": {
+      "id": "aabcddc9b1f03b42",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Samleside med skjema for flere forurensningstema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "ae2597eafab8df74": {
+      "id": "ae2597eafab8df74",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Melde fra om medlemmer i nytt forliksråd.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

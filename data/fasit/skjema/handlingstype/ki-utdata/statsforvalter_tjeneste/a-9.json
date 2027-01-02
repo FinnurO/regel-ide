@@ -1,0 +1,58 @@
+{
+  "svar": {
+    "9229ba17d063125f": {
+      "id": "9229ba17d063125f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Kommuner og firmaer søker om tilgang til sensitivartsportal.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9392e37275a566bd": {
+      "id": "9392e37275a566bd",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Verje søker om godtgjering og utgiftsdekning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "93be0d2c0c7c87b4": {
+      "id": "93be0d2c0c7c87b4",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Trossamfunn søker om registrering, tilskudd og godkjenning.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "94154fa58ffee965": {
+      "id": "94154fa58ffee965",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Kommunen melder fra om oppnevnt stedfortreder i forliksrådet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "9868095effa869c2": {
+      "id": "9868095effa869c2",
+      "handling": true,
+      "handlingstype": "endre",
+      "utfort_av": "forvaltning",
+      "konfidens": "middels",
+      "begrunnelse": "Opprette, endre og slette brukertilganger for kommuner og statsforvaltere.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "999c959bc2305627": {
+      "id": "999c959bc2305627",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Virksomheter søker dispensasjon for forlenget åpning av snøskuterløyper.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

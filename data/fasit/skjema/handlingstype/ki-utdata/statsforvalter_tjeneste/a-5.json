@@ -1,0 +1,49 @@
+{
+  "svar": {
+    "51c05f7ef6f38ef6": {
+      "id": "51c05f7ef6f38ef6",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "forvaltning",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for deltakelse, veiledning og opptrening er rapportering.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "53f28c078ab9830b": {
+      "id": "53f28c078ab9830b",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Verje stadfester at oppdraget tas imot.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5a245c3b99d4e146": {
+      "id": "5a245c3b99d4e146",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Vidareutdanning under skuleutvikling er kursdeltakelse/påmelding.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5d696a6d94c9e2d1": {
+      "id": "5d696a6d94c9e2d1",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Varsel om akutt utslipp av avløpsvann.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "5dd786693c168d62": {
+      "id": "5dd786693c168d62",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Papirskjema for mudring, dumping og utfylling, sannsynlig søknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

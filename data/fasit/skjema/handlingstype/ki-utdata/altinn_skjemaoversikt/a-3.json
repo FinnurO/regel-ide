@@ -1,0 +1,92 @@
+{
+  "svar": {
+    "315ec942511bea02": {
+      "id": "315ec942511bea02",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Viser til en rolle/registrering av bibliotekfaglig leder, ikke en innbyggerhandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "319308cda23e713a": {
+      "id": "319308cda23e713a",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til riving og opprydding av pelsdyrhus.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "330c0bd1fa3a8f1f": {
+      "id": "330c0bd1fa3a8f1f",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt ved tiltak som kan medføre store forurensningsproblemer.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "35a000e5bf3609c4": {
+      "id": "35a000e5bf3609c4",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Opplysningsskjema om avtale- og salgsvilkår ved særskattepliktig realisasjon.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "35d2f96d73301acb": {
+      "id": "35d2f96d73301acb",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som naprapat.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3676cc5d4e619071": {
+      "id": "3676cc5d4e619071",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for godkjenning/bevilling som linjemontør klasse B.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3697ef9a4680b41f": {
+      "id": "3697ef9a4680b41f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som undervisningsansvarlig for utrykningskurs.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "378400166b270b08": {
+      "id": "378400166b270b08",
+      "handling": false,
+      "konfidens": "lav",
+      "begrunnelse": "Emne uten handling; muligens innrapportering, men uklart.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3c38116cbb6b821b": {
+      "id": "3c38116cbb6b821b",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som helsesekretær.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3f1ac916d8cbac16": {
+      "id": "3f1ac916d8cbac16",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Arbeidsgiver mottar/registrerer skattekort for ansatte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

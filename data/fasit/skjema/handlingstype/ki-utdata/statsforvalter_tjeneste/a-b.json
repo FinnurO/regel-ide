@@ -1,0 +1,67 @@
+{
+  "svar": {
+    "b18a3e0130d19d8c": {
+      "id": "b18a3e0130d19d8c",
+      "handling": true,
+      "handlingstype": "annet",
+      "utfort_av": "forvaltning",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for tvang og makt etter kap. 9, brukes av kommunen.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b249bd8e0cfa8ffb": {
+      "id": "b249bd8e0cfa8ffb",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Husdyreigarar kan søkje om støtte til akutte tiltak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b2b9f3ee11ebc19b": {
+      "id": "b2b9f3ee11ebc19b",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "forvaltning",
+      "konfidens": "middels",
+      "begrunnelse": "Signeringsprotokoll for veiledning og trening etter tvangsregelverket.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b67d5b41a22125b5": {
+      "id": "b67d5b41a22125b5",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Melde om overføring av siidaandel til ny eier.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "b9f2a791116c54ba": {
+      "id": "b9f2a791116c54ba",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Samme søknad om anerkjennelse av ekteskap, annet filformat.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bcc6d885faa3583f": {
+      "id": "bcc6d885faa3583f",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Kommunar, organisasjonar og andre kan søkje om støtte til konfliktdempande tiltak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "bd98a00c9e0b2f7c": {
+      "id": "bd98a00c9e0b2f7c",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Kalkulator, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

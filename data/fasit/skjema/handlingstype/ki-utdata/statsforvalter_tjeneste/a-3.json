@@ -1,0 +1,40 @@
+{
+  "svar": {
+    "31914c14b9fb2962": {
+      "id": "31914c14b9fb2962",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "tredjepart",
+      "konfidens": "hoy",
+      "begrunnelse": "Barnevernsinstitusjon melder fra om barns kontakt med politiet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3831490259b3ee33": {
+      "id": "3831490259b3ee33",
+      "handling": true,
+      "handlingstype": "gi_samtykke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Gir eller trekker fullmakt til å opptre på egne vegne i sak.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3c4c1c7ed61e36bf": {
+      "id": "3c4c1c7ed61e36bf",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Privatpersoner søker om fri rettshjelp.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "3e4f2b5d0738de99": {
+      "id": "3e4f2b5d0738de99",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Skogeiere legger inn krav om utbetaling fra skogfond.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

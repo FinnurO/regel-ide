@@ -1,0 +1,137 @@
+{
+  "svar": {
+    "402857635c7ba078": {
+      "id": "402857635c7ba078",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om forlengelse av bergrettighet (utland).",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "42aa8cbb6ad2ff8e": {
+      "id": "42aa8cbb6ad2ff8e",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Årsregnskap for foreninger er regnskapsrapportering til Frivillighetsregisteret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4369ae316c1c7229": {
+      "id": "4369ae316c1c7229",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Eigenpresentasjon for fosterheim er del av en søknad om å bli fosterhjem.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "44f14e6db85098f8": {
+      "id": "44f14e6db85098f8",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "RA-skjema fra SSB er periodisk statistikkrapportering fra virksomheter.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "46ac7d5681a57c98": {
+      "id": "46ac7d5681a57c98",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Uhell ved transport av farlig gods er melding/varsel.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "48e42d82f2d8addf": {
+      "id": "48e42d82f2d8addf",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Søknad om fristilling av bergrettighet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4a54c9a2a3fb2316": {
+      "id": "4a54c9a2a3fb2316",
+      "handling": true,
+      "handlingstype": "klage",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Pasient klager på helsetjenesten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4c51e0b524fedbd6": {
+      "id": "4c51e0b524fedbd6",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middel",
+      "begrunnelse": "Reinnsending av EBA XBRL-rapport til Finanstilsynet.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4cb8356974313b3f": {
+      "id": "4cb8356974313b3f",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Melding om reklassifisering av brønnbane til myndigheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4ea40978fa72b8d6": {
+      "id": "4ea40978fa72b8d6",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "lav",
+      "begrunnelse": "Oppstartsveileder er informasjon/veiledning, ikke en handling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4f4c6683e52e2205": {
+      "id": "4f4c6683e52e2205",
+      "handling": true,
+      "handlingstype": "melde",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Privat skifte av dødsbo meldes til myndigheten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4f50bcaab6ac3d39": {
+      "id": "4f50bcaab6ac3d39",
+      "handling": true,
+      "handlingstype": "gi_samtykke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Fullmektig erklærer representasjon i skatteforhold.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4f6ccb79fb896fb3": {
+      "id": "4f6ccb79fb896fb3",
+      "handling": false,
+      "konfidens": "middels",
+      "begrunnelse": "Interesseskjema for medfinansieringsordningen er en generell interessehenvendelse, ikke en formell søknad.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4f9e8e204eba1943": {
+      "id": "4f9e8e204eba1943",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Periodisk egenerklæring om helse for Sivilforsvaret.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "4fef418b094c29bf": {
+      "id": "4fef418b094c29bf",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Gjennomført slakting av oppdrettsfisk er en melding/rapport til Mattilsynet om slakting.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}

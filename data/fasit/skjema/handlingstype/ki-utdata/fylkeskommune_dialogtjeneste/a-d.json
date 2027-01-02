@@ -1,0 +1,108 @@
+{
+  "svar": {
+    "d09e8bb3aa830e86": {
+      "id": "d09e8bb3aa830e86",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Kontakt ombud er en generell henvendelse via kontaktskjema.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d290f44ec211b9ed": {
+      "id": "d290f44ec211b9ed",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "middels",
+      "begrunnelse": "Leiekontrakt er en avtale, ikke en søknadshandling i tjeneste.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d404f0b954febe3b": {
+      "id": "d404f0b954febe3b",
+      "handling": false,
+      "konfidens": "hoy",
+      "begrunnelse": "Tilbakemelding om tekniske feil, generell henvendelse.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d4dbbc5995d9c016": {
+      "id": "d4dbbc5995d9c016",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Avtale om opplæring i bedrift.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d74a8c4d006e5bb0": {
+      "id": "d74a8c4d006e5bb0",
+      "handling": true,
+      "handlingstype": "soke",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Valg av annen skole enn nærskole er søknad om skoleplass.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "d94573e8f28738db": {
+      "id": "d94573e8f28738db",
+      "handling": true,
+      "handlingstype": "registrere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Egenerklæring for prøvenemndsmedlem.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "db2700e5f413f5d2": {
+      "id": "db2700e5f413f5d2",
+      "handling": false,
+      "konfidens": "hoy",
+      "begrunnelse": "IT-regler/informasjon for ansatte.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "dc2d96e32f980414": {
+      "id": "dc2d96e32f980414",
+      "handling": true,
+      "handlingstype": "avslutte",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Heving av lærekontrakt avslutter et kontraktsforhold.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "dcf51710b8c61cde": {
+      "id": "dcf51710b8c61cde",
+      "handling": true,
+      "handlingstype": "si_opp",
+      "utfort_av": "soker",
+      "konfidens": "hoy",
+      "begrunnelse": "Takker nei til språkopplæring, tilsvarer å avslå tjenesten.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "dda5805b6602aeb5": {
+      "id": "dda5805b6602aeb5",
+      "handling": false,
+      "handlingstype": null,
+      "utfort_av": null,
+      "konfidens": "hoy",
+      "begrunnelse": "Forslag til nominasjon av prøvenemdsmedlem, ikke en tjenestehandling.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "de615cab031c0244": {
+      "id": "de615cab031c0244",
+      "handling": true,
+      "handlingstype": "be_om_innsyn",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for å be om tilgang til personaldokumentasjon er en innsynsforespørsel.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    "dfc5ae7ca49e0d85": {
+      "id": "dfc5ae7ca49e0d85",
+      "handling": true,
+      "handlingstype": "rapportere",
+      "utfort_av": "soker",
+      "konfidens": "middels",
+      "begrunnelse": "Bekreftelse på gjennomført opplæring i yrkessjåførfaget.",
+      "modell": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    }
+  }
+}
