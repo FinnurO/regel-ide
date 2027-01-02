@@ -447,6 +447,39 @@ def kontroll6(mid, ut, maling_k6, etter_k6, hjemmel_usikker=None):
     return ut
 
 
+def forurensningsrunden(mid, ut, maling_fmh, rettet):
+    """[Ny, forurensningsrunden 2027-01-02, docs/41 §10] Seks mastere viste bare til kapitler i forurensningsforskriften. Alle seks ble vurdert
+    (hele populasjonen) av to uavhengige juristagenter i to runder (forurensning-masterhjemmel/maling.json). En master får paragrafene bare når
+    begge juristene i siste runde sa riktig (rettet_i_forurensningsrunden i rettelser.json); da er hjemmelen målt direkte for masteren og er
+    «sikker». Ellers beholder masteren kapittelet, statusen er uendret, og saken står på uklarhetslista."""
+    if not ut or not maling_fmh:
+        return ut
+    siste = maling_fmh["runder"][max(maling_fmh["runder"])]
+    pm = siste["per_master"].get(mid)
+    if pm is None:
+        return ut
+    assert rettet == pm["begge_riktig"], f"{mid}: rettet_i_forurensningsrunden i rettelser.json stemmer ikke med målingen"
+    if pm["begge_riktig"]:
+        ut["hjemmel"] = {**ut["hjemmel"], "status": "sikker", "kontrollert": True, "i_utvalget": True,
+                         "maling": f"forurensningsrunden {maling_fmh['dato']}",
+                         "grunn": "Paragrafene i forurensningsforskriften er avgjort av to uavhengige juristagenter; begge sa riktig (hele populasjonen)."}
+    return ut
+
+
+def forurensningsrunden_merknad(mid, maling_fmh):
+    if not maling_fmh:
+        return None
+    n = max(maling_fmh["runder"])
+    pm = maling_fmh["runder"][n]["per_master"].get(mid)
+    if pm is None:
+        return None
+    if pm["begge_riktig"]:
+        return (f"Forurensningsrunden ({maling_fmh['dato']}): kapittelhenvisningen til forurensningsforskriften er erstattet med "
+                f"{', '.join('§ ' + x for x in pm['paragrafer'])}. Begge juristagentene i runde {n} sa riktig (to juristagenter, KI).")
+    return (f"Forurensningsrunden ({maling_fmh['dato']}): paragrafene {', '.join('§ ' + x for x in pm['paragrafer'])} ble ikke avgjort "
+            f"(svarene i runde {n}: {', '.join(pm['svar'].values())}). Kapittelhenvisningen står, og saken er på uklarhetslista.")
+
+
 def myndighetskilde(tekst, lover):
     """lov_direkte, forskrift_tillagt eller delegert_statlig (juristrunden 2026-12-24). Delegert: jordlova, konsesjonsloven og skogbrukslova, der
     loven sier «departementet» og myndigheten er lagt til kommunen ved forskrift 8. desember 2003 nr. 1479. Forskrift: alle delene av hjemmelen
@@ -510,6 +543,9 @@ def main():
     # [Ny, kontrollmåling 6 2026-12-26] Kontrollmåling 6 av masterne rettet etter kontrollmåling 5 og i jordlova-runden (status per master).
     k6fil = MAPPE / "presisjon" / "maling-kontroll6.json"
     maling_k6 = json.loads(k6fil.read_text(encoding="utf-8")) if k6fil.exists() else None
+    # [Ny, forurensningsrunden 2027-01-02] Hjemmelen i forurensningsforskriften for masterne som bare viste til kapitler (docs/41 §10).
+    fmhfil = MAPPE.parent / "forurensning-masterhjemmel" / "maling.json"
+    maling_fmh = json.loads(fmhfil.read_text(encoding="utf-8")) if fmhfil.exists() else None
     kilder = {}
     mastere, ikke_mastere = [], []
     rm = rettelser.get("mastere", {})
@@ -543,7 +579,8 @@ def main():
         if mid in fjernet:
             continue
         r = rm.get(mid, {})
-        k = {**k, **{f: v for f, v in r.items() if f in ("navn", "formal", "resultat", "hjemmel", "art", "rolle", "malgruppe", "omrade")}}
+        # [ENDRET, forurensningsrunden 2027-01-02] «merknad» kan overstyres (null fjerner forarbeidets merknad når den ikke lenger stemmer).
+        k = {**k, **{f: v for f, v in r.items() if f in ("navn", "formal", "resultat", "hjemmel", "art", "rolle", "malgruppe", "omrade", "merknad")}}
         lv = {**k["lokal_variasjon"], **r.get("lokal_variasjon", {})}
         hjemler, uloste = tolk_hjemler(k["hjemmel"], lover, noder, kilder)
         lf_hjemler, lf_uloste = tolk_hjemler(lv.get("hjemmel_lokal_forskrift"), lover, noder, kilder)
@@ -556,7 +593,8 @@ def main():
             mh = maling_hjemmel["begge"]
             if r.get("hjemmel_usikker"):
                 merknader.append(f"Hjemmelen er usikker: {r['hjemmel_usikker']}")
-            elif mh["over_terskel"] and "hjemmel" not in r.get("etter_kontroll5", ()) and "hjemmel" not in r.get("etter_kontroll6", ()):
+            elif (mh["over_terskel"] and "hjemmel" not in r.get("etter_kontroll5", ()) and "hjemmel" not in r.get("etter_kontroll6", ())
+                  and not r.get("rettet_i_forurensningsrunden")):
                 tall = [f"{x:.2f}".replace(".", ",") for x in (mh["presisjon"], *mh["wilson95"])]
                 merknader.append(f"Hjemmelen er målt sikker for lista {maling_hjemmel['dato']} (kommunemaster-hjemmel: {mh['riktige']}/{mh['n']} = "
                                  f"{tall[0]}, Wilson 95 % {tall[1]}–{tall[2]}; to juristagenter, KI).")
@@ -592,6 +630,9 @@ def main():
             riktige = [DIM_NAVN[d] for d in ("hjemmel", "niva", "formal_resultat") if pm6[d]["begge_riktig"] and d not in r.get("etter_kontroll6", ())]
             if riktige:
                 merknader.append(f"Kontrollmåling 6 ({maling_k6['dato']}): begge juristagentene sa riktig om {', '.join(riktige)} (to juristagenter, KI).")
+        merknad_fmh = forurensningsrunden_merknad(mid, maling_fmh)
+        if merknad_fmh:
+            merknader.append(merknad_fmh)
         for under in ikke_mastere:
             if under.get("under") == mid:
                 merknader.append(f"Handling under denne masteren: {under['tittel']} ({under['grunn']})")
@@ -641,9 +682,13 @@ def main():
             "rettet_i_nivarunden": bool(r.get("rettet_i_nivarunden")),
             # [Ny, nivårunde 2 2026-12-25] Rettet i rettingsrunden i nivårunde 2 (nivarunde2/beslutninger.json), før den nye målingen.
             "rettet_i_nivarunde2": bool(r.get("rettet_i_nivarunde2")),
-            "maling": kontroll6(mid, kontroll5(mid, malestatus(mid, maling, maling_hjemmel, r.get("hjemmel_usikker"), maling_niva, r.get("etter_nivamaling", ()),
-                                                maling_niva2, bool(r.get("etter_niva2"))), maling_k5, r.get("etter_kontroll5", ())),
-                              maling_k6, r.get("etter_kontroll6", ()), r.get("hjemmel_usikker")),
+            "maling": forurensningsrunden(mid, kontroll6(mid, kontroll5(mid, malestatus(mid, maling, maling_hjemmel, r.get("hjemmel_usikker"), maling_niva,
+                                                                            r.get("etter_nivamaling", ()), maling_niva2, bool(r.get("etter_niva2"))),
+                                                                  maling_k5, r.get("etter_kontroll5", ())),
+                                                  maling_k6, r.get("etter_kontroll6", ()), r.get("hjemmel_usikker")),
+                                         maling_fmh, bool(r.get("rettet_i_forurensningsrunden"))),
+            # [Ny, forurensningsrunden 2027-01-02] Kapittelhenvisningen til forurensningsforskriften er erstattet med paragrafer.
+            "rettet_i_forurensningsrunden": bool(r.get("rettet_i_forurensningsrunden")),
             "hjemmel_usikker": r.get("hjemmel_usikker"),
             # [Ny, nivårunde 2 2026-12-25] Hjemmel utenfor korpuset som to juristagenter har kontrollert mot åpne kilder (presisjon/maling-hjemmel4.json).
             "hjemmel_kontrollert_apne_kilder": r.get("hjemmel_kontrollert_apne_kilder"),

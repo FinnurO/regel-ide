@@ -585,7 +585,7 @@
    "rettet_i_nivarunde2": true
   },
   "forurenset-grunn": {
-   "hjemmel": "forurensningsforskriften kap. 2; forskrift om kommunens myndighet etter forurensningsloven § 1",
+   "hjemmel": "forurensningsforskriften § 2-6 og § 2-8; forskrift om kommunens myndighet etter forurensningsloven § 1",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "hjemmel_lokal_forskrift": null
@@ -598,7 +598,8 @@
     "form": "forskrift"
    },
    "rettet_etter_maling": true,
-   "rettet_i_nivarunde2": true
+   "rettet_i_nivarunde2": true,
+   "rettet_i_forurensningsrunden": true
   },
   "mhv-badeanlegg": {
    "lokal_variasjon": {
@@ -754,9 +755,11 @@
     "hjemmel": "forskrift om kommunens myndighet etter forurensningsloven § 6",
     "form": "forskrift"
    },
-   "hjemmel": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5",
+   "hjemmel": "forurensningsloven § 11; forurensningsforskriften § 12-2, § 12-3, § 12-4 og § 12-5; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5",
    "rettet_i_hjemmelsrunden": true,
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "merknad": null,
+   "rettet_i_forurensningsrunden": true
   },
   "havn-tiltak": {
    "lokal_variasjon": {
@@ -1703,7 +1706,9 @@
    },
    "rettet_i_nivarunden": true,
    "ny_i_nivarunden": true,
-   "rettet_i_nivarunde2": true
+   "rettet_i_nivarunde2": true,
+   "hjemmel": "forurensningsforskriften § 1-8, § 1-9 og § 1-10; forskrift om kommunens myndighet § 4, § 7",
+   "rettet_i_forurensningsrunden": true
   },
   "brann-arrangement": {
    "formal": "Sikre brannsikkerheten ved store arrangementer i byggverk eller på områder som normalt ikke brukes til slike arrangementer.",
@@ -2531,6 +2536,11 @@
    "tema": "Lokale regler runde 5: åpne spørsmål",
    "kilde": "lokale regler runde 5 2027-01-02",
    "tekst": "Fra målingen av runde 5: SFO-vedtekter som ikke kaller seg forskrift (typespørsmålet sier lokal forskrift, måleagentene usikre); samleregulativ med satser for flere tjenester enn tittelen nevner (utslipp, slam, seksjonering, deling, VA og feiing); kulturskole og foreldrebetaling i barnehage har ingen master med lokal pris, så samleregulativ som nevner dem kobles ikke; vedtekter for private stiftelsesbarnehager som kildekontrollen ikke fanger; lenker på kommunens side til en annen kommunes forskrift (Stad, Lærdal); VA-forskrifter gitt etter 1. januar 2026 har hjemmel i ny vass- og avløpsanleggslov § 4, ikke § 3; og begge juristagentene i typespørsmålet mener hjemmelen for eiendomsskattevedtektene er eigedomsskattelova § 8 A-3 og § 20, ikke § 10 som masteren eskatt-klage har."
+  },
+  {
+   "tema": "Forurensningsrunden: oljeholdig avløpsvann og påslipp",
+   "kilde": "forurensningsrunden 2027-01-02 (forurensning-masterhjemmel/maling.json)",
+   "tekst": "Masteren avl-oljeholdig beholder «forurensningsforskriften kap. 15 og § 15A-4». I runde 2 sa den ene juristagenten riktig og den andre usikker om § 15-2 til § 15-5, § 15A-2 og § 15A-4. Grunnen: etter § 15A-1 andre ledd gjelder § 15A-4 ikke påslipp av oljeholdig avløpsvann fra virksomhet under kap. 15. Da bærer § 15A-2 og § 15A-4 tjenesten bare hvis masteren også gjelder påslipp fra andre virksomheter (fettutskillere), og for den delen er plikten i § 15A-3 ikke med. Spørsmålet er om masteren skal deles i oljeholdig avløpsvann (kap. 15) og påslipp fra virksomhet (kap. 15A), eller om § 15A-3 skal med."
   }
  ]
 }

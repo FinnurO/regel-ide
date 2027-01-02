@@ -1,0 +1,101 @@
+{
+  "jurist": "d",
+  "runde": 2,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "fh01",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskriftsdelen av tjenesten gjelder kap. 14 og kap. 22. For avløp gir § 14-4 første ledd kravet om tillatelse etter forurensningsloven § 11, og § 14-3 gjør statsforvalteren til myndighet. For mudring og dumping gir forbudene i § 22-3 og § 22-4 første ledd plikten til å søke, § 22-7 første ledd gir kompetansen til å gi tillatelse (og andre ledd søknadens innhold), og § 22-8 første ledd gjør statsforvalteren til myndighet for mudring og dumping etter § 22-4 bokstav a–d. § 22-5 om plassering av materiale er ikke bærende fordi statsforvalteren ikke er myndighet for det etter § 22-8; kap. 36 er saksbehandlingsregler for alle tillatelser etter § 11 og er ikke en del av kapittelhenvisningen som erstattes.",
+      "kilder": [
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§14-1",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§14-3",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§14-4",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-1",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-3",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-4",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-5",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-7",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-8",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§36-1"
+      ]
+    },
+    {
+      "id": "fh02",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 12-3 første ledd gir kravet om tillatelse, § 12-4 første ledd plikten til å sende fullstendig søknad til kommunen, og § 12-5 første og andre ledd kommunens kompetanse og frist til å avgjøre søknaden. § 12-2 gjør kommunen til forurensningsmyndighet. Virkeområdet (§ 12-1), lokal forskrift (§ 12-6) og klage (§ 12-15) er ikke bærende for den enkelte utslippstillatelsen.",
+      "kilder": [
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§12-1",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§12-2",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§12-3",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§12-4",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§12-5"
+      ]
+    },
+    {
+      "id": "fh03",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 1-9 første til tredje ledd gir meldeplikten til kommunen, og § 1-10 andre ledd gir kommunen plikt til å føre register over nedgravde oljetanker, slik at registreringen er dekket. § 1-8 andre ledd gir plikten til å tømme og grave opp tanker som tas permanent ut av bruk, og kommunens kompetanse til i særlige tilfeller å tillate rengjøring og gjenfylling i stedet, som er saneringsdelen. § 1-11 (dispensasjon) og § 1-12 (strengere krav) er andre kompetanser og ikke bærende for denne tjenesten.",
+      "kilder": [
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-2",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-8",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-9",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-10",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-11",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-12"
+      ]
+    },
+    {
+      "id": "fh04",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "For oljeholdig avløpsvann, også påslipp (§ 15-1), gir § 15-3 første ledd kravet om tillatelse, § 15-4 første ledd søknadsplikten, § 15-5 første og andre ledd kommunens kompetanse, og § 15-2 gjør kommunen til myndighet. For påslipp fra annen virksomhet gir § 15A-4 første og fjerde ledd kommunens kompetanse til å fastsette krav og søknadssystem, og § 15A-2 første ledd gjør kommunen til myndighet. § 15A-3 første ledd er bare en generell lovlighetsregel og ikke bærende for tillatelsen; andre ledd i § 15A-2 (statsforvalteren etter §§ 15A-5 og 15A-6) gjelder ikke tjenesten, men paragrafen er bærende gjennom første ledd.",
+      "kilder": [
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15-1",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15-2",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15-3",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15-4",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15-5",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15A-1",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15A-2",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15A-3",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15A-4"
+      ]
+    },
+    {
+      "id": "fh05",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Meldepliktsparagrafene i hvert av kapitlene i hjemmelen i dag er med: § 24-11, § 26-8, § 28-7, § 29-11 og § 30-11 første ledd og § 33-16 første ledd pålegger den ansvarlige å sende melding til statsforvalteren, og peker dermed også ut myndigheten. For forbrenningsanlegg gir § 27-4 første til tredje ledd meldeplikten og registreringen, og § 27-20 gjør statsforvalteren til myndighet for andre anlegg enn dem Miljødirektoratet har. Kap. 25, 31 og 32 har ingen meldeplikt, og tilsynsparagrafene (for eksempel § 24-12, § 33-17) og registeret i § 27-17 er ikke bærende for mottak av meldingen.",
+      "kilder": [
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-12",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-17",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-20",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-17"
+      ]
+    },
+    {
+      "id": "fh06",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 2-6 første og tredje ledd gir plikten til å utarbeide tiltaksplan ved terrenginngrep i forurenset grunn og sende den til kommunen, og § 2-8 første ledd gir kravet om at kommunen godkjenner planen, og gjør dermed kommunen til myndighet. § 2-4 og § 2-5 er materielle krav til innholdet, og § 2-9 og § 2-11 gjelder gjennomføring og tilsyn etter godkjenningen; de er ikke bærende for godkjenningstjenesten.",
+      "kilder": [
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§2-2",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§2-6",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§2-8",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§2-9",
+        "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§2-11"
+      ]
+    }
+  ]
+}

@@ -58,6 +58,43 @@ public class KommunemasterTests(EmbeddedPostgresFixture fixture)
         Assert.True(fasit.Mastere.Count(m => m.Lovpalagt) > 100);
     }
 
+    /// <summary>[Ny, forurensningsrunden 2027-01-02, docs/41 §10] De seks masterne som bare viste til kapitler i forurensningsforskriften: de
+    /// som begge juristagentene i siste runde sa riktig om (forurensning-masterhjemmel/maling.json), har nøyaktig de målte paragrafene som
+    /// hjemler og ingen kapittelhenvisning igjen. De andre beholder kapittelet i hjemmelteksten. Fasitfilene og målingen må ikke gli fra
+    /// hverandre.</summary>
+    [Fact]
+    public void Forurensningsmasterne_har_de_malte_paragrafene()
+    {
+        const string Kilde = "forskrift-2004-06-01-931";
+        var mappe = FinnMappe();
+        var mastere = new[] { KommunemasterTjeneste.Fasitfil, Masteroppsett.Statsforvalter.Fasitfil }
+            .Select(f => KommunemasterTjeneste.Les(Path.Combine(mappe, f)))
+            .SelectMany(f => f.Mastere.Select(m => (Master: m, f.Kilder)))
+            .ToDictionary(x => x.Master.Id);
+        using var maling = JsonDocument.Parse(File.ReadAllText(Path.Combine(mappe, "forurensning-masterhjemmel", "maling.json")));
+        var siste = maling.RootElement.GetProperty("runder").EnumerateObject().OrderBy(r => r.Name).Last().Value;
+        var n = 0;
+        foreach (var p in siste.GetProperty("per_master").EnumerateObject())
+        {
+            var (m, kilder) = mastere[p.Name];
+            var paragrafer = p.Value.GetProperty("paragrafer").EnumerateArray().Select(x => "§" + x.GetString()).ToList();
+            if (p.Value.GetProperty("begge_riktig").GetBoolean())
+            {
+                Assert.Equal(paragrafer, m.Hjemler.Where(h => h.Kilde == Kilde).Select(h => h.Eid).ToList());
+                Assert.Equal("https://lovdata.no/eli/forskrift/2004/06/01/931/nor", kilder[Kilde]);
+                Assert.DoesNotContain("forurensningsforskriften kap.", m.HjemmelTekst!, StringComparison.OrdinalIgnoreCase);
+                Assert.DoesNotContain(m.HjemlerUloste ?? [], u => u.Contains("forurensningsforskriften", StringComparison.OrdinalIgnoreCase));
+                n++;
+            }
+            else
+            {
+                Assert.Contains("forurensningsforskriften kap.", m.HjemmelTekst);
+            }
+        }
+        Assert.Equal(6, siste.GetProperty("per_master").EnumerateObject().Count());
+        Assert.Equal(5, n);
+    }
+
     private static KommunemasterFil Liten(string sfx) => new(
         new Dictionary<string, string>(),
         [

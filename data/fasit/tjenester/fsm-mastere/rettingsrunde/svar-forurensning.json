@@ -1,0 +1,158 @@
+{
+ "agent": "forurensningsrunden (modellerer; grunnlaget er to runder med to uavhengige juristagenter, ../forurensning-masterhjemmel/maling.json)",
+ "kontrollert": "2027-01-02",
+ "om": "Prosjekteierens avgjørelse 2027-01-02: masterne som bare viste til kapitler i forurensningsforskriften, får hjemmel i paragrafene. Forskriften er importert fra Lovdatas åpne datasett (#626, docs/40 §15). Alle seks masterne (hele populasjonen) er vurdert av to uavhengige juristagenter i to runder. Her står de to statsforvaltermasterne der begge juristene i runde 2 sa riktig. Leses sist, etter svar-maling-6.json.",
+ "rettinger": [
+  {
+   "id": "sf:melding-bransje",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/1981/03/13/6",
+      "9"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "81"
+     ],
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap3/pkt3.1"
+     },
+     [
+      "forskrift/2004/06/01/931",
+      "24-11"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "26-8"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "27-4"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "27-20"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "28-7"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "29-11"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "30-11"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "33-16"
+     ]
+    ],
+    "hjemmel_tekst": "forurensningsforskriften § 24-11, § 26-8, § 27-4, § 28-7, § 29-11, § 30-11 og § 33-16 (meldeplikt til statsforvalteren i hvert bransjekapittel) og § 27-20 (statsforvalteren er forurensningsmyndighet for forbrenningsanleggene etter kap. 27), jf. forurensningsloven § 9 andre ledd (forskrift i stedet for tillatelse) og § 81. KLDs rundskriv T-3/12 pkt. 3.1 gir en oversikt over denne myndigheten, men oversikten er bare informasjon.",
+    "hjemmel_usikker": false,
+    "uloste": [],
+    "merknad": "Møre og Romsdal har 40 slike skjema; dei andre embeta har dei truleg på fagsider.",
+    "maling_hjemmel": {
+     "status": "sikker",
+     "runde": "forurensningsrunden 2027-01-02",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false,
+     "grunn": "Paragrafene i forurensningsforskriften er avgjort av to uavhengige juristagenter; begge sa riktig (hele populasjonen)."
+    }
+   },
+   "begrunnelse": "Forurensningsrunden (2027-01-02): forurensningsforskriften er i korpuset. Kapittelhenvisningen er erstattet med meldepliktparagrafene og § 27-20, fordi § 27-4 bare sier «forurensningsmyndigheten». Begge juristagentene i runde 2 sa riktig; hjemmelen er ikke lenger usikker.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:forurensning-tillatelse",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/1981/03/13/6",
+      "11"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "16"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "81"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/1983/07/08/1245/nor",
+      "eid": "punkt-2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2/pkt2.1"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2/pkt2.2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2/pkt2.3"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2/pkt2.4"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap4"
+     },
+     [
+      "forskrift/2004/06/01/931",
+      "14-3"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "14-4"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "22-3"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "22-4"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "22-7"
+     ],
+     [
+      "forskrift/2004/06/01/931",
+      "22-8"
+     ]
+    ],
+    "hjemmel_tekst": "forurensningsloven § 11 (særskilt tillatelse, «kan»), § 16 (vilkår) og § 81 (første ledd: statsforvalteren er forurensningsmyndighet på fylkesnivå; andre ledd: Kongen fastsetter hvilken forurensningsmyndighet som kan treffe vedtak). Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). KLDs rundskriv T-3/12 pkt. 2 (2.1 landbasert industri, 2.2 avfallsanlegg, 2.3 vassdrag, 2.4 bl.a. utfylling, og mudring og dumping fra land) og pkt. 4 (§§ 11 og 16 innenfor saksområdene). Forurensningsforskriften § 14-3 og § 14-4 (avløp fra større tettbebyggelse: statsforvalteren er myndighet, og tillatelse etter forurensningsloven § 11 kreves) og § 22-3, § 22-4, § 22-7 og § 22-8 (mudring og dumping: forbud, tillatelse, og statsforvalteren som myndighet etter § 22-8 første ledd).",
+    "hjemmel_usikker": false,
+    "uloste": [],
+    "merknad": null,
+    "maling_hjemmel": {
+     "status": "sikker",
+     "runde": "forurensningsrunden 2027-01-02",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false,
+     "grunn": "Paragrafene i forurensningsforskriften er avgjort av to uavhengige juristagenter; begge sa riktig (hele populasjonen)."
+    }
+   },
+   "begrunnelse": "Forurensningsrunden (2027-01-02): forurensningsforskriften er i korpuset. Kap. 14 og 22 er erstattet med § 14-3, § 14-4, § 22-3, § 22-4, § 22-7 og § 22-8. § 22-5 (plassering av materiale) er ikke med, fordi § 22-8 første ledd gjør statsforvalteren til myndighet bare for mudring og dumping etter § 22-4 første ledd bokstav a–d. Begge juristagentene i runde 2 sa riktig; hjemmelen er ikke lenger usikker.",
+   "uklarhet": "Resultatet nevner «melding om avløpsutslepp» som handling, men kap. 14 har ingen meldepliktparagraf; meldingen har usikker forankring i forskriften (jurist b i forurensningsrunden, runde 1). Plassering av materiale (§ 22-5) og hvem som er myndighet for det innenfor grunnlinjen, er ikke avklart.",
+   "uklarhet_erstatter": true
+  }
+ ]
+}
