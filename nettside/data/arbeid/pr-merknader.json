@@ -697,6 +697,39 @@
     }
    ],
    "ikke_malt": "Masterne som viser til hele kapitler i forurensningsforskriften, er ikke endret. To avløpsskjema står fortsatt som usikre."
+  },
+  {
+   "nr": 627,
+   "med": true,
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Arbeidssiden er oppdatert med #623–#626.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
+  {
+   "nr": 628,
+   "med": true,
+   "kategori": "metode",
+   "omrade": "Kommunenes, fylkeskommunenes og statsforvalternes tjenester",
+   "sammendrag": "Hver mastertjeneste har fått en stabil URI under id/tjeneste/ på nettsiden, med egen side og JSON-LD etter CPSV-AP-NO. Det er 337 URI-er: 213 for kommunene, 66 for fylkeskommunene og 58 for statsforvalterne. En URI brukes aldri på nytt, og flyttede eller avviklede tjenester beholder sin med status.",
+   "presisjon": [],
+   "ikke_malt": "JSON-LD er ikke validert mot SHACL. Klager har ikke egen URI."
+  },
+  {
+   "nr": 629,
+   "med": true,
+   "kategori": "data",
+   "omrade": "Kommunenes og statsforvalternes tjenester",
+   "sammendrag": "Fem mastertjenester som viste til hele kapitler i forurensningsforskriften, viser nå til paragrafene, avgjort av to runder med to juristagenter. Den sjette, oljeholdig avløpsvann, beholder kapittelet og står som uklarhet.",
+   "presisjon": [
+    {
+     "hva": "Hjemmel i paragrafer i forurensningsforskriften (alle 6 mastere)",
+     "riktige": 5,
+     "n": 6
+    }
+   ],
+   "ikke_malt": "Regelen er under terskelen fordi populasjonen er liten. Hjemmelen står derfor som usikker, med begge juristdommene synlige."
   }
  ]
 }
