@@ -1,0 +1,16 @@
+Feil i lovverket (kilde/rule_faults.jsonl)
+Copyright forvaltningstvilling.no (Forvaltningstvilling Norge / opengovernancelab)
+https://forvaltningstvilling.no/ · https://github.com/yazzamanz/opengovernancelab
+
+Lisensiert under Apache License, Version 2.0 (kilde/LICENSE-Apache-2.0.txt,
+http://www.apache.org/licenses/LICENSE-2.0). Kildeprosjektet har ingen egen NOTICE-fil
+(kontrollert i commit b9796abb0b4ada2ab1a5dcd1ccbf7966ee0c1e2c).
+
+kilde/rule_faults.jsonl er en uendret kopi av core/publish/drafts/rule_faults.jsonl i den
+commiten. Alt annet i denne mappa (koblingen til korpuset, utvalget, juristpakkene,
+juristagentenes svar og målingen) er laget av regel-ide og står under NLOD 2.0, se LISENS.md
+i roten av repoet. Pakkene gjengir felter fra lista og er derfor bearbeidelser av den.
+
+Lista gjengir sitater fra lover og forskrifter og Lovdatas fotnoter. De er data under Norsk
+lisens for offentlige data (NLOD 2.0) tilgjengeliggjort av Stiftelsen Lovdata. Lover,
+forskrifter og vedtak fra offentlig myndighet er dessuten ikke vernet etter åndsverkloven § 14.

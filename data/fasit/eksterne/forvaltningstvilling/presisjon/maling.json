@@ -1,0 +1,243 @@
+{
+ "beskrivelse": "Måling av lista «Feil i lovverket» fra forvaltningstvilling.no (commit b9796abb, 2027-01-01) per feiltype. Frøene ble skrevet inn før trekningen (fro.json). To uavhengige juristagenter (KI) per funn, mot korpuset (bare SELECT) og åpne kilder, aldri lovdata.no. Riktig = begge sier reell_feil; usikker teller som feil.",
+ "dato": "2027-01-01",
+ "terskel": {
+  "presisjon": 0.9,
+  "nedre_wilson95": 0.8
+ },
+ "metode": "to juristagenter (KI), Agent-verktøyet; usikker = feil",
+ "typer": {
+  "henvisning": {
+   "populasjon": 565,
+   "n": 60,
+   "hele_populasjonen": false,
+   "fro": 20270101,
+   "riktige": 58,
+   "presisjon": 0.967,
+   "wilson95": [
+    0.886,
+    0.991
+   ],
+   "per_jurist": {
+    "a": 59,
+    "b": 58
+   },
+   "enige": 59,
+   "holder_terskelen": true,
+   "ikke_riktige": [
+    {
+     "id": "rule-fault-254405fb91",
+     "a": "reell_feil",
+     "b": "usikker",
+     "begrunnelse_a": "Særavgiftsloven 2026 trer i kraft 1.1.2027, og den nye forskriften erstatter forskrift 2001 nr. 1451. HFK/PFK-listen står i høringsutkastet § 10-1-1, og utkastet til endringer i andre forskrifter omfatter ikke avfallsforskriften. Selve den endelige forskriften fant jeg ikke i åpen kilde.",
+     "begrunnelse_b": "Korpuset (per september 2026) viser at § 8-2 viser til forskrift 2001 nr. 1451. Særavgiftsloven 2026 trer i kraft 1. januar 2027, og vedlegg B til høringsutkastet til ny særavgiftsforskrift endrer ikke avfallsforskriften. Den vedtatte nye forskriften og en eventuell endring i avfallsforskriften i desember 2026 finnes ikke i korpuset eller i åpne kilder jeg fant."
+    },
+    {
+     "id": "rule-fault-e7db1b3c08",
+     "a": "usikker",
+     "b": "usikker",
+     "begrunnelse_a": "Korpusteksten (per september 2026) viser til engangsavgiftsforskriften §§ 7-1 til 7-4 og § 7-9, som finnes. Den siterte henvisningen til særavgiftsforskriften § 22-3-4 kommer trolig fra en endring etter september 2026 (ny særavgiftslov fra 2027). Verken den nye ordlyden eller forskrift 30. november 2026 nr. 2613 fant jeg i åpne kilder.",
+     "begrunnelse_b": "Korpuset har den gamle teksten, med henvisning til engangsavgiftsforskriften. Den nye særavgiftsforskriften (2026 nr. 2613) og den endrede § 11-4-8 er ikke i korpuset, og jeg fant dem ikke i noen åpen kilde. I høringsutkastet fantes en § 22-3-4 («Hvem som har rett til tilbakebetaling»), så påstanden avhenger av den endelige teksten."
+    }
+   ]
+  },
+  "navn": {
+   "populasjon": 309,
+   "n": 60,
+   "hele_populasjonen": false,
+   "fro": 20270102,
+   "riktige": 58,
+   "presisjon": 0.967,
+   "wilson95": [
+    0.886,
+    0.991
+   ],
+   "per_jurist": {
+    "a": 58,
+    "b": 59
+   },
+   "enige": 59,
+   "holder_terskelen": true,
+   "ikke_riktige": [
+    {
+     "id": "rule-fault-09074e5d84",
+     "a": "usikker",
+     "b": "usikker",
+     "begrunnelse_a": "Forurensningsforskriften finnes bare som referanse i korpuset, uten tekst, så ordlyden i § 41-5 kan ikke kontrolleres. Fiskeri- og kystdepartementet ble riktignok borte i 2014, men det er uvisst om paragrafen er endret siden.",
+     "begrunnelse_b": "Forurensningsforskriften er bare referanse i korpuset (ingen tekst), og jeg fant ikke § 41-5 i en åpen kilde. Fiskeri- og kystdepartementet finnes ikke lenger (NFD fra 2014), men jeg kan ikke bekrefte at navnet står i gjeldende tekst."
+    },
+    {
+     "id": "rule-fault-51e295597d",
+     "a": "usikker",
+     "b": "reell_feil",
+     "begrunnelse_a": "§ 10 sier «Utdannings- og forskningsdepartementet», som ble Kunnskapsdepartementet i 2006. NIH har likevel vedtatt en ny ph.d.-forskrift (2012, senest endret 2024) som trolig har avløst forskriften fra 2003. Da gjelder ikke teksten lenger, men korpuset viser at den ikke er formelt opphevet.",
+     "begrunnelse_b": "§ 10 femte ledd sier «Utdannings- og forskningsdepartementet»; departementet har hett Kunnskapsdepartementet siden 2006, og forskriften er gjeldende i korpuset."
+    }
+   ]
+  },
+  "ordlyd": {
+   "populasjon": 189,
+   "n": 60,
+   "hele_populasjonen": false,
+   "fro": 20270103,
+   "riktige": 57,
+   "presisjon": 0.95,
+   "wilson95": [
+    0.863,
+    0.983
+   ],
+   "per_jurist": {
+    "a": 57,
+    "b": 57
+   },
+   "enige": 60,
+   "holder_terskelen": true,
+   "ikke_riktige": [
+    {
+     "id": "rule-fault-5be5ec32db",
+     "a": "usikker",
+     "b": "usikker",
+     "begrunnelse_a": "Forskriften (2026-12-11 nr. 2789) er ikke i korpuset, og jeg fant ikke teksten i åpne kilder utenom Lovdata, så påstanden om manglende årstall i § 8-1 kan ikke kontrolleres.",
+     "begrunnelse_b": "Forskriften (2026-12-11 nr. 2789) er ikke i korpuset, pakken har ikke sitat, og jeg fant ikke teksten i en åpen kilde; kan ikke kontrollere påstanden."
+    },
+    {
+     "id": "rule-fault-d7c433ed21",
+     "a": "usikker",
+     "b": "usikker",
+     "begrunnelse_a": "Forskrift 28. mars 2000 nr. 305 om besiktelse, bygging og utrustning av passasjerskip i innenriksfart er bare en referanse i korpuset uten tekst, og jeg fant ikke § 2 i noen åpen kilde utenom Lovdata. Påstanden om «sikkerhetssystem sikkerhetssystem» kan derfor ikke kontrolleres.",
+     "begrunnelse_b": "Forskrift 28. mars 2000 nr. 305 om passasjerskip i innenriks fart har ikke tekst i korpuset (bare referanse). Jeg fant ikke § 2 i åpne kilder, så jeg kan ikke kontrollere om «sikkerhetssystem sikkerhetssystem» står der. Sdirs rettelsesforskrift fra 2023 nevner den bare for § 8B."
+    },
+    {
+     "id": "rule-fault-e9e6d7b611",
+     "a": "usikker",
+     "b": "usikker",
+     "begrunnelse_a": "Forskrift 20. august 2026 nr. 1764 (kapasitetsjustering 2026) er ikke i korpuset. Høringsutkastet har skrivefeilen i § 6, men den var rettet i 2024-forskriften § 6, og den fastsatte 2026-teksten finnes ikke i åpne kilder utenom Lovdata.",
+     "begrunnelse_b": "Forskrift 20. august 2026 nr. 1764 (trolig kapasitetsjustering 2026) finnes ikke i korpuset. Høringsnotatet på regjeringen.no har ikke forskriftsteksten, så jeg kan ikke kontrollere § 6. Den samme skrivefeilen står i 2020-forskriften § 22, så funnet er sannsynlig, men ikke bekreftet."
+    }
+   ]
+  },
+  "tall": {
+   "populasjon": 33,
+   "n": 33,
+   "hele_populasjonen": true,
+   "fro": 20270104,
+   "riktige": 27,
+   "presisjon": 0.818,
+   "wilson95": [
+    0.656,
+    0.914
+   ],
+   "per_jurist": {
+    "a": 28,
+    "b": 27
+   },
+   "enige": 32,
+   "holder_terskelen": false,
+   "ikke_riktige": [
+    {
+     "id": "rule-fault-3914479eaf",
+     "a": "reell_feil",
+     "b": "usikker",
+     "begrunnelse_a": "Vedleggstabellen er ikke i korpuset, men Miljødirektoratets forskriftsutkast til gjennomføring av RoHS-endringene (i kraft 1.7.2026) sier for 7(c)-I at unntaket «utløper 31. juni 2027». Datoen finnes ikke; EU-teksten sier 30. juni 2027.",
+     "begrunnelse_b": "Vedlegg 1 til kap. 2a er tomt i korpuset (bare overskrift), og jeg fant ikke den norske teksten med utløpsdatoen i en åpen kilde. Miljødirektoratet bekrefter bare at endringene i RoHS-unntakene er gjennomført fra 1. juli 2026."
+    },
+    {
+     "id": "rule-fault-5e4d650ab5",
+     "a": "usikker",
+     "b": "usikker",
+     "begrunnelse_a": "Funnet gjelder Lovdatas redaksjonelle endringsnote under skatteforvaltningsloven § 8-8. Notene er ikke i korpuset (akn_xml har ikke endringshistorikk), og lovdata.no kan ikke brukes. Derfor kan jeg ikke bekrefte hva noten sier.",
+     "begrunnelse_b": "Funnet gjelder Lovdatas redaksjonelle endringsmerknad, som ikke finnes i korpuset og ikke kan leses i noen tillatt kilde. Jeg kan derfor ikke kontrollere hva merknaden sier."
+    },
+    {
+     "id": "rule-fault-642666ce05",
+     "a": "ikke_feil",
+     "b": "ikke_feil",
+     "begrunnelse_a": "§ 9 fjerde ledd bruker en avrundet lovformulering, og sjette ledd gir Kongen uttrykkelig hjemmel til å gi regler om «tidsberegningen i fjerde ledd». Utlendingsforskriften § 3-3 gjør det med 90/180 dager i tråd med Schengenreglene. Lov og forskrift utfyller hverandre, og det er ingen feil i loven.",
+     "begrunnelse_b": "§ 9 sjette ledd gir Kongen hjemmel til å gi regler om «tidsberegningen i fjerde ledd». Utlendingsforskriften § 3-3 bruker denne hjemmelen og fastsetter 90 dager i løpet av enhver periode på 180 dager. Loven og forskriften strider ikke mot hverandre; forskriften utfyller loven."
+    },
+    {
+     "id": "rule-fault-a377efebda",
+     "a": "ikke_feil",
+     "b": "ikke_feil",
+     "begrunnelse_a": "§ 10 gir rett til visum for besøk «inntil tre måneder i løpet av en periode på seks måneder», viser til § 9 fjerde ledd og gir Kongen hjemmel for utfyllende regler om varighet. Utlendingsforskriften § 3-9 presiserer 90/180 dager, jf. § 3-3, i tråd med Schengenreglene. Forskriften utfyller loven og motsier den ikke.",
+     "begrunnelse_b": "§ 10 sier at § 9 fjerde ledd gjelder tilsvarende, og Kongen kan gi regler om varigheten av visum. Utlendingsforskriften § 3-9 bruker denne hjemmelen og fastsetter 90 dager i løpet av enhver periode på 180 dager. Forskriften utfyller loven, den strider ikke mot den."
+    },
+    {
+     "id": "rule-fault-ca9d48ca8e",
+     "a": "usikker",
+     "b": "usikker",
+     "begrunnelse_a": "Kilden er en CSV-fil inne i en zip-pakke fra DMF. Den er ikke lastet ned, og jeg har ikke funnet prisgrunnlaget for industrimineraler 2025 i en annen åpen kilde. Påstanden kan derfor ikke kontrolleres.",
+     "begrunnelse_b": "Kilden er en zip-fil med CSV-filer. Jeg har ikke lastet den ned og fant ikke teksten i en annen åpen kilde, så påstanden er ikke kontrollert."
+    },
+    {
+     "id": "rule-fault-daa9b953f0",
+     "a": "usikker",
+     "b": "usikker",
+     "begrunnelse_a": "Forskrift 11. desember 2026 nr. 2789 er ikke i korpuset, og jeg har ikke funnet teksten i en åpen kilde utenom Lovdata. Korpuset viser at forskrift 12. juni 2024 nr. 1347 (Vea) trådte i kraft 1. august 2024, så feilen er sannsynlig, men ordlyden i § 8-1 er ikke kontrollert.",
+     "begrunnelse_b": "Forskrift 11. desember 2026 nr. 2789 finnes ikke i korpuset, og jeg fant ikke teksten i en åpen kilde. Korpuset viser at forskrift 12. juni 2024 nr. 1347 trådte i kraft 1. august 2024, noe som gjør påstanden sannsynlig, men ordlyden i § 8-1 er ikke kontrollert."
+    }
+   ]
+  },
+  "instruks": {
+   "populasjon": 28,
+   "n": 28,
+   "hele_populasjonen": true,
+   "fro": 20270105,
+   "riktige": 26,
+   "presisjon": 0.929,
+   "wilson95": [
+    0.774,
+    0.98
+   ],
+   "per_jurist": {
+    "a": 27,
+    "b": 26
+   },
+   "enige": 27,
+   "holder_terskelen": false,
+   "ikke_riktige": [
+    {
+     "id": "rule-fault-156d34fecc",
+     "a": "reell_feil",
+     "b": "usikker",
+     "begrunnelse_a": "Håndboken (s. 12) sier at valget av arbeidsgiver ikke er del av enkeltvedtaket og ikke kan påklages. Helsedirektoratets rundskriv til pbrl. § 2-1 d (sist oppdatert 29.05.2024) behandler hvem som skal være arbeidsgiver som et spørsmål statsforvalteren prøver i klagesaken, med stor vekt på kommunalt selvstyre, jf. § 7-7.",
+     "begrunnelse_b": "Håndboken (s. 12 og 25) sier at valget av arbeidsgiver ligger i kommunens organisasjonsfrihet og ikke kan påklages. Helsedirektoratets rundskriv til § 3-8 kaller det kommunens frihet, men sier at beslutningen ikke kan være åpenbart urimelig. Rundskrivet til § 2-1 d nevner spørsmålet i klagesaker for statsforvalteren. Loven avgjør ikke klageadgangen uttrykkelig, og jeg har ikke lest forarbeidene."
+    },
+    {
+     "id": "rule-fault-c1ec2a320d",
+     "a": "ikke_feil",
+     "b": "ikke_feil",
+     "begrunnelse_a": "Forskriften § 6 bokstav c er gjeldende og bindende slik den lyder. At Vegdirektoratet har besluttet å foreslå endring, gjør ikke teksten feil; retningslinjene (s. 42 i PDF-en) ber selv kommunene følge kravet i forskriften.",
+     "begrunnelse_b": "Forskriften § 6 første ledd bokstav c krever fortsatt foto i registeret. Det er gjeldende rett og ikke feil i seg selv. At Vegdirektoratet har bestemt seg for å endre forskriften, gjør ikke teksten feil. Retningslinjene (s. 41) sier selv at kommunene skal følge kravet i forskriften."
+    }
+   ]
+  },
+  "logikk": {
+   "populasjon": 12,
+   "n": 12,
+   "hele_populasjonen": true,
+   "fro": 20270106,
+   "riktige": 11,
+   "presisjon": 0.917,
+   "wilson95": [
+    0.646,
+    0.985
+   ],
+   "per_jurist": {
+    "a": 11,
+    "b": 12
+   },
+   "enige": 11,
+   "holder_terskelen": false,
+   "ikke_riktige": [
+    {
+     "id": "rule-fault-f8c90359f9",
+     "a": "ikke_feil",
+     "b": "reell_feil",
+     "begrunnelse_a": "T-1/96 punkt 7.3.1 gjelder § 5 første ledd bokstav d, som fortsatt står i forskriften. Det sier at biinntekter «som f.eks. turtransport av turister» og snøscootersafari ikke faller inn under bokstav d. § 5 a gjelder bare transport av materiell og utstyr, ikke persontransport. Miljødirektoratet gir ikke tillatelse der næringen bygger på transport av personer. Rundskrivet nevner ikke § 5 a, men utsagnet om turisttransport er fortsatt riktig.",
+     "begrunnelse_b": "T-1/96 tolker utmarksnæring restriktivt, slik at turistinntekter ikke regnes med. Punkt 7.3.2 avviser også frakt av utstyr for reiselivet. § 5 a definerer nå turist- og reiselivsnæring som utmarksnæring og lar kommunen tillate transport av materiell og utstyr, men rundskrivet omtaler ikke § 5 a. Påstanden er unøyaktig på ett punkt: persontransport av turister og scootersafari er fortsatt ikke hjemlet, heller ikke etter § 5 a."
+    }
+   ]
+  }
+ }
+}

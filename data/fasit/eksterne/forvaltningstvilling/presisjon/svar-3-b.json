@@ -1,0 +1,328 @@
+{
+ "pakke": 3,
+ "jurist": "b",
+ "vurderinger": [
+  {
+   "id": "rule-fault-09074e5d84",
+   "dom": "usikker",
+   "retting": "usikker",
+   "begrunnelse": "Forurensningsforskriften er bare referanse i korpuset (ingen tekst), og jeg fant ikke § 41-5 i en åpen kilde. Fiskeri- og kystdepartementet finnes ikke lenger (NFD fra 2014), men jeg kan ikke bekrefte at navnet står i gjeldende tekst.",
+   "kilder": [
+    "korpus: forskrift/2004-06-01-931 (kun referanse)"
+   ]
+  },
+  {
+   "id": "rule-fault-0f3b3dad19",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 7 første ledd sier «Nærings- og handelsdepartementet» i teksten konsolidert 2025-06-26; departementet heter Nærings- og fiskeridepartementet, som også er ansvarlig departement for forskriften.",
+   "kilder": [
+    "korpus: forskrift/2005-02-18-145 § 7",
+    "korpus: forskrift/2016-02-26-204 § 21"
+   ]
+  },
+  {
+   "id": "rule-fault-10d65a4d27",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 3 sier «fylkesmannen» i gjeldende tekst; embetet heter statsforvalteren, jf. forvaltningsloven § 21. (Paragrafen nevner også «ligningssjef», et utgått begrep.)",
+   "kilder": [
+    "korpus: forskrift/1981-11-25-1 § 3",
+    "korpus: lov/1967-02-10 § 21"
+   ]
+  },
+  {
+   "id": "rule-fault-1190ef9063",
+   "dom": "reell_feil",
+   "retting": "usikker",
+   "begrunnelse": "§ 2 andre ledd viser til «forsikringsloven»; ingen gjeldende lov har det navnet. Om riktig henvisning i dag er forsikringsvirksomhetsloven eller finansforetaksloven, er ikke sikkert.",
+   "kilder": [
+    "korpus: lov/1953-07-03-2 § 2",
+    "korpus: lov/2005-06-10-44"
+   ]
+  },
+  {
+   "id": "rule-fault-19859a464f",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 11 femte ledd viser til «herreds- eller byretten»; førsteinstansdomstolene heter tingrettene, jf. domstolloven § 1. Paragrafen har også skrivefeilen «departmentet» i tredje ledd.",
+   "kilder": [
+    "korpus: forskrift/1956-11-23-4 § 11",
+    "korpus: lov/1915-08-13-5 § 1"
+   ]
+  },
+  {
+   "id": "rule-fault-1bfaa55bab",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 1 sier «Justis- og politidepartementet» (siste endring 2008); departementet har hett Justis- og beredskapsdepartementet siden 2012, som også står som ansvarlig departement.",
+   "kilder": [
+    "korpus: forskrift/1950-04-28-3419 § 1",
+    "korpus: forskrift/2009-04-01-384 § 34"
+   ]
+  },
+  {
+   "id": "rule-fault-1d230caf72",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Listen i § 30 sier «Veglov 21 juni 1963 nr. 23»; loven heter i dag «Lov om vegar (veglova)». Ny § 30 med rettet navn er vedtatt, men ikke i kraft.",
+   "kilder": [
+    "korpus: lov/1959-10-23-3 § 30",
+    "korpus: lov/1963-06-21-23 (tittel)"
+   ]
+  },
+  {
+   "id": "rule-fault-21afbbcdf4",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 31-2 (sist endret 2025-08-15) sier søknaden sendes «Statens innkrevingssentral»; innkrevingsloven trådte i kraft 1.1.2026, og Innkrevingsmyndigheten har overtatt SIs myndighet (overgangsforskriften § 9).",
+   "kilder": [
+    "korpus: forskrift/1985-06-28-1679 § 31-2",
+    "korpus: lov/2025-04-25-12",
+    "korpus: forskrift/2025-07-01-1418 § 9"
+   ]
+  },
+  {
+   "id": "rule-fault-2bc760d380",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 1 andre ledd krever tillatelse fra «Direktoratet for naturforvaltning», som ble slått sammen til Miljødirektoratet i 2013 (paragrafen sier også «Fiskeridepartementet»).",
+   "kilder": [
+    "korpus: forskrift/2001-06-29-799 § 1",
+    "korpus: lov/2009-06-19-100 § 62"
+   ]
+  },
+  {
+   "id": "rule-fault-2d6729b1b6",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 7 sier «Fiskeridepartementet»; departementet heter Nærings- og fiskeridepartementet, som er ansvarlig departement for forskriften.",
+   "kilder": [
+    "korpus: forskrift/1969-12-19-8955 § 7",
+    "korpus: forskrift/2016-02-26-204 § 21"
+   ]
+  },
+  {
+   "id": "rule-fault-398379b0d3",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 33 første ledd sier «Posten Norge AS» to steder (også § 57); selskapet heter nå Posten Bring AS, som brukes i nyere forskrifter (f.eks. enhetsregisterforskriften 2025).",
+   "kilder": [
+    "korpus: lov/2015-09-04-91 § 33",
+    "korpus: forskrift/2025-08-06-1610"
+   ]
+  },
+  {
+   "id": "rule-fault-3f1f87105b",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 12 nr. 4 sier frekvenser «godkjent av Post- og teletilsynet» (tekst konsolidert 2023); tilsynet heter Nasjonal kommunikasjonsmyndighet.",
+   "kilder": [
+    "korpus: forskrift/2013-10-10-1217 § 12",
+    "korpus: lov/2020-05-07-40 § 16"
+   ]
+  },
+  {
+   "id": "rule-fault-48bb9cb93e",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 4 sier «Fylkesmannen»; embetet heter statsforvalteren, jf. forvaltningsloven § 21.",
+   "kilder": [
+    "korpus: forskrift/2001-07-13-833 § 4",
+    "korpus: lov/1967-02-10 § 21"
+   ]
+  },
+  {
+   "id": "rule-fault-4b62044838",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 8 sier melding til «lensmannen eller tingretten»; lensmann er ikke lenger en stilling i politiet, og politiloven bruker fra 1.7.2026 ikke ordet (lov 19. juni 2026 nr. 45, Prop. 35 L (2025–2026)).",
+   "kilder": [
+    "korpus: forskrift/2014-02-14-137 § 8",
+    "korpus: lov/1995-08-04-53 § 17",
+    "https://www.regjeringen.no/no/dokumenter/prop.-35-l-20252026/id3148724/"
+   ]
+  },
+  {
+   "id": "rule-fault-4d1e150f46",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 13 første ledd sier at gruppen oppnevnes av «Miljøverndepartementet» (tekst konsolidert 2024-12-12); departementet finnes ikke, og Kommunal- og distriktsdepartementet er ansvarlig for geodataforskriften.",
+   "kilder": [
+    "korpus: forskrift/2012-08-08-797 § 13",
+    "korpus: forskrift/2019-11-22-1570 § 11"
+   ]
+  },
+  {
+   "id": "rule-fault-51e295597d",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 10 femte ledd sier «Utdannings- og forskningsdepartementet»; departementet har hett Kunnskapsdepartementet siden 2006, og forskriften er gjeldende i korpuset.",
+   "kilder": [
+    "korpus: forskrift/2003-12-16-4680 § 10",
+    "korpus: forskrift/2025-07-04-1478 § 4"
+   ]
+  },
+  {
+   "id": "rule-fault-550e5b1d24",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 5 andre ledd sier «Fiskeridepartementet»; departementet heter Nærings- og fiskeridepartementet, som er ansvarlig departement.",
+   "kilder": [
+    "korpus: forskrift/1954-02-05-2 § 5",
+    "korpus: forskrift/2016-02-26-204 § 21"
+   ]
+  },
+  {
+   "id": "rule-fault-64cb4e10ff",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Overskriften til § 19 sier «samhøve med trygdeavtalelova», mens fjerde ledd viser til forsikringsavtalelova; overskriften bruker et utgått navn.",
+   "kilder": [
+    "korpus: lov/1961-02-03 § 19 (overskrift og fjerde ledd)"
+   ]
+  },
+  {
+   "id": "rule-fault-662cbb2cf6",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 31 sier «Kommunal- og moderniseringsdepartementet» to ganger i tekst konsolidert 2026-03-06; departementet heter Kommunal- og distriktsdepartementet.",
+   "kilder": [
+    "korpus: forskrift/2017-06-21-854 § 31",
+    "korpus: forskrift/2019-11-22-1570 § 11"
+   ]
+  },
+  {
+   "id": "rule-fault-6cf31845d8",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 7 sier «Landbruksdepartementet»; departementet heter Landbruks- og matdepartementet.",
+   "kilder": [
+    "korpus: forskrift/1993-11-11-1042 § 7",
+    "korpus: forskrift/2007-06-29-832 § 13"
+   ]
+  },
+  {
+   "id": "rule-fault-7084d92cfc",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 3-1 nevner skjønn holdt ved et «lensmannskontor»; lensmannskontor finnes ikke lenger, og politiloven bruker ikke begrepet fra 1.7.2026. Unntaket tas ut først 1.4.2027, så teksten er utdatert per 1.1.2027.",
+   "kilder": [
+    "korpus: forskrift/1983-02-15-86 § 3-1",
+    "korpus: lov/1995-08-04-53 § 16",
+    "https://www.regjeringen.no/no/dokumenter/prop.-35-l-20252026/id3148724/"
+   ]
+  },
+  {
+   "id": "rule-fault-756967c5eb",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 15 fjerde ledd sier «Fiskeridepartementet»; departementet heter Nærings- og fiskeridepartementet, som er ansvarlig departement.",
+   "kilder": [
+    "korpus: forskrift/1997-02-20-192 § 15",
+    "korpus: forskrift/2016-02-26-204 § 21"
+   ]
+  },
+  {
+   "id": "rule-fault-7a27ee32d0",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 7 sier «Helsedepartementet»; departementet heter Helse- og omsorgsdepartementet.",
+   "kilder": [
+    "korpus: forskrift/2001-12-21-1523 § 7",
+    "korpus: forskrift/2008-06-17-821 § 9"
+   ]
+  },
+  {
+   "id": "rule-fault-7e970b137e",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 14-8 sier «Kompetanse Norge» (tekst konsolidert 2022-10-01); Kompetanse Norge ble lagt inn i Direktoratet for høyere utdanning og kompetanse, som utlendingsforskriften bruker for samme opplysninger.",
+   "kilder": [
+    "korpus: forskrift/2006-06-30-756 § 14-8",
+    "korpus: forskrift/2009-10-15-1286 § 17-7"
+   ]
+  },
+  {
+   "id": "rule-fault-85a14dc5c3",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 4 tredje ledd sier «Arbeidsdepartementet»; det navnet har ikke vært i bruk siden 2014 (nå Arbeids- og inkluderingsdepartementet). Hvem som skal stå der, må avgjøres.",
+   "kilder": [
+    "korpus: forskrift/2010-02-12-158 § 4"
+   ]
+  },
+  {
+   "id": "rule-fault-88f47e3dd6",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 1 nevner «lensmann eller lensmannsbetjent» (og «namsmann»); lensmann er ikke lenger en stilling, og fra 1.7.2026 bruker politiloven politistasjonssjef og namsfogd (lov 19. juni 2026 nr. 45).",
+   "kilder": [
+    "korpus: forskrift/1992-12-04-896 § 1",
+    "korpus: lov/1995-08-04-53 § 16",
+    "https://www.regjeringen.no/no/dokumenter/prop.-35-l-20252026/id3148724/"
+   ]
+  },
+  {
+   "id": "rule-fault-8985a476c0",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 7 nr. 2 viser til en særlig komité «av Odelstinget»; Odelstinget ble avviklet fra 2009 etter grunnlovsendringen 20. februar 2007. Instruksen er gjeldende i korpuset.",
+   "kilder": [
+    "korpus: lov/1909-03-23 § 7"
+   ]
+  },
+  {
+   "id": "rule-fault-927c062a9b",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 1 legger namsmyndighet til «lensmannen i Alstahaug og Leirfjord»; lensmann finnes ikke lenger, og politiloven § 17 legger namsfogdoppgaven til politistasjonssjef eller namsfogd fra 1.7.2026.",
+   "kilder": [
+    "korpus: forskrift/1999-12-17-1391 § 1",
+    "korpus: lov/1995-08-04-53 § 17",
+    "https://www.regjeringen.no/no/dokumenter/prop.-35-l-20252026/id3148724/"
+   ]
+  },
+  {
+   "id": "rule-fault-96eb4f442b",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 3 nr. 2 lar «Lensmann» delegere; lensmann er ikke lenger en stilling, og politiloven bruker ikke ordet fra 1.7.2026. Namsfogd og politistasjonssjef står der fra før.",
+   "kilder": [
+    "korpus: forskrift/2002-05-03-418 § 3",
+    "korpus: lov/1995-08-04-53 § 17",
+    "https://www.regjeringen.no/no/dokumenter/prop.-35-l-20252026/id3148724/"
+   ]
+  },
+  {
+   "id": "rule-fault-9af24d7204",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 6-5 sier «Kulturdepartementet» (tekst konsolidert 2026-01-01); departementet heter Kultur- og likestillingsdepartementet, som er ansvarlig departement.",
+   "kilder": [
+    "korpus: forskrift/2021-02-23-557 § 6-5",
+    "korpus: forskrift/2025-12-19-2845 § 11"
+   ]
+  },
+  {
+   "id": "rule-fault-9b39c02335",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 11 andre ledd sier «Nærings- og handelsdepartementet»; departementet heter Nærings- og fiskeridepartementet, som er ansvarlig departement.",
+   "kilder": [
+    "korpus: forskrift/1997-10-10-1090 § 11",
+    "korpus: forskrift/2016-02-26-204 § 21"
+   ]
+  },
+  {
+   "id": "rule-fault-9df92cd559",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 35 andre ledd sier «Nasjonalt klageorgan for helse- og omsorgstjenesten»; organet heter Nasjonalt klageorgan for helsetjenesten (60 treff i gjeldende korpus mot 1), f.eks. folketrygdloven § 21-12.",
+   "kilder": [
+    "korpus: forskrift/2016-12-08-1482 § 35",
+    "korpus: lov/1997-02-28-19 § 21-12"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "pakke": 2,
+ "jurist": "b",
+ "vurderinger": [
+  {
+   "id": "rule-fault-92af8a9406",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 1 avgrenser virkeområdet til føresegner fastsatt ved kgl.res. 20. desember 1996 nr. 1167, som ble opphevet fra 1. juli 1999 ved forskrift 29. juni 1999 nr. 763 § 6. Avgiftsreglene som gjelder nå, står i 1999-forskriften.",
+   "kilder": [
+    "korpus: forskrift/1996-12-20-1343 § 1",
+    "korpus: forskrift/1999-06-29-763 § 6"
+   ]
+  },
+  {
+   "id": "rule-fault-997ea5a6b8",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 2-2 viser fortsatt til forskrift 19. desember 2014 nr. 1758, som ble opphevet 1. juli 2017 ved KU-forskriften 2017 § 38. Vedlegg II i 2017-forskriften er ikke i korpuset, så den foreslåtte nye henvisningen er ikke kontrollert.",
+   "kilder": [
+    "korpus: forskrift/2015-05-28-550 § 2-2",
+    "korpus: forskrift/2017-06-21-854 § 38"
+   ]
+  },
+  {
+   "id": "rule-fault-9b56d29439",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Innskuddspensjonsloven § 7-4 har bare tre ledd og gjelder alderspensjon. Reglene om etterlattepensjon (tredje ledd) og ervervsprøving (femte ledd) står i § 7-7.",
+   "kilder": [
+    "korpus: lov/2000-03-24-16 § 2-12 sjuende ledd",
+    "korpus: lov/2000-11-24-81 § 7-4",
+    "korpus: lov/2000-11-24-81 § 7-7"
+   ]
+  },
+  {
+   "id": "rule-fault-a34d2d2824",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Revisorloven 2020 kapittel 4 har bare §§ 4-1 og 4-2, om revisjonsselskaper, og kapittel 5 har bare § 5-1. Henvisningen i § 7-15 tredje ledd passer til den gamle revisorloven. Reglene om uavhengighet står nå i §§ 8-1 flg., jf. aksjeloven § 5-26.",
+   "kilder": [
+    "korpus: lov/2003-06-06-39 § 7-15",
+    "korpus: lov/2020-11-20-128 kap. 4 og 5",
+    "korpus: lov/1997-06-13-44 § 5-26"
+   ]
+  },
+  {
+   "id": "rule-fault-a57bf81853",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Svalbardskatteloven § 3-1 har bare to ledd. Regelen om skatt på inntekt fra enkeltpersonforetak står i § 3-2 fjerde ledd bokstav b.",
+   "kilder": [
+    "korpus: lov/1997-02-28-19 § 23-3",
+    "korpus: lov/1996-11-29-68 §§ 3-1 og 3-2"
+   ]
+  },
+  {
+   "id": "rule-fault-a7ce67bb92",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Forsikringsavtaleloven § 1-3 (konsolidert 2025-04-01) har tre korte ledd uten bokstaver, men § 9 a viser fortsatt til § 1-3 annet ledd bokstav a og c. Forsikringslovvalgsloven er ikke endret siden 1997.",
+   "kilder": [
+    "korpus: lov/1992-11-27-111 § 9 a",
+    "korpus: lov/1989-06-16-69 § 1-3"
+   ]
+  },
+  {
+   "id": "rule-fault-ac7a6fa1a8",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Lov 20. mai 1988 nr. 32 ble opphevet ved lov 24. november 2023 nr. 84 del VII, som trådte i kraft 1. juli 2024. Refselse står nå i forsvarsloven §§ 65 flg. Forsvarsloven § 67 andre ledd nevner selv 1916-loven.",
+   "kilder": [
+    "korpus: lov/1916-03-17 § 3",
+    "korpus: lov/2016-08-12-77 § 67",
+    "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2023-2024/vedtak-202324-003/"
+   ]
+  },
+  {
+   "id": "rule-fault-b2cd88754d",
+   "dom": "reell_feil",
+   "retting": "usikker",
+   "begrunnelse": "Listen i § 30 nevner lov 14. juli 1950 nr. 2, som grenseloven § 28 opphevet. Grenseloven § 10 tredje ledd gir selv hjemmel til tvangserverv, men står ikke på listen. Hva som skal erstatte henvisningen, er et lovgivervalg. Opplysningen om at lov 2023 nr. 110 gir en ny § 30, stemmer ikke med tittelen på den loven i korpuset.",
+   "kilder": [
+    "korpus: lov/1959-10-23-3 § 30",
+    "korpus: lov/2018-04-20-8 §§ 10 og 28"
+   ]
+  },
+  {
+   "id": "rule-fault-c5ad753be1",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Luftfartsloven § 10-42 har to ledd, og § 10-43 er opphevet (tom i korpuset). Tvangsmulkt og overtredelsesgebyr står i § 13 a-4 og § 13 a-5, jf. § 10-42 andre ledd bokstav d og e.",
+   "kilder": [
+    "korpus: forskrift/2011-08-12-833 § 29",
+    "korpus: lov/1993-06-11-101 §§ 10-42, 10-43, 13 a-4, 13 a-5"
+   ]
+  },
+  {
+   "id": "rule-fault-c5c579ed2b",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 2 viser til losloven 2014 § 6. Den loven ble opphevet ved havne- og farvannsloven § 52, og losplikten står nå i havne- og farvannsloven § 21.",
+   "kilder": [
+    "korpus: forskrift/1994-12-23-1128 § 2",
+    "korpus: lov/2019-06-21-70 §§ 21 og 52"
+   ]
+  },
+  {
+   "id": "rule-fault-cf04b8ecc4",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Lov om Statens pensjonsfond § 2 har ett ledd, om investeringsmålet. Plasseringen i Norges Bank og forvaltningen av motverdien står i § 3 annet ledd annet punktum.",
+   "kilder": [
+    "korpus: lov/1999-03-26-14 § 2-40",
+    "korpus: lov/2005-12-21-123 §§ 2 og 3"
+   ]
+  },
+  {
+   "id": "rule-fault-d11142dd94",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Tvisteloven § 24-8 tredje ledd gjelder skjult eller sperret adresse. Regelen om begrenset forklaringsplikt ved bevisfritak står i fjerde ledd.",
+   "kilder": [
+    "korpus: lov/2017-06-16-50 § 3",
+    "korpus: lov/2005-06-17-90 § 24-8"
+   ]
+  },
+  {
+   "id": "rule-fault-d132720011",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Kjøretøyforskriften § 6-9 har ett ledd, om ny godkjenning etter endring, og har ikke noe nr. 7. Regelen om at søkeren bærer omkostningene, står i § 6-11 nr. 8.",
+   "kilder": [
+    "korpus: forskrift/1994-10-04-918 §§ 5-1, 6-9, 6-11"
+   ]
+  },
+  {
+   "id": "rule-fault-d36a1f15c3",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "I gjeldende FSFIN er § 6-47-15 «Innskuddsfritak ved uførhet» og § 6-47-17 «Tilsyn». Etterlattepensjon og livsarvingspensjon står i § 6-47-34 og § 6-47-36.",
+   "kilder": [
+    "korpus: forskrift/1999-11-19-1158 §§ 6-47-15, 6-47-17, 6-47-23, 6-47-34, 6-47-36"
+   ]
+  },
+  {
+   "id": "rule-fault-dbbd662638",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Punkt 5.5 gjelder om avgjørelsen må avventes, og viser til «pbl. § 21-5 første ledd andre punktum». Adgangen til å vente står i første punktum. Andre punktum gjelder rammetillatelse med forbehold.",
+   "kilder": [
+    "https://sjekkliste-bygg-api.ft.dibk.no/checklist-api/detail/12421",
+    "korpus: lov/2008-06-27-71 § 21-5"
+   ]
+  },
+  {
+   "id": "rule-fault-dd75378af7",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 2-12 femte ledd viser til § 6-3 første ledd, men § 6-3 er opphevet, og det samme gjelder §§ 6-1 til 6-5.",
+   "kilder": [
+    "korpus: lov/2000-03-24-16 §§ 2-12 og 6-3"
+   ]
+  },
+  {
+   "id": "rule-fault-dee06a772c",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Politiregisterloven § 49 tredje ledd har ingen nummer. Unntakene nr. 1 til 5 står i fjerde ledd.",
+   "kilder": [
+    "korpus: forskrift/2013-09-20-1097 § 12-2",
+    "korpus: lov/2010-05-28-16 § 49"
+   ]
+  },
+  {
+   "id": "rule-fault-e24f865c79",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Opptaksforskrifta 2025 § 7-3 opphever forskrift 2017 nr. 13 fra 1. januar 2027, men UiB-forskriften § 1-1 andre ledd nevner den fortsatt som overordnet. Forskriften ble sist endret 2024. Jeg fant ingen senere endring i åpne kilder. Overgangsregelen i § 7-1 holder bare enkelte regler i live.",
+   "kilder": [
+    "korpus: forskrift/2018-11-27-1907 § 1-1",
+    "korpus: forskrift/2025-09-11-1850 §§ 7-1 og 7-3"
+   ]
+  },
+  {
+   "id": "rule-fault-e791f6b759",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Lønnsnemndloven 2012 § 1 har bare ett ledd, om at nemnda har sete i Oslo. At tvister kan bringes inn for Rikslønnsnemnda, står i § 2.",
+   "kilder": [
+    "korpus: forskrift/2008-10-17-1119 § 3",
+    "korpus: lov/2012-01-27-10 §§ 1 og 2"
+   ]
+  },
+  {
+   "id": "rule-fault-e7db1b3c08",
+   "dom": "usikker",
+   "retting": "usikker",
+   "begrunnelse": "Korpuset har den gamle teksten, med henvisning til engangsavgiftsforskriften. Den nye særavgiftsforskriften (2026 nr. 2613) og den endrede § 11-4-8 er ikke i korpuset, og jeg fant dem ikke i noen åpen kilde. I høringsutkastet fantes en § 22-3-4 («Hvem som har rett til tilbakebetaling»), så påstanden avhenger av den endelige teksten.",
+   "kilder": [
+    "korpus: forskrift/2007-12-21-1766 § 11-4-8",
+    "https://www.skatteetaten.no/contentassets/cb5d79eb6c2b476284a7aad7738084de/vedlegg-a-forslag-til-forskrift-til-saravgiftsloven-.pdf",
+    "https://www.skatteetaten.no/contentassets/cb5d79eb6c2b476284a7aad7738084de/vedlegg-b.-endringer-i-andre-forskrifter-.pdf"
+   ]
+  },
+  {
+   "id": "rule-fault-e91c3d4426",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Pbl. § 21-4 andre ledd gjelder utsettelse ved forhåndsvarsel om ekspropriasjon. Kommunens plikt til å påse at ansvarsområdene dekker tiltaket, står i tredje ledd.",
+   "kilder": [
+    "korpus: lov/2008-06-27-71 §§ 23-1 og 21-4"
+   ]
+  },
+  {
+   "id": "rule-fault-eaa43f9f88",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "I SAK10 § 1-2 er bokstav e «faglig ledelse» og bokstav f «organisasjonsplan». § 10-1 andre ledd viser likevel til bokstav e for organisasjonsplan.",
+   "kilder": [
+    "korpus: forskrift/2010-03-26-488 §§ 1-2 og 10-1"
+   ]
+  },
+  {
+   "id": "rule-fault-eb1ea93406",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Straffeloven 2005 § 53 gjelder bot og har ikke noe nr. 3 e. Henvisningen gjelder straffeloven 1902. Program som særvilkår står nå i § 37 første ledd bokstav f.",
+   "kilder": [
+    "korpus: forskrift/2010-03-19-408 § 2",
+    "korpus: lov/2005-05-20-28 §§ 37 og 53"
+   ]
+  },
+  {
+   "id": "rule-fault-f56b8895d7",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 5-12-4 gjelder produkter fremstilt i sin helhet og har ett ledd. Vilkårene for godkjent eksportør står i § 5-11-4 annet ledd bokstav b til d.",
+   "kilder": [
+    "korpus: forskrift/2022-10-27-1901 §§ 5-12-4, 5-12-13, 5-11-4"
+   ]
+  },
+  {
+   "id": "rule-fault-f58f78f43f",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 7 viser til dyrevernloven, som dyrevelferdsloven § 40 opphevet. Forskriften er ikke endret siden 2015. Brudd på dyrevelferdsloven er ikke nevnt.",
+   "kilder": [
+    "korpus: forskrift/2006-10-30-1250 § 7",
+    "korpus: lov/2009-06-19-97 § 40"
+   ]
+  },
+  {
+   "id": "rule-fault-f77c898b34",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 6-47-4 har nå overskriften «Pensjonskapitalen» og gjelder individuell sparing til pensjon. Banker og forvaltningsselskaper som kan inngå pensjonsspareavtale, er nevnt i § 6-47-23.",
+   "kilder": [
+    "korpus: forskrift/1999-11-19-1158 §§ 6-47-4, 6-47-23, 6-47-47"
+   ]
+  },
+  {
+   "id": "rule-fault-f93aecd60b",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Kapittel 4 slutter med § 4-16, og tidsbegrensningen står i § 4-15. Samme ledd viser også til «§ 4-14 om innehavers rådighet», men det står i § 4-13.",
+   "kilder": [
+    "korpus: forskrift/2022-11-07-1929 kap. 4, §§ 4-14 og 4-15"
+   ]
+  },
+  {
+   "id": "rule-fault-fc98238725",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Listen i § 30 nevner lov 17. juli 1953 nr. 9, som sivilbeskyttelsesloven § 40 opphevet. Sivilbeskyttelsesloven § 25 gir hjemmel til å kreve fast eiendom avstått, men står ikke på den gjeldende listen.",
+   "kilder": [
+    "korpus: lov/1959-10-23-3 § 30",
+    "korpus: lov/2010-06-25-45 §§ 25 og 40"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "pakke": 1,
+ "jurist": "a",
+ "vurderinger": [
+  {
+   "id": "rule-fault-0146980222",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 25 andre ledd bokstav a viser fortsatt til våpenloven 1961. Den ble opphevet av våpenlova 2018 § 42, og våpenlova gjelder for Svalbard etter § 4 andre ledd.",
+   "kilder": [
+    "korpus: lov/1974-06-14-39 § 25",
+    "korpus: lov/2018-04-20-7 § 42",
+    "korpus: lov/2018-04-20-7 § 4"
+   ]
+  },
+  {
+   "id": "rule-fault-040a364122",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 11-3 første ledd viser til § 2-5, men kapittel 2 i jernbaneforskriften har bare § 2-1 til § 2-4 (konsolidert 1.1.2026).",
+   "kilder": [
+    "korpus: forskrift/2021-06-30-2315 § 11-3",
+    "korpus: forskrift/2021-06-30-2315 kap. 2"
+   ]
+  },
+  {
+   "id": "rule-fault-1cb3a38061",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 5 viser til barnevernloven § 5-1 og § 5-8, altså loven av 1992. Den ble opphevet ved barnevernsloven 2021 § 18-1 (i kraft 1.1.2023), og forskriften er ikke endret siden 2021.",
+   "kilder": [
+    "korpus: forskrift/2017-06-22-1050 § 5",
+    "korpus: lov/2021-06-18-97 § 18-1",
+    "korpus: lov/2021-06-18-97 § 10-19"
+   ]
+  },
+  {
+   "id": "rule-fault-1db11ab6dc",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 8-1 viser til «lov om universiteter og høyskoler § 3-5 første ledd». I gjeldende lov (2024) handler § 3-5 om kvalitetssikring. Godkjenning av utdanning fra andre norske institusjoner står i § 9-1. Forskriften er konsolidert 25.4.2025 uten retting.",
+   "kilder": [
+    "korpus: forskrift/2017-12-19-2396 § 8-1",
+    "korpus: lov/2024-03-08-9 § 3-5",
+    "korpus: lov/2024-03-08-9 § 9-1"
+   ]
+  },
+  {
+   "id": "rule-fault-254405fb91",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Særavgiftsloven 2026 trer i kraft 1.1.2027, og den nye forskriften erstatter forskrift 2001 nr. 1451. HFK/PFK-listen står i høringsutkastet § 10-1-1, og utkastet til endringer i andre forskrifter omfatter ikke avfallsforskriften. Selve den endelige forskriften fant jeg ikke i åpen kilde.",
+   "kilder": [
+    "korpus: forskrift/2004-06-01-930 § 8-2",
+    "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-finansdepartementet/id3197601/",
+    "https://www.skatteetaten.no/en/rettskilder/type/horinger/horing--forslag-til-forskrift-til-ny-lov-om-saravgifter/"
+   ]
+  },
+  {
+   "id": "rule-fault-314e17ba8e",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 12 har sju ledd. Fjerde ledd viser til gebyr «etter sjette ledd», men sjette ledd gjelder forevisning av godkjenningsbevis. Gebyret står i syvende ledd, og § 27 andre ledd viser dit.",
+   "kilder": [
+    "korpus: forskrift/2025-06-06-940 § 12",
+    "korpus: forskrift/2025-06-06-940 § 27"
+   ]
+  },
+  {
+   "id": "rule-fault-319622ce90",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Sjekkpunkt 1.22 har lovhenvisningene «SAK10 § 3-1, B» og «SAK10 § 3-1, C». Bokstav b gjelder frittliggende bygning som ikke skal brukes til beboelse. Bruksendring fra tilleggsdel til hoveddel står i bokstav c.",
+   "kilder": [
+    "https://sjekkliste-bygg-api.ft.dibk.no/checklist-api/detail/12826",
+    "korpus: forskrift/2010-03-26-488 § 3-1"
+   ]
+  },
+  {
+   "id": "rule-fault-34f830821d",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 41 fjerde ledd viser til avtaleloven § 38 tredje ledd, men § 38 har bare ett ledd i korpuset. Agenturloven er ikke endret her siden 2006.",
+   "kilder": [
+    "korpus: lov/1992-06-19-56 § 41",
+    "korpus: lov/1918-05-31-4 § 38"
+   ]
+  },
+  {
+   "id": "rule-fault-39912b2b0f",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 3-1 viser til forskrift 6. januar 2017 nr. 13, som ble opphevet 1.1.2027 ved opptaksforskrifta § 7-3. Overgangsregelen i § 7-1 gjelder bare enkelte regler fram til 2028. VID-forskriften er konsolidert 1.1.2026 uten retting.",
+   "kilder": [
+    "korpus: forskrift/2024-06-04-1483 § 3-1",
+    "korpus: forskrift/2025-09-11-1850 § 7-3",
+    "korpus: forskrift/2025-09-11-1850 § 7-1"
+   ]
+  },
+  {
+   "id": "rule-fault-3be47a8ecf",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 3 andre ledd bokstav c viser til forskrift 15. mars 1994 nr. 222. Den ble opphevet fra 1.1.2017 ved forskrift 18. mars 2016 nr. 264 § 11. Forskriften om lavutslippssoner er sist endret 1.1.2026 uten retting.",
+   "kilder": [
+    "korpus: forskrift/2016-12-20-1681 § 3",
+    "korpus: forskrift/2016-03-18-264 § 11"
+   ]
+  },
+  {
+   "id": "rule-fault-400f68665d",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Tvangsfullbyrdelsesloven har ingen § 3-6. Kapittel 3 går til § 3-5, og regler om hva som godtas som sikkerhet står i § 3-4.",
+   "kilder": [
+    "korpus: lov/1994-06-24-39 § 97",
+    "korpus: lov/1992-06-26-86 § 3-4"
+   ]
+  },
+  {
+   "id": "rule-fault-4b491f38d0",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 3 viser til straffeloven § 339 nr. 2, som er i straffeloven 1902 (opphevet). I gjeldende straffelov gjelder § 339 mindre hvitvasking og har ingen nr. 2. Jeg fant ingen generell regel som gjør om slike henvisninger.",
+   "kilder": [
+    "korpus: forskrift/1987-02-13-76 § 3",
+    "korpus: lov/2005-05-20-28 § 339"
+   ]
+  },
+  {
+   "id": "rule-fault-5053440575",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Straffeprosessloven § 107 a har fire ledd i korpuset (konsolidert 1.7.2026), og besøksforbudsregelen står i fjerde ledd. Påtaleinstruksen § 8-7 første ledd viser likevel til «femte ledd».",
+   "kilder": [
+    "korpus: forskrift/1985-06-28-1679 § 8-7",
+    "korpus: lov/1981-05-22-25 § 107 a"
+   ]
+  },
+  {
+   "id": "rule-fault-517a6b08a6",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Samme feil som i Gullfaks-forskriften: § 3 viser til § 339 nr. 2 i den opphevede straffeloven 1902. Gjeldende § 339 gjelder mindre hvitvasking.",
+   "kilder": [
+    "korpus: forskrift/1983-08-15-4326 § 3",
+    "korpus: lov/2005-05-20-28 § 339"
+   ]
+  },
+  {
+   "id": "rule-fault-54f9bdf402",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Sjekkpunkt 1.23 om skilt har henvisningene «SAK10 § 3-1, B» og «SAK10 § 3-1, D». Bokstav b gjelder frittliggende bygning som ikke skal brukes til beboelse, mens skilt står i bokstav d.",
+   "kilder": [
+    "https://sjekkliste-bygg-api.ft.dibk.no/checklist-api/detail/12819",
+    "korpus: forskrift/2010-03-26-488 § 3-1"
+   ]
+  },
+  {
+   "id": "rule-fault-5c8551f76a",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 18 andre ledd viser til «våpenlovens § 29», som er regelen i loven fra 1961 (opphevet ved våpenlova § 42). I gjeldende våpenlov gjelder § 29 organisert skyting og skytebaner, og fritak fra alderskravet står i § 15.",
+   "kilder": [
+    "korpus: forskrift/2002-06-24-712 § 18",
+    "korpus: lov/2018-04-20-7 § 29",
+    "korpus: lov/2018-04-20-7 § 15"
+   ]
+  },
+  {
+   "id": "rule-fault-5d87524651",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Omstillingslova ble opphevet fra 1.1.2020 ved lov 13. desember 2019 nr. 83 § 1. Opphevelsesloven nevner ikke forskriften, som fortsatt står som gjeldende og viser til omstillingslova § 5 og § 7. Den mangler dermed hjemmel i praksis, men er ikke formelt opphevet.",
+   "kilder": [
+    "korpus: forskrift/2008-06-24-713 § 2",
+    "korpus: lov/2019-12-13-83 § 1"
+   ]
+  },
+  {
+   "id": "rule-fault-68b18c786c",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Oppgaveregisterets API for skjema ZX oppgir «Lov om registrering av foretak», LOV-1985-06-21-78 §§ 2-1 og 4-1, som hjemmel. Den loven ble opphevet ved foretaksregisterloven 2025 § 13-1, i kraft 1.1.2026.",
+   "kilder": [
+    "https://data.brreg.no/oppgaveregisteret/api/skjema/ZX",
+    "korpus: lov/2025-06-20-106 § 13-1"
+   ]
+  },
+  {
+   "id": "rule-fault-68f423b058",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Skatteforvaltningsloven § 7-12 gjelder nå kryptoeiendeler. Regelen om at skattepliktig skal ha kopi står i § 7-14 tredje ledd. Skattebetalingsforskriften § 5-10-20 tredje (og fjerde) ledd viser fortsatt til § 7-12 tredje ledd.",
+   "kilder": [
+    "korpus: forskrift/2007-12-21-1766 § 5-10-20",
+    "korpus: lov/2016-05-27-14 § 7-12",
+    "korpus: lov/2016-05-27-14 § 7-14"
+   ]
+  },
+  {
+   "id": "rule-fault-6b2a1c3bc5",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 13 femte ledd knytter unntaket til kapittel 5A i forskrift 27. mars 2020 nr. 470 (covid-19-forskriften). Den ble opphevet i november 2023, så unntaket kan ikke lenger utløses.",
+   "kilder": [
+    "korpus: forskrift/1987-06-15-507 § 13",
+    "https://www.regjeringen.no/no/aktuelt/covid-19-er-ikke-lenger-en-allmennfarlig-smittsom-sykdom/id3015080/"
+   ]
+  },
+  {
+   "id": "rule-fault-6cc15f6af7",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 2 viser til merverdiavgiftsloven 1969 § 18 annet ledd nr. 2. Loven ble opphevet ved merverdiavgiftsloven 2009 § 22-2, og beregningsgrunnlaget står nå i § 4-2. Rettingen bør også omfatte paragrafhenvisningen.",
+   "kilder": [
+    "korpus: forskrift/1990-09-28-778 § 2",
+    "korpus: lov/2009-06-19-58 § 22-2",
+    "korpus: lov/2009-06-19-58 § 4-2"
+   ]
+  },
+  {
+   "id": "rule-fault-702d254cc4",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "I § 30 viser nr. 30 fortsatt til ekomloven 2003 § 12-3, som ble opphevet ved ekomloven 2024 § 18-1. Nr. 28 viser til den nye ekomloven i stedet for jordlova. Den vedtatte nye § 30 er ikke i kraft (Prop. 114 L (2023–2024)).",
+   "kilder": [
+    "korpus: lov/1959-10-23-3 § 30",
+    "korpus: lov/2024-12-13-76 § 18-1",
+    "https://www.regjeringen.no/no/dokumenter/prop.-114-l-20232024/id3045997/?ch=8"
+   ]
+  },
+  {
+   "id": "rule-fault-7a5b68529f",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Forsikringsavtaleloven kapittel 20 har bare § 20-1 og § 20-2, så henvisningen i § 15 tredje ledd til § 20-3 peker på en paragraf som ikke finnes. Regelen om elektronisk kommunikasjon står nå i § 1-6.",
+   "kilder": [
+    "korpus: lov/1989-06-16-65 § 15",
+    "korpus: lov/1989-06-16-69 kap. 20",
+    "korpus: lov/1989-06-16-69 § 1-6"
+   ]
+  },
+  {
+   "id": "rule-fault-7a780b510d",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 8-4 fjerde ledd viser til forskrift 26. april 1995 nr. 392. Den ble opphevet fra 1.1.2012 ved egenandelsforskriften § 14, og samme regel står nå i egenandelsforskriften § 10 fjerde ledd.",
+   "kilder": [
+    "korpus: forskrift/1992-12-04-915 § 8-4",
+    "korpus: forskrift/2011-12-16-1349 § 14",
+    "korpus: forskrift/2011-12-16-1349 § 10"
+   ]
+  },
+  {
+   "id": "rule-fault-7f89baede3",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Miljødeklarasjonsforskriften § 6 tredje ledd gjelder når deklarasjonen får virkning, og har ingen nr. 1. Regelen om skifte av rederi står i § 7 tredje ledd bokstav a.",
+   "kilder": [
+    "korpus: forskrift/1999-11-19-1158 § 8-16-11",
+    "korpus: forskrift/2000-11-28-1194 § 6",
+    "korpus: forskrift/2000-11-28-1194 § 7"
+   ]
+  },
+  {
+   "id": "rule-fault-804c4ab2d6",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Sjekkpunkt 17.9 viser til «pbl. § 21-4 andre ledd». Andre ledd gjelder utsettelse ved forhåndsvarsel om ekspropriasjon, mens tiltaksklasser står i tredje ledd.",
+   "kilder": [
+    "https://sjekkliste-bygg-api.ft.dibk.no/checklist-api/detail/11983",
+    "korpus: lov/2008-06-27-71 § 21-4"
+   ]
+  },
+  {
+   "id": "rule-fault-807ab856ee",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Kontantstøtteloven § 16 viser til barnehageloven § 8, som gjelder vedtekter. Registeret for kontroll av kontantstøtte står i barnehageloven § 10 fjerde ledd.",
+   "kilder": [
+    "korpus: lov/1998-06-26-41 § 16",
+    "korpus: lov/2005-06-17-64 § 8",
+    "korpus: lov/2005-06-17-64 § 10"
+   ]
+  },
+  {
+   "id": "rule-fault-8301083633",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Aksjeloven § 7-8 andre ledd viser til revisorloven § 1-1 tredje ledd, en regel i revisorloven 1999. Gjeldende revisorlov (2020) § 1-1 har bare to ledd.",
+   "kilder": [
+    "korpus: lov/1997-06-13-44 § 7-8",
+    "korpus: lov/2020-11-20-128 § 1-1"
+   ]
+  },
+  {
+   "id": "rule-fault-8306eed695",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Samordningsloven § 1 har ikke nummer. Første ledd har bokstav a til e, og henvisningen «§ 1 nr. 1 første ledd bokstav d» i § 28 nr. 2 er derfor feil, selv om meningen er klar.",
+   "kilder": [
+    "korpus: lov/1948-12-03-7 § 28",
+    "korpus: lov/1957-07-06-26 § 1"
+   ]
+  },
+  {
+   "id": "rule-fault-844f68e6fc",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 8 andre ledd viser til straffeloven § 53 nr. 3 bokstav e siste punktum, altså loven fra 1902 (forskriften er hjemlet i den). I gjeldende straffelov gjelder § 53 bot, og regelen om at strpl. § 461 gjelder tilsvarende står i § 37 andre ledd.",
+   "kilder": [
+    "korpus: forskrift/2008-10-10-1100 § 8",
+    "korpus: lov/2005-05-20-28 § 37",
+    "korpus: lov/2005-05-20-28 § 53"
+   ]
+  },
+  {
+   "id": "rule-fault-846de3a68a",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Sjekkpunkt 17.8 om uavhengig kontroll viser til «pbl. § 21-4 andre ledd.». Andre ledd gjelder ekspropriasjonsutsettelse, mens omfanget av uavhengig kontroll står i tredje ledd.",
+   "kilder": [
+    "https://sjekkliste-bygg-api.ft.dibk.no/checklist-api/detail/11969",
+    "korpus: lov/2008-06-27-71 § 21-4"
+   ]
+  },
+  {
+   "id": "rule-fault-8cd71b1ea5",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 9 har tre ledd. Røntgen i helsetjenesten står i første ledd (bokstav g), MR står i annet ledd, og tredje ledd gjelder saksbehandlingsfrist. Henvisningen i § 47 bokstav a til «annet ledd bokstav g» og «tredje ledd bokstav s» peker ett ledd for langt ned.",
+   "kilder": [
+    "korpus: forskrift/2016-12-16-1659 § 47",
+    "korpus: forskrift/2016-12-16-1659 § 9"
+   ]
+  }
+ ]
+}

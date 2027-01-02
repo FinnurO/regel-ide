@@ -20,7 +20,7 @@ rettet (holder/innvending), er ikke en måling av det appen viser. En simulert e
 `merknad`. Dato er målingens dato fra fila eller saken, ellers commit-datoen (`git log -1 --format=%cs`), og da står det i `merknad`.
 
 **Kontroll.** `python data/fasit/presisjon.py` feiler (exit 1) hvis et tall avviker fra k og n, ids ikke er sortert og unike, eller samme
-nøkkel står på to regler. `--skriv` regner tallene og sorterer, `--tabell` gir hele tabellen (94 regler), og `--slaa-opp <felt> <verdi>`
+nøkkel står på to regler. `--skriv` regner tallene og sorterer, `--tabell` gir hele tabellen (147 regler), og `--slaa-opp <felt> <verdi>`
 viser hvilken regel oppslaget gir.
 
 ## Tabellen (per 2026-12-07)
@@ -44,6 +44,12 @@ viser hvilken regel oppslaget gir.
 | kommunemaster-lokale-regler-alle | 0,70 (0,57–0,80) | 42/60 | 2026-12-26 | samme fil (alle 1 928 koblede poster etter runde 3, frø 20261252; under terskelen, så alle utenom de sikre står som mulige; feil: sider uten selve regelen, høringsutkast, utløpte versjoner, feil kobling) |
 | kommunemaster-lokale-regler-hjemmel-lest | 0,80 (0,68–0,88) | 48/60 | 2026-12-25 | samme fil (regler med hjemmel lest fra dokumentet; under terskelen, mulige; hjemmelen selv 0,85, 51/60, ikke sikker) |
 | kommunemaster-lokale-regler-iks | 0,38 (0,27–0,51) | 23/60 | 2026-12-25 | samme fil (regler fra interkommunale selskaper, koblet til eierkommunen; under terskelen; fra 2026-12-25 ikke koblet, selskapene vises bare som kilde) |
+| forvaltningstvilling-feil-henvisning | 0,97 (0,89–0,99) | 58/60 | 2027-01-01 | eksterne/forvaltningstvilling/presisjon/maling.json (ekstern KI-liste «Feil i lovverket» fra forvaltningstvilling.no, Apache-2.0, innspill med måling; 60 av 565 åpne, frø skrevet inn før trekningen, to juristagenter, begge må si reell feil; over terskelen, så «målt sikre mulige feil») |
+| forvaltningstvilling-feil-navn | 0,97 (0,89–0,99) | 58/60 | 2027-01-01 | samme fil (60 av 309; over terskelen) |
+| forvaltningstvilling-feil-ordlyd | 0,95 (0,86–0,98) | 57/60 | 2027-01-01 | samme fil (60 av 189; over terskelen) |
+| forvaltningstvilling-feil-instruks | 0,93 (0,77–0,98) | 26/28 | 2027-01-01 | samme fil (alle 28; nedre grense under 0,8, så usikre innspill) |
+| forvaltningstvilling-feil-logikk | 0,92 (0,65–0,99) | 11/12 | 2027-01-01 | samme fil (alle 12; nedre grense under 0,8, så usikre innspill) |
+| forvaltningstvilling-feil-tall | 0,82 (0,66–0,91) | 27/33 | 2027-01-01 | samme fil (alle 33; under terskelen, så usikre innspill; de fleste som ikke holdt, er tekst bare på lovdata.no) |
 | skjemakobling-sykt-barn | 1,00 (0,90–1,00) | 33/33 | 2026-12-11 | tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json (3 usikre utenfor nevneren) |
 | skjemakobling-altinn-ressurs-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (hjemmel fra KI, DeepSeek-V4.1-Flash-1214, to uavhengige juristagenter, riktig når begge sier riktig; før: fra kilden 0,48, 12/25) |
 | skjemakobling-altinn-skjemaoversikt-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (som over; før: fra kilden 0,16, 4/25) |
