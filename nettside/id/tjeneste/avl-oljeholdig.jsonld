@@ -65,6 +65,18 @@
   ],
   "cv:hasLegalResource": [
     {
+      "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A715A-4",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A715A-4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 15A-4"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"
+      }
+    },
+    {
       "@id": "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor/%C2%A71",
       "@type": "eli:LegalResource",
       "dct:identifier": "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor/%C2%A71",
