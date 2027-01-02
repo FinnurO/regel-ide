@@ -1,0 +1,1350 @@
+{
+ "versjon": "2027-01-02a",
+ "eksempler": [
+  {
+   "navn": "12-terminers betaling",
+   "tema": "Skatt, bevilling og næring",
+   "spor": null
+  },
+  {
+   "navn": "25-års jubilantar",
+   "tema": "HR",
+   "spor": null
+  },
+  {
+   "navn": "75 timers samfunnskunnskapskurs",
+   "tema": "Test",
+   "spor": null
+  },
+  {
+   "navn": "ACOS - Test av Signering",
+   "tema": "Ukategorisert",
+   "spor": null
+  },
+  {
+   "navn": "ACOS Test 1",
+   "tema": "Ukategorisert",
+   "spor": null
+  },
+  {
+   "navn": "ACOS tester avlevering +",
+   "tema": "Testskjema",
+   "spor": null
+  },
+  {
+   "navn": "ARBEIDSSKJEMA FOR REVIDERING AV GÅRDSHISTORIEBØKENE",
+   "tema": "Kultur",
+   "spor": null
+  },
+  {
+   "navn": "ASQ spørreskjema - 2 år",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Acos test 2",
+   "tema": "Ukategorisert",
+   "spor": null
+  },
+  {
+   "navn": "Adminrett for installasjon av programvare på pc",
+   "tema": "Adminrett for installasjon av programvare på pc",
+   "spor": null
+  },
+  {
+   "navn": "Adopsjon: Skjema og rettleiing",
+   "tema": "Skjema for helse, sosial og omsorg",
+   "spor": null
+  },
+  {
+   "navn": "Advokat",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "AiR Skien - Skien kommune artist in residence (form in English)",
+   "tema": "Kultur, idrett og fritid",
+   "spor": null
+  },
+  {
+   "navn": "Ajourhold av reindriftens arealbrukskart",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Aksjeoppgaven (RF-1088K)",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Aksjons- og oppdragslogg ØBR",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Aktive opplevelser for barn",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Aktivitet for integrering",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Aktivitetsdagar 8.-10. klasse, 04. juli - 08. juli",
+   "tema": "Skule og barnehage",
+   "spor": null
+  },
+  {
+   "navn": "Aktivitetskort",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Aktivitetskort for minstepensjonister",
+   "tema": "Kultur, idrett og fritid",
+   "spor": null
+  },
+  {
+   "navn": "Aktivitetsmidler for barn og unge",
+   "tema": "Våre tjenester",
+   "spor": null
+  },
+  {
+   "navn": "Aktivitetsuker på Limagarden",
+   "tema": "Kultur og samfunn",
+   "spor": null
+  },
+  {
+   "navn": "Alarm - Kundeskjema",
+   "tema": "Brann",
+   "spor": null
+  },
+  {
+   "navn": "Algeskjema",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Alkohol – pdf, 844 kB.",
+   "tema": "Skjenking og servering",
+   "spor": null
+  },
+  {
+   "navn": "Alkoholavgift (basert på omsetning året før)",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Alle om bord",
+   "tema": "Helse / oppvekst",
+   "spor": null
+  },
+  {
+   "navn": "Alle skjema",
+   "tema": "Aktuelt",
+   "spor": null
+  },
+  {
+   "navn": "Alle skjema",
+   "tema": "Meny",
+   "spor": null
+  },
+  {
+   "navn": "Allmennlege",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Alternativt tilbud til sommerstengte barnehager",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Altinn svarskjema NHN",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Ambulansearbeider",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Andre forhold vedrørende stillingen",
+   "tema": "Administrasjonen",
+   "spor": null
+  },
+  {
+   "navn": "Andre henvendelser",
+   "tema": "Administrasjon",
+   "spor": null
+  },
+  {
+   "navn": "Andre org.nr. (PDF, 99 kB)",
+   "tema": "Toppvalg",
+   "spor": null
+  },
+  {
+   "navn": "Anerkjennelse av ekteskap inngått i utlandet",
+   "tema": "Folk og samfunn",
+   "spor": null
+  },
+  {
+   "navn": "Anlegg som skal vurderast på idrett og friluftsplanen (KF-TEST)",
+   "tema": "A",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse",
+   "tema": "A",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse",
+   "tema": "Areal, bygg og landbruk",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse",
+   "tema": "Bolig og eiendom",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse",
+   "tema": "Bygg og eiendom",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse",
+   "tema": "Bygg, eiendom og miljø",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse",
+   "tema": "Plan, bygg og eiendom",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse",
+   "tema": "Selvbetjening / Skjema",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse",
+   "tema": "Ukategorisert",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndskonferanse (KF-414)",
+   "tema": "A",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndsuttalelse for adkomst",
+   "tema": "Teknikk og miljø",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndsuttalelse for overvann",
+   "tema": "Teknikk og miljø",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om forhåndsuttalelse for vann og avløp",
+   "tema": "Teknikk og miljø",
+   "spor": null
+  },
+  {
+   "navn": "Anmodning om overføring av kvoter",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Annen informasjon",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Annen informasjon konkursbo",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Anonym",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Anonym (Qa)",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Ansiennitetsberegning",
+   "tema": "Administrasjonen",
+   "spor": null
+  },
+  {
+   "navn": "Ansiennitetsskjema",
+   "tema": "Ukategorisert",
+   "spor": null
+  },
+  {
+   "navn": "Anskaffelse",
+   "tema": null,
+   "spor": null
+  },
+  {
+   "navn": "Barnehage - Melding om bekymring for trygt og godt barnehagemiljø i barnehagen - Til barnehagemyndighet",
+   "tema": null,
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Barnehage - Melding om bekymring for trygt og godt barnehagemiljø i barnehagen -Til styrer av barnehagen",
+   "tema": null,
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Barnehage meldeskjema kommunale barnehager ved bekymring for barnets psykososiale miljø",
+   "tema": "Barnehage, Oppvekst",
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Barnevern - Bekymringsmelding til barnevernstjenesten - Offentlig ansatte",
+   "tema": "Barn, unge og familie",
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Barnevern - bekymringsmelding til barnevernet",
+   "tema": "B",
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Barnevern -bekymringsmelding",
+   "tema": "B",
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Barnevernet - bekymringsmelding",
+   "tema": "Familie og barn",
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Bekymring om vold i nære relasjoner",
+   "tema": "Helse og omsorg",
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Bekymringsmelding",
+   "tema": null,
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Bekymringsmelding",
+   "tema": "Barnevern",
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Bekymringsmelding",
+   "tema": "Familie og barn",
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Bekymringsmelding - Brannfarleg tilhøve",
+   "tema": "veg, vatn,avløp og brann",
+   "spor": "bekymringsmelding"
+  },
+  {
+   "navn": "Alarm - Bestilling av kontroll for driftsetting",
+   "tema": "Brann",
+   "spor": "bestille"
+  },
+  {
+   "navn": "Attestbestilling – formuesverdi eiendom (RF-1316)",
+   "tema": null,
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bedriftshelsetjeneste gruppetiltak - bestillingsskjema for ledere",
+   "tema": null,
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bedriftshelsetjeneste individuelle tiltak - bestillingsskjema for ledere",
+   "tema": null,
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bestill dialogmøte med planavdeling",
+   "tema": "Plan",
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bestill forhåndskonferanse",
+   "tema": "Plan, bygg og eiendom",
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bestill forhåndskonferanse (LK3030PBM)",
+   "tema": null,
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bestill forhåndskonferanse med byggesak",
+   "tema": "Våre tjenester",
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bestill innledende møte om utbyggingsavtale",
+   "tema": "Byutvikling",
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bestill månadleg faktura for kommunale gebyr",
+   "tema": "Skatt og næring",
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bestill naboliste for nabovarsling",
+   "tema": "Våre tjenester",
+   "spor": "bestille"
+  },
+  {
+   "navn": "Bestill nabolister",
+   "tema": null,
+   "spor": "bestille"
+  },
+  {
+   "navn": "Aktiviteter som skal gjennomføres ved endring/opphør av arbeidsforhold",
+   "tema": null,
+   "spor": "endre"
+  },
+  {
+   "navn": "Alarm - Endre varslingspersoner",
+   "tema": "Brann",
+   "spor": "endre"
+  },
+  {
+   "navn": "Anmodning om endring av registrerte opplysninger for personlig nødpeilesender  (NKOMPLB02)",
+   "tema": null,
+   "spor": "endre"
+  },
+  {
+   "navn": "Ansvarsrett - melding om endring",
+   "tema": "Bygg og eiendom",
+   "spor": "endre"
+  },
+  {
+   "navn": "Avbrudd, endring eller forlenging av læretiden",
+   "tema": "Fagopplæring / opplæring i bedrift",
+   "spor": "endre"
+  },
+  {
+   "navn": "Barnehage - Ny plass og endring (KF-399)",
+   "tema": "B",
+   "spor": "endre"
+  },
+  {
+   "navn": "Barnehage - Ny plass, endring og overflytting (KF-101)",
+   "tema": "B",
+   "spor": "endre"
+  },
+  {
+   "navn": "Barnehage - Ny plass, endring og overflytting (KF-101F)",
+   "tema": "B",
+   "spor": "endre"
+  },
+  {
+   "navn": "Barnehage - Ny plass, endring og overflytting (MF-11)",
+   "tema": "B",
+   "spor": "endre"
+  },
+  {
+   "navn": "Barnehage - Ny plass, endring og overflytting Lenke til et annet nettsted.",
+   "tema": "Skjema",
+   "spor": "endre"
+  },
+  {
+   "navn": "Barnehage - Ny plass, overflytting og endring av oppholdstid",
+   "tema": "Barnehage",
+   "spor": "endre"
+  },
+  {
+   "navn": "Barnehage - Ny plass, overflytting og endring av oppholdstid",
+   "tema": "Oppvekst",
+   "spor": "endre"
+  },
+  {
+   "navn": "Borgaleg  vigsel - Ettersending av prøvingsattest",
+   "tema": "Individ og samfunn",
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Borgarleg vigsel - Ettersending av prøvingsattest",
+   "tema": "Individ og samfunn",
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Borgarleg vigsel - Registrering og ettersending prøvingsattest",
+   "tema": "Individ og samfunn",
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Borgerlig vigsel - Ettersending av prøvingsattest og opplysninger",
+   "tema": "Demokrati og innbyggerrettigheter",
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Digital ettersendelse til introduksjonsprogram",
+   "tema": "Boliger og sosiale tjenester",
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Dokumentasjon av verneverdige bygninger",
+   "tema": "Kulturarv",
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Dokumentasjon på diagnose og behov for ledsagerbevis",
+   "tema": "Helse og omsorg",
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Dokumentasjon på oppdatering av kunnskap/opplæring for tilsette",
+   "tema": null,
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Dokumentasjon på tapt arbeidsforteneste for folkevalde og ombod",
+   "tema": "Politikk",
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Eldreombudet – ettersending av sensitiv informasjon",
+   "tema": "Ombud",
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Ettersende opplysninger til sak til Helfo",
+   "tema": null,
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Ettersendelse av dokumentasjon",
+   "tema": null,
+   "spor": "ettersende"
+  },
+  {
+   "navn": "Barnehage - Pedagogisk rapport ved henvisning til PPT",
+   "tema": "B",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "EKSEMPEL- Henvisningsskjema PPT - Førskolesaker - Fylles ut av foresatte",
+   "tema": null,
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Elevens vurdering av egen situasjon og samtykke til henvisning (PPT)",
+   "tema": null,
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Ergo- /fysioterapi for barn og unge (0-18 år) - henvisning",
+   "tema": "E",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Foreldreinformasjon/henvisningsskjema til pedagogisk-psykologisk tjeneste",
+   "tema": "Familie og barn",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Frisklivssentralen - Tilvising",
+   "tema": "Helse og velferd",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Fysio- og ergoterapi for barn og ungdom - henvisningsskjema",
+   "tema": "Helse, Oppvekst",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Fysio- og ergoterapi til barn - henvisningsskjema",
+   "tema": "Helse og omsorg",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Fysio- og ergoterapitjenesten for barn og unge - Henvisning",
+   "tema": "Fysioterapi, Ergoterapi, Helse og omsorg",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Fysioterapi henvisning",
+   "tema": "F",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Fysioterapi og ergoterapi for barn og unge - henvisning og samtykke",
+   "tema": "Familie og barn",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Henvisning - PP-tjenesten",
+   "tema": "Oppvekst, Skole, Barnehage",
+   "spor": "henvisning"
+  },
+  {
+   "navn": "Anmodning om innsyn i, retting eller sletting av personopplysninger",
+   "tema": "Administrasjon",
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Anmodning om innsyn i, retting og sletting av personopplysninger",
+   "tema": "Ukategorisert",
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Barnevernsak - søknad om innsyn",
+   "tema": "Oppvekst",
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Barnevernssak - søknad om innsyn",
+   "tema": "Familie og barn",
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Be om innsyn i dine personopplysninger",
+   "tema": null,
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Begjæring om innsyn i egne personopplysninger",
+   "tema": "Politikk og organisasjon",
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Begjæring om innsyn i personopplysninger",
+   "tema": null,
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Bestill innsyn i dokumenter fra arkivet",
+   "tema": "Arkiv/ Dokumentsenter",
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Din rett til innsyn i egne personopplysninger og andre rettigheter",
+   "tema": null,
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Forespørsel om innsyn i personopplysninger i Sandnes kommune",
+   "tema": "Innsyn",
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Førespurnad om innsyn i personmappe",
+   "tema": "Dokumenthandtering og arkiv",
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Førespurnad om innsyn i personmappe",
+   "tema": "Oppvekst, Helse",
+   "spor": "innsyn"
+  },
+  {
+   "navn": "Avslag på søknad - klage",
+   "tema": "Oppalaš /Generelle",
+   "spor": "klage"
+  },
+  {
+   "navn": "Avslag på søknad - klage",
+   "tema": "Skjema",
+   "spor": "klage"
+  },
+  {
+   "navn": "Avslag på søknad - klage (KF-149)",
+   "tema": "A",
+   "spor": "klage"
+  },
+  {
+   "navn": "Avvik/klage i leieforhold i bolig - Tromsøbolig KF",
+   "tema": "Bygg og eiendom",
+   "spor": "klage"
+  },
+  {
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "tema": "Barn og foreldre",
+   "spor": "klage"
+  },
+  {
+   "navn": "Barnehage - bekymring og klage",
+   "tema": "Barnehage",
+   "spor": "klage"
+  },
+  {
+   "navn": "Barnehagedrift - Klage frå føresette",
+   "tema": "Barnehagedrift",
+   "spor": "klage"
+  },
+  {
+   "navn": "Barnehageplass - klage på tildelt plass",
+   "tema": "Familie og barn",
+   "spor": "klage"
+  },
+  {
+   "navn": "Barnehageplass - klage ved avslag",
+   "tema": "B",
+   "spor": "klage"
+  },
+  {
+   "navn": "Bekymring/klage som gjelder barnehage",
+   "tema": null,
+   "spor": "klage"
+  },
+  {
+   "navn": "Bekymring/klage som gjelder barnehage",
+   "tema": "Barnehage",
+   "spor": "klage"
+  },
+  {
+   "navn": "Eiendomsavgifter - klage",
+   "tema": "Skatt og avgifter",
+   "spor": "klage"
+  },
+  {
+   "navn": "HC-kort - Søknadsskjema med veiledning - Legeerklæring (word)",
+   "tema": "H",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "HC-kort - legeerklæringsskjema",
+   "tema": "Utskrift",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Ledsagerbevis - legeerklæring",
+   "tema": "L",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Legeerklæring",
+   "tema": null,
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Legeerklæring",
+   "tema": "Parkeringstillatelse for forflyttningshemmede",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Legeerklæring  - vedlegg til søknad om parkeringsløyve",
+   "tema": null,
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Legeerklæring (søknadsskjema for utskrift)",
+   "tema": "L",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Legeerklæring (vedlegg til søknad om parkeringstillatelse)",
+   "tema": "Vei og parkering",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Legeerklæring - parkering",
+   "tema": "L",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Legeerklæring - søknad om parkeringstillatelse for forflytningshemmede",
+   "tema": "L",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Legeerklæring - vedlegg parkeringstillatelse for forflytningshemmede 2026",
+   "tema": "Parkering",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Legeerklæring - vedlegg til søknad om parkeringstillatelse for forflytningshemmede",
+   "tema": "Administrasjonen",
+   "spor": "legeerklaering"
+  },
+  {
+   "navn": "Booking of wedding ceremony in Bamble",
+   "tema": "Individ og samfunn",
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av \"Grong Sparebank-banen\" i Kleppen",
+   "tema": "Leie av haller og kulturbygg",
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av Andens svømmehall",
+   "tema": null,
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av Ibestad skole",
+   "tema": "L",
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av Nobile kultursal",
+   "tema": "Idrett og kultur",
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av Sola Ruinkirke",
+   "tema": "Kultur og fritid",
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av Sør-Odal svømmehall",
+   "tema": "Kultur",
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av basseng på Berge gård senter",
+   "tema": null,
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av fylkeskommunal bolig",
+   "tema": "Arbeid",
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av gategrunn til salg",
+   "tema": "Vei, trafikk og parkering",
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av gymsal/lokaler",
+   "tema": "Kommunalt areal",
+   "spor": "leie"
+  },
+  {
+   "navn": "Leie av hele torget og/eller gågate",
+   "tema": "Teknisk",
+   "spor": "leie"
+  },
+  {
+   "navn": "Aktiv på dagtid - påmelding",
+   "tema": "Helse, omsorg og velferd",
+   "spor": "melde"
+  },
+  {
+   "navn": "Aktiv senior - påmelding",
+   "tema": "Helse, omsorg og velferd",
+   "spor": "melde"
+  },
+  {
+   "navn": "Alminnelig melding av foretakssammenslutning (KT-0101)",
+   "tema": null,
+   "spor": "melde"
+  },
+  {
+   "navn": "Altinn - Kommunalt kunnskapsnettverk - Meld inn bruker",
+   "tema": "Annet",
+   "spor": "melde"
+  },
+  {
+   "navn": "Arrangement - melding om (KF-152)",
+   "tema": "A",
+   "spor": "melde"
+  },
+  {
+   "navn": "Arrangementsmelding (små arrangementer)",
+   "tema": "Kultur, idrett og fritid",
+   "spor": "melde"
+  },
+  {
+   "navn": "Asbest - melding om innlevering til Isi avfallsanlegg",
+   "tema": "Natur og miljø",
+   "spor": "melde"
+  },
+  {
+   "navn": "Asylmottak og hospits - melding om lokale (eller virksomhet)",
+   "tema": "Arbeid og næringsliv",
+   "spor": "melde"
+  },
+  {
+   "navn": "Asylmottak/ hospits/ campingplass/ forsamlingslokale - meldeskjema",
+   "tema": "Næring",
+   "spor": "melde"
+  },
+  {
+   "navn": "Asylmottak/ hospits/ campingplass/forsamlingslokale - meldeskjema",
+   "tema": "Næring",
+   "spor": "melde"
+  },
+  {
+   "navn": "Aukradagen - påmelding",
+   "tema": "Kultur og fritid",
+   "spor": "melde"
+  },
+  {
+   "navn": "Avtale om tilknyting til Digital Gravferdsmelding",
+   "tema": "Folk og samfunn",
+   "spor": "melde"
+  },
+  {
+   "navn": "2025 - Rapport og regnskap for integreringsarbeid i regi av frivillige organisasjoner",
+   "tema": "Flyktning og integrering",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "2025 - Rapport og regnskap for støtte til drift av innvandrerorganisasjoner",
+   "tema": "Flyktning og integrering",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Aktivitetsbasert tilskuddsordning til lokalt næringsliv i Drammen - rapport",
+   "tema": "Næring",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Aktivitetskontakt - rapport på oppdrag fra Moss barneverntjeneste",
+   "tema": "Barnevern",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Alkohol - Omsetnadsoppgåve for alkohol",
+   "tema": "A",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Alkoholomsetning - sal/skjenking - innrapportering",
+   "tema": null,
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Avfall - årlig rapportering for avfallsanlegg - del 1",
+   "tema": "Miljø og klima",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Avfall - årlig rapportering for avfallsanlegg - del 2",
+   "tema": "Miljø og klima",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Avfall - årlig rapportering for avfallsanlegg - del 3",
+   "tema": "Miljø og klima",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Avfall fra tjenesteytende næringer (RA-0649)",
+   "tema": null,
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Avfall, årleg rapportering for deponi",
+   "tema": "Miljø og klima",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Avlastningshjem - rapport Helse og omsorg",
+   "tema": "Helse og omsorg",
+   "spor": "rapportere"
+  },
+  {
+   "navn": "Avlastningshjem registrering",
+   "tema": null,
+   "spor": "registrere"
+  },
+  {
+   "navn": "Avlesing vassmålar - registrering målarstand",
+   "tema": "Veg, vatn og avløp",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Avlesing vassmålar - registrering målarstand",
+   "tema": "veg, vatn,avløp og brann",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Barnevern, tilsynsperson - registrering",
+   "tema": "Arbeid",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Barnevernet - Registreringsskjema for støtteperson/-familie",
+   "tema": "Helse og omsorg",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Beredskap: Registrering av frivillige",
+   "tema": "Individ og samfunn",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Beredskap: Registrering av helsepersonell",
+   "tema": "Individ og samfunn",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Besøksheim registrering",
+   "tema": "Arbeid",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Besøksheim registrering",
+   "tema": "Individ og samfunn",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Besøkshjem - registrering",
+   "tema": null,
+   "spor": "registrere"
+  },
+  {
+   "navn": "Besøkshjem/familieavlaster - registrering",
+   "tema": "Arbeid",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Besøkshjem/familieavlaster - registrering",
+   "tema": "Familie og barn",
+   "spor": "registrere"
+  },
+  {
+   "navn": "Arbeidstilsynets samtykke",
+   "tema": "Skjema",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Avstandserklæring/Nabosamtykke",
+   "tema": null,
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Avstandserklæring/Nabosamtykke",
+   "tema": "Plan, byggesak og oppmåling",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Avstandserklæring/Nabosamtykke",
+   "tema": "Ukategorisert",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Avstandserklæring/nabogrense (samtykke)",
+   "tema": "Byggesaksblanketter",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Avstandserklæring/nabosamtykke",
+   "tema": "A",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Avstandserklæring/nabosamtykke",
+   "tema": "Eigedom",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Barnehage - Samtykke til informasjonsoverføring mellom barnehagar",
+   "tema": "Barnehage",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Barnehage - Samtykke til utdeling av jodtabletter ved en atomhendelse",
+   "tema": null,
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Barnehage - kontaktinformasjon og samtykke fra foreldre",
+   "tema": "Familie og barn",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Barnehage - kontaktinformasjon og samtykke fra foresatte",
+   "tema": "Familie og barn",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Barnehage - kontaktinformasjon og samtykkeerklæring",
+   "tema": "Familie og barn",
+   "spor": "samtykke"
+  },
+  {
+   "navn": "Alarm - Oppsigelse",
+   "tema": "Brann",
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Arbeidsgivers meldeplikt til NAV ved masseoppsigelser, permitteringer uten lønn og innskrenking i arbeidstiden",
+   "tema": null,
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Avmelding privatisteksamen",
+   "tema": null,
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Barnehage - Ny plass, endring og oppsigelse",
+   "tema": "Ukategorisert",
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Barnehage - Ny plass, overflytting, endring av oppholdstid og oppsigelse",
+   "tema": "Ukategorisert",
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Barnehage - Ny plass, utvidelse, ekstra timer, reduksjon, permisjon og oppsigelse",
+   "tema": null,
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Barnehage - Oppsigelse (KF-102)",
+   "tema": "B",
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Barnehage - Permisjon og oppsigelse (KF-121)",
+   "tema": "B",
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Barnehage - Søknad om plass. Oppsigelse av plass.",
+   "tema": "Barnehage og skole",
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Barnehage - ny plass, overflytting, permisjon, endring av oppholdstid eller oppsigelse",
+   "tema": "Å-TESTSKJEMA, skole og barnehage",
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Barnehage - oppsigelse.",
+   "tema": "B",
+   "spor": "si-opp"
+  },
+  {
+   "navn": "Barnehage - søkje plass, endring, oppseiing",
+   "tema": "B",
+   "spor": "si-opp"
+  },
+  {
+   "navn": " Søknad om bekreftelse av læringsmål på bakgrunn av utenlandsk utdanning",
+   "tema": null,
+   "spor": "soke"
+  },
+  {
+   "navn": "A-1. Søknad om utslipp av sanitært avløpsvann fra hus og hytter",
+   "tema": "Bygg og eiendom, Eiendom, Vann og avløp, Tekniske tjenester",
+   "spor": "soke"
+  },
+  {
+   "navn": "Aktivitetsbasert tilskuddsordning til lokalt næringsliv i Drammen - søknad",
+   "tema": "Næring",
+   "spor": "soke"
+  },
+  {
+   "navn": "Aktivitetskort - søknad",
+   "tema": null,
+   "spor": "soke"
+  },
+  {
+   "navn": "Alkohol - Søknad om bevilling til salg av alkohol",
+   "tema": null,
+   "spor": "soke"
+  },
+  {
+   "navn": "Alkohol – søknad om salgsbevilling pdf, 64 kB.",
+   "tema": "Skjenking og servering",
+   "spor": "soke"
+  },
+  {
+   "navn": "Alkohol – søknad om skjenkebevilling pdf, 65 kB.",
+   "tema": "Skjenking og servering",
+   "spor": "soke"
+  },
+  {
+   "navn": "Alle skjemaer for byggesøknader",
+   "tema": "A",
+   "spor": "soke"
+  },
+  {
+   "navn": "Alle søknadsskjema",
+   "tema": "Mest populært",
+   "spor": "soke"
+  },
+  {
+   "navn": "AlleMed-fondet - søknadsskjema",
+   "tema": "Kultur, idrett og fritid",
+   "spor": "soke"
+  },
+  {
+   "navn": "Alminneleg skjenkebevilling - søknad",
+   "tema": "Alkohol og servering",
+   "spor": "soke"
+  },
+  {
+   "navn": "Alminneleg skjenkebevilling for alkohol - søknad",
+   "tema": "Næring og bevilling",
+   "spor": "soke"
+  },
+  {
+   "navn": "17. mai-tilskudd",
+   "tema": null,
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Aktivitetstilskot",
+   "tema": null,
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Aktivitetstilskot til frivillige organisasjonar",
+   "tema": null,
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Aktivitetstilskudd",
+   "tema": "Kultur og idrett",
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Aktivitetstilskudd",
+   "tema": "Kultur, idrett og fritid",
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Aktivitetstilskudd",
+   "tema": "Tilskuddsmidler",
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Aktivitetstiltaket - støtte til fritid",
+   "tema": "Kultur",
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Alkohol - servering og skjenkebevilling",
+   "tema": null,
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Alkohol - skjenkebevilling - enkeltanledninger",
+   "tema": null,
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Alminneleg skjenkeløyve og serveringsløyve (multiform)",
+   "tema": "Andre skjema",
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Alminnelig serverings- og/eller skjenkebevilling (KF-123)",
+   "tema": "Populært akkurat nå",
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Alminnelig skjenkebevilling",
+   "tema": null,
+   "spor": "tillatelse"
+  },
+  {
+   "navn": "Trekke samtykke for bruk av data fra PIAAC 2-undersøkelsen (RA-0841)",
+   "tema": null,
+   "spor": "trekke-samtykke"
+  },
+  {
+   "navn": "*Legeerklæring pdf, 104 kB, åpnes i nytt vindu.",
+   "tema": "Skjema for utskrift (ikke for elektronisk innsending)",
+   "spor": "utelat"
+  },
+  {
+   "navn": "<Demoskjema - internt>",
+   "tema": "Tilsette",
+   "spor": "utelat"
+  },
+  {
+   "navn": "ACOS Signering TEST",
+   "tema": "Ukategorisert",
+   "spor": "utelat"
+  },
+  {
+   "navn": "ACOS TEST",
+   "tema": null,
+   "spor": "utelat"
+  },
+  {
+   "navn": "ACOS TEST",
+   "tema": "Testskjema",
+   "spor": "utelat"
+  },
+  {
+   "navn": "ACOS TEST",
+   "tema": "Ukategorisert",
+   "spor": "utelat"
+  },
+  {
+   "navn": "ACOS Test",
+   "tema": "Ukategorisert",
+   "spor": "utelat"
+  },
+  {
+   "navn": "ACOS test",
+   "tema": null,
+   "spor": "utelat"
+  },
+  {
+   "navn": "Abonnementbestilling av mat og drikke i Rådhuskantina",
+   "tema": "For tilsette",
+   "spor": "utelat"
+  },
+  {
+   "navn": "Adgangskort",
+   "tema": "Tilgangsbestilling, Intern",
+   "spor": "utelat"
+  },
+  {
+   "navn": "Adgangskort - kultur og frivillighet",
+   "tema": null,
+   "spor": "utelat"
+  },
+  {
+   "navn": "Adgangskort - kultur og frivillighet",
+   "tema": "Ukategorisert",
+   "spor": "utelat"
+  }
+ ],
+ "hasher": {
+  "utelat": "d62c28141511cfa6",
+  "trekke-samtykke": "51f7883355c3bd36",
+  "klage": "61cfb6cd069d66bd",
+  "innsyn": "49a109f2d85c1e90",
+  "si-opp": "dfb33482fd90937f",
+  "endre": "82230f26742f4282",
+  "ettersende": "111dd1ef1a1c93d4",
+  "legeerklaering": "c898c03bbdfb3398",
+  "henvisning": "858851a4f8c0b810",
+  "soke": "56ff192ba9fb2452",
+  "rapportere": "b4d3f03bcaa81d63",
+  "registrere": "ff9922f73cb4e02c",
+  "bestille": "33ec004d612d1fd4",
+  "leie": "c596e06f1d459dc8",
+  "bekymringsmelding": "2f44d38a93bb82ee",
+  "melde": "f46b8a087cb9b6fb",
+  "samtykke": "12c9c29c34de6769",
+  "tillatelse": "eb69552b3a7c4725"
+ }
+}
