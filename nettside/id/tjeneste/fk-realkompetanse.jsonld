@@ -1,0 +1,143 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/fk-realkompetanse",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "fk-realkompetanse",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Realkompetansevurdering"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Gi vaksne høve til å få godkjent kompetanse dei har skaffa seg gjennom arbeid, utdanning og anna, slik at opplæringa byggjer på det dei kan og dei raskare når fram til arbeid eller vidare utdanning (oppll. § 18-1)."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "fylkeskommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Fylkeskommunene (hver fylkeskommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-8",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-8",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 18-8"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-3",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 18-3"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A728-2",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A728-2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 28-2"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/%C2%A715-5",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/%C2%A715-5",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 15-5"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/%C2%A715-29",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/%C2%A715-29",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 15-29"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om realkompetanse med dokumentasjon (kompetansebevis eller vitnemål) for godkjende fag, modular eller skoleår."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om realkompetanse med dokumentasjon (kompetansebevis eller vitnemål) for godkjende fag, modular eller skoleår."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=fylkeskommune#m-fk:realkompetanse"
+    }
+  ]
+}

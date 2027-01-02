@@ -1,0 +1,158 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/sf-siidaandel",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "sf-siidaandel",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Siidaandel: etablering, overføring og avvikling"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Leggje til rette for ei økologisk, økonomisk og kulturelt berekraftig reindrift gjennom ei formålstenleg organisering av driftseiningane (reindriftsloven § 1)."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/967311014",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "967311014",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalteren i Troms og Finnmark"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    },
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974764687",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "974764687",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalteren i Nordland"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    },
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974764350",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "974764350",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalteren i Trøndelag"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/967311014"
+    },
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974764687"
+    },
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974764350"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2007/06/15/40/nor/%C2%A711",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2007/06/15/40/nor/%C2%A711",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 11"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2007/06/15/40/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2007/06/15/40/nor/%C2%A712",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2007/06/15/40/nor/%C2%A712",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 12"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2007/06/15/40/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2007/06/15/40/nor/%C2%A715",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2007/06/15/40/nor/%C2%A715",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 15"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2007/06/15/40/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2007/06/15/40/nor/%C2%A716",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2007/06/15/40/nor/%C2%A716",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 16"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2007/06/15/40/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Godkjenning av ny eller overflytta siidaandel, registrert overføring av leiaransvar, dispensasjon eller vedtak om avvikling."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Godkjenning av ny eller overflytta siidaandel, registrert overføring av leiaransvar, dispensasjon eller vedtak om avvikling."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=statsforvalter#m-sf:siidaandel"
+    }
+  ]
+}

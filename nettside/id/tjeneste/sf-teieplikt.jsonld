@@ -1,0 +1,164 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/sf-teieplikt",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "sf-teieplikt",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Fritak frå teieplikt for vitneprov"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Sikre at domstolane får nødvendige opplysningar i saka, samtidig som teieplikta blir halden der openberring kan skade allmenne interesser eller vere urimeleg overfor den som har krav på hemmeleghald."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "statsforvalter",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalterne (hvert embete for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1981/05/22/25/nor/%C2%A7118",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1981/05/22/25/nor/%C2%A7118",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 118"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1981/05/22/25/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2005/06/17/90/nor/%C2%A722-3",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2005/06/17/90/nor/%C2%A722-3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 22-3"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2005/06/17/90/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2012/10/05/955/nor",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2012/10/05/955/nor",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "forskrift 2012 nr. 955 kap. I ledd 1"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2024/06/19/1377/nor",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2024/06/19/1377/nor",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "forskrift 2024 nr. 1377 kap. I ledd 1 punkt 1"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2024/06/19/1377/nor",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2024/06/19/1377/nor",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "forskrift 2024 nr. 1377 kap. I ledd 1 punkt 2"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2022/07/05/1304/nor",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2022/07/05/1304/nor",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "forskrift 2022 nr. 1304 kap. II ledd 1"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2022/07/05/1304/nor",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2022/07/05/1304/nor",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "forskrift 2022 nr. 1304 kap. III ledd 1"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2012/05/31/474/nor",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2012/05/31/474/nor",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "forskrift 2012 nr. 474 ledd 1"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Samtykke til at vitnet kan forklare seg eller beviset førast utan hinder av teieplikta, eller grunngitt avslag."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Samtykke til at vitnet kan forklare seg eller beviset førast utan hinder av teieplikta, eller grunngitt avslag."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=statsforvalter#m-sf:teieplikt"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/sf-fritt-rettsrad",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "sf-fritt-rettsrad",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Fritt rettsråd"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Sikre nødvendig juridisk bistand til personar som ikkje sjølve har økonomi til å ivareta eit rettshjelpsbehov av stor personleg og velferdsmessig betydning."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "statsforvalter",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalterne (hvert embete for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1980/06/13/35/nor/%C2%A711",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1980/06/13/35/nor/%C2%A711",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 11"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1980/06/13/35/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1980/06/13/35/nor/%C2%A713",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1980/06/13/35/nor/%C2%A713",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 13"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1980/06/13/35/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2025/09/26/1961/nor/%C2%A713",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2025/09/26/1961/nor/%C2%A713",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 13"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2025/09/26/1961/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Bevilling til fritt rettsråd."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Bevilling til fritt rettsråd."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=statsforvalter#m-sf:fritt-rettsrad"
+    }
+  ]
+}

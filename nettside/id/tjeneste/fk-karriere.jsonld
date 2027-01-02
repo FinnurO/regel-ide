@@ -1,0 +1,119 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/fk-karriere",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "fk-karriere",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Karriererettleiing"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Hjelpe den enkelte til å ta informerte val om utdanning og arbeid, og for deltakarar i introduksjonsprogram til at programmet blir tilpassa behova deira."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "fylkeskommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Fylkeskommunene (hver fylkeskommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A728-9",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A728-9",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 28-9"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2020/11/06/127/nor/%C2%A74",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2020/11/06/127/nor/%C2%A74",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 4"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2020/11/06/127/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2020/11/06/127/nor/%C2%A711",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2020/11/06/127/nor/%C2%A711",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 11"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2020/11/06/127/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Gratis karriererettleiing; for deltakarar i introduksjonsprogram også tilråding om arbeid eller utdanning."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Gratis karriererettleiing; for deltakarar i introduksjonsprogram også tilråding om arbeid eller utdanning."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=fylkeskommune#m-fk:karriere"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/sf-vergemal-voksen",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "sf-vergemal-voksen",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Verjemål for vaksne (oppretting, endring og oppfølging)"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Sikre at vaksne som ikkje kan ta vare på interessene sine, får verje."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "statsforvalter",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalterne (hvert embete for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A76",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A76",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 6"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A720",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A720",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 20"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A756",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A756",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 56"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A759",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A759",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 59"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A725",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A725",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 25"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A748",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2010/03/26/9/nor/%C2%A748",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 48"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2010/03/26/9/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om verjemål og oppnemning av verje; forvaltning av midlar, samtykke til disposisjonar, godtgjering og kontroll som handlingar."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om verjemål og oppnemning av verje; forvaltning av midlar, samtykke til disposisjonar, godtgjering og kontroll som handlingar."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=statsforvalter#m-sf:vergemal-voksen"
+    }
+  ]
+}

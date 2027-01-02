@@ -1,0 +1,131 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/fk-vgo-bortvising-skolebyte",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "fk-vgo-bortvising-skolebyte",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Bortvising og pålagt skolebyte i vidaregåande skole"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Verne tryggleik og læring for medelevar ved alvorlege brot."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "fylkeskommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Fylkeskommunene (hver fylkeskommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A713-1",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A713-1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 13-1"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A713-2",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A713-2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 13-2"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A710-7",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A710-7",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 10-7"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A720-4",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A720-4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 20-4"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Enkeltvedtak om bortvising for resten av skoleåret eller om skolebyte."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Enkeltvedtak om bortvising for resten av skoleåret eller om skolebyte."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=fylkeskommune#m-fk:vgo-bortvising-skolebyte"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/fk-vaksne-vgo",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "fk-vaksne-vgo",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Vidaregåande opplæring for vaksne"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Gi vaksne utan studie- eller yrkeskompetanse høve til å oppnå relevant kompetanse for arbeid eller vidare utdanning så raskt som mogleg."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "fylkeskommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Fylkeskommunene (hver fylkeskommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-3",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 18-3"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-6",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-6",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 18-6"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-11",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A718-11",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 18-11"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/%C2%A713-3",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/%C2%A713-3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 13-3"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/%C2%A713-4",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor/%C2%A713-4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 13-4"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om inntak og opplæringstilbod (modulstrukturert), permisjon."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om inntak og opplæringstilbod (modulstrukturert), permisjon."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=fylkeskommune#m-fk:vaksne-vgo"
+    }
+  ]
+}

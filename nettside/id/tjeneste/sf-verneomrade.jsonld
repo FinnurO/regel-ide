@@ -1,0 +1,143 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/sf-verneomrade",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "sf-verneomrade",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Dispensasjon frå verneforskrift (inkl. motorferdsel i verneområde)"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Sikre at verneverdiane i verneområde blir tekne vare på, men opne for tiltak og ferdsel som verneforskrifta tillèt etter søknad når det er foreineleg med verneformålet (naturmangfoldloven § 34 fjerde ledd), og for unntak som ikkje strir mot verneformålet eller påverkar verneverdiane nemneverdig, eller som tryggleik eller vesentlege samfunnsinteresser krev (§ 48 første ledd)."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "statsforvalter",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalterne (hvert embete for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2009/06/19/100/nor/%C2%A748",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2009/06/19/100/nor/%C2%A748",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 48"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2009/06/19/100/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2009/06/19/100/nor/%C2%A734",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2009/06/19/100/nor/%C2%A734",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 34"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2009/06/19/100/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2009/06/19/100/nor/%C2%A762",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2009/06/19/100/nor/%C2%A762",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 62"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2009/06/19/100/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2009/06/19/100/nor/%C2%A777",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2009/06/19/100/nor/%C2%A777",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 77"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2009/06/19/100/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/1983/07/26/1385/nor",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/1983/07/26/1385/nor",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "forskrift 1983 nr. 1385 kap. I ledd 1"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Dispensasjon etter naturmangfoldloven § 48 eller særskilt løyve etter verneforskrifta (mellom anna til motorferdsel), med vilkår, eller avslag."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Dispensasjon etter naturmangfoldloven § 48 eller særskilt løyve etter verneforskrifta (mellom anna til motorferdsel), med vilkår, eller avslag."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=statsforvalter#m-sf:verneomrade"
+    }
+  ]
+}

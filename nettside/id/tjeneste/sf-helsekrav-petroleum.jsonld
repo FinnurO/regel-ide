@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/sf-helsekrav-petroleum",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "sf-helsekrav-petroleum",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Overprøving og dispensasjon frå helsekrav i petroleumsverksemda"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Hindre at personar i arbeid på innretningar i petroleumsverksemda til havs på grunn av helsetilstanden sin er ein fare for seg sjølve, andre eller sikker drift, og gi dei ei uavhengig overprøving av legen si erklæring."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974763230",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "974763230",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvaltaren i Rogaland"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974763230"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/%C2%A717",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/%C2%A717",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 17"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om helseerklæring, avslag eller dispensasjon frå helsekrava (eventuelt med vilkår)."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om helseerklæring, avslag eller dispensasjon frå helsekrava (eventuelt med vilkår)."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=statsforvalter#m-sf:helsekrav-petroleum"
+    }
+  ]
+}
