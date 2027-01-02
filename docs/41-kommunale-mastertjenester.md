@@ -557,7 +557,7 @@ forskrift med Lovdata-id fra kommunens egen lenke), og den står som sikker bare
 (`lag_avvik.py`, `MALING_R5`).
 
 **Målingen** (`presisjon/lag_utvalg_lokale_r5.py`, `utvalg-lokale-r5.json`, `mal_lokale_r5.py`, `maling-lokale-r5.json`, svarene i
-`svar-lokale-r5-*.json`). Nye frø ble skrevet inn og pushet før trekningen (e838fff2, etter rebase a6481498): alle koblede (frø 20270121, 60 av 980) og kandidatene for
+`svar-lokale-r5-*.json`). Nye frø ble skrevet inn og pushet før trekningen (e838fff2; etter rebase c648ccf5): alle koblede (frø 20270121, 60 av 980) og kandidatene for
 sikker (frø 20270122, 60 av 110). Postene i gjennomgangen av runde 4 og i målingene av runde 3 og 4 var tatt ut. Fire nye juristagenter som ikke
 så rettingene eller tidligere målinger, mot kommunens egen side eller den lagrede teksten, aldri lovdata.no, referansedato 2026-12-26. Riktig
 når begge sier riktig; usikker teller som feil; Wilson regnet eksakt.
